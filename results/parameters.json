@@ -1,0 +1,56 @@
+{
+  "method": "Adaptation of Safar et al. 2019",
+  "dataset_sha256": "b8b519e3c7a8b6cdeecb1057be187074648a40374e96872db2c9174baaeaaaef",
+  "train_end_exclusive": "2026-08-01 00:00:00",
+  "validation_end_exclusive": "2026-09-01 00:00:00",
+  "selected_model": "cdf_votes_4",
+  "required_votes": 4,
+  "input_centers": {
+    "rhum": [
+      38.0,
+      75.0,
+      89.0,
+      100.0
+    ],
+    "temp": [
+      19.0,
+      28.0,
+      31.0,
+      39.0
+    ],
+    "pres": [
+      996.0,
+      1002.0,
+      1005.0,
+      1018.0
+    ],
+    "wspd": [
+      0.0,
+      7.6,
+      11.2,
+      53.6
+    ],
+    "dwpt": [
+      15.975834864358935,
+      24.987582599856434,
+      26.04762412253809,
+      29.08689995632537
+    ]
+  },
+  "output_centers": [
+    0.6704313352800304,
+    1.8285153697557268,
+    3.9966386409175576,
+    7.404414126206641,
+    11.521194934386493
+  ],
+  "output_upper": 19.25,
+  "number_of_amount_rules": 537,
+  "notes": [
+    "Not a reproduction of the original 37 paper rules.",
+    "Rainfall labels are dwd_mosmix model-derived.",
+    "Dew point is derived from temperature and humidity.",
+    "Test dates were examined previously.",
+    "72.64% accuracy does not imply strong rain detection."
+  ]
+}
