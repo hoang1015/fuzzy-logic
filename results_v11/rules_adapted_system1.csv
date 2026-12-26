@@ -1,0 +1,65 @@
+rule,training_hours,mean_of_these_hours
+IF sensor % dry is Very Low AND humidity is Dry AND temperature change is Strong fall (not used),7.3,41.438
+IF sensor % dry is Very Low AND humidity is Dry AND temperature change is Fall THEN Drizzle,27.5,42.0
+IF sensor % dry is Very Low AND humidity is Dry AND temperature change is Steady THEN Cloudy,90.5,32.182
+IF sensor % dry is Very Low AND humidity is Dry AND temperature change is Rise THEN Cloudy,81.6,21.538
+IF sensor % dry is Very Low AND humidity is Comfort AND temperature change is Strong fall THEN Drizzle,20.6,54.976
+IF sensor % dry is Very Low AND humidity is Comfort AND temperature change is Fall THEN Drizzle,81.2,43.596
+IF sensor % dry is Very Low AND humidity is Comfort AND temperature change is Steady THEN Drizzle,304.4,40.448
+IF sensor % dry is Very Low AND humidity is Comfort AND temperature change is Rise THEN Cloudy,189.3,29.226
+IF sensor % dry is Very Low AND humidity is Humid AND temperature change is Strong fall THEN Wet,53.7,64.432
+IF sensor % dry is Very Low AND humidity is Humid AND temperature change is Fall THEN Drizzle,321.5,54.666
+IF sensor % dry is Very Low AND humidity is Humid AND temperature change is Steady THEN Drizzle,1542.9,49.951
+IF sensor % dry is Very Low AND humidity is Humid AND temperature change is Rise THEN Drizzle,495.8,42.124
+IF sensor % dry is Very Low AND humidity is Sticky AND temperature change is Strong fall THEN Wet,65.1,79.071
+IF sensor % dry is Very Low AND humidity is Sticky AND temperature change is Fall THEN Drizzle,551.5,62.008
+IF sensor % dry is Very Low AND humidity is Sticky AND temperature change is Steady THEN Drizzle,2653.2,53.522
+IF sensor % dry is Very Low AND humidity is Sticky AND temperature change is Rise THEN Drizzle,422.3,47.3
+IF sensor % dry is Low AND humidity is Dry AND temperature change is Strong fall (not used),2.2,15.909
+IF sensor % dry is Low AND humidity is Dry AND temperature change is Fall (not used),9.7,26.031
+IF sensor % dry is Low AND humidity is Dry AND temperature change is Steady THEN Cloudy,71.6,20.566
+IF sensor % dry is Low AND humidity is Dry AND temperature change is Rise THEN Sunny,55.3,7.776
+IF sensor % dry is Low AND humidity is Comfort AND temperature change is Strong fall (not used),4.4,50.568
+IF sensor % dry is Low AND humidity is Comfort AND temperature change is Fall THEN Cloudy,27.4,34.672
+IF sensor % dry is Low AND humidity is Comfort AND temperature change is Steady THEN Cloudy,144.8,23.101
+IF sensor % dry is Low AND humidity is Comfort AND temperature change is Rise THEN Cloudy,110.8,18.863
+IF sensor % dry is Low AND humidity is Humid AND temperature change is Strong fall (not used),8.4,49.107
+IF sensor % dry is Low AND humidity is Humid AND temperature change is Fall THEN Drizzle,73.7,39.925
+IF sensor % dry is Low AND humidity is Humid AND temperature change is Steady THEN Cloudy,414.4,30.267
+IF sensor % dry is Low AND humidity is Humid AND temperature change is Rise THEN Cloudy,171.5,24.606
+IF sensor % dry is Low AND humidity is Sticky AND temperature change is Strong fall THEN Wet,11.2,67.188
+IF sensor % dry is Low AND humidity is Sticky AND temperature change is Fall THEN Drizzle,102.4,45.435
+IF sensor % dry is Low AND humidity is Sticky AND temperature change is Steady THEN Cloudy,458.2,33.151
+IF sensor % dry is Low AND humidity is Sticky AND temperature change is Rise THEN Cloudy,100.4,28.735
+IF sensor % dry is Medium AND humidity is Dry AND temperature change is Strong fall (not used),5.1,34.314
+IF sensor % dry is Medium AND humidity is Dry AND temperature change is Fall THEN Cloudy,59.7,18.425
+IF sensor % dry is Medium AND humidity is Dry AND temperature change is Steady THEN Cloudy,247.2,17.344
+IF sensor % dry is Medium AND humidity is Dry AND temperature change is Rise THEN Sunny,225.0,12.356
+IF sensor % dry is Medium AND humidity is Comfort AND temperature change is Strong fall THEN Cloudy,14.3,36.538
+IF sensor % dry is Medium AND humidity is Comfort AND temperature change is Fall THEN Cloudy,103.6,25.048
+IF sensor % dry is Medium AND humidity is Comfort AND temperature change is Steady THEN Cloudy,435.4,19.465
+IF sensor % dry is Medium AND humidity is Comfort AND temperature change is Rise THEN Cloudy,324.1,17.641
+IF sensor % dry is Medium AND humidity is Humid AND temperature change is Strong fall THEN Drizzle,24.4,50.41
+IF sensor % dry is Medium AND humidity is Humid AND temperature change is Fall THEN Cloudy,182.9,28.691
+IF sensor % dry is Medium AND humidity is Humid AND temperature change is Steady THEN Cloudy,915.6,23.725
+IF sensor % dry is Medium AND humidity is Humid AND temperature change is Rise THEN Cloudy,346.1,21.822
+IF sensor % dry is Medium AND humidity is Sticky AND temperature change is Strong fall THEN Drizzle,20.0,60.5
+IF sensor % dry is Medium AND humidity is Sticky AND temperature change is Fall THEN Cloudy,177.2,34.241
+IF sensor % dry is Medium AND humidity is Sticky AND temperature change is Steady THEN Cloudy,902.2,28.115
+IF sensor % dry is Medium AND humidity is Sticky AND temperature change is Rise THEN Cloudy,152.8,23.397
+IF sensor % dry is High AND humidity is Dry AND temperature change is Strong fall THEN Sunny,685.8,5.257
+IF sensor % dry is High AND humidity is Dry AND temperature change is Fall THEN Sunny,6310.3,4.556
+IF sensor % dry is High AND humidity is Dry AND temperature change is Steady THEN Sunny,11844.1,8.47
+IF sensor % dry is High AND humidity is Dry AND temperature change is Rise THEN Sunny,8267.8,6.296
+IF sensor % dry is High AND humidity is Comfort AND temperature change is Strong fall THEN Cloudy,329.3,17.401
+IF sensor % dry is High AND humidity is Comfort AND temperature change is Fall THEN Sunny,2941.2,9.175
+IF sensor % dry is High AND humidity is Comfort AND temperature change is Steady THEN Cloudy,5710.1,13.568
+IF sensor % dry is High AND humidity is Comfort AND temperature change is Rise THEN Cloudy,2752.8,12.501
+IF sensor % dry is High AND humidity is Humid AND temperature change is Strong fall THEN Cloudy,258.4,37.374
+IF sensor % dry is High AND humidity is Humid AND temperature change is Fall THEN Sunny,2795.4,12.167
+IF sensor % dry is High AND humidity is Humid AND temperature change is Steady THEN Cloudy,7727.8,14.89
+IF sensor % dry is High AND humidity is Humid AND temperature change is Rise THEN Cloudy,2117.5,13.837
+IF sensor % dry is High AND humidity is Sticky AND temperature change is Strong fall THEN Drizzle,152.0,61.398
+IF sensor % dry is High AND humidity is Sticky AND temperature change is Fall THEN Cloudy,1614.2,16.03
+IF sensor % dry is High AND humidity is Sticky AND temperature change is Steady THEN Cloudy,4829.4,16.253
+IF sensor % dry is High AND humidity is Sticky AND temperature change is Rise THEN Cloudy,798.9,14.558

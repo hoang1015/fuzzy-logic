@@ -1,0 +1,37 @@
+{
+  "detector": "zero-order Sugeno fuzzy classifier, 7 inputs (5 where a 3-hour change is missing)",
+  "scores": "walk-forward, six-month blocks from 1 March and 1 September, detector fitted on earlier hours only",
+  "detector_shrink": 5.0,
+  "detector_shrink_chosen_on": "average precision, blocks before September 2018",
+  "cutoff_rule": "Seasonal calendar window",
+  "cutoff_rule_chosen_on": "mean block F1, confirmation blocks March 2024 to August 2026, among six strategies developed on earlier blocks",
+  "choice_rechecked_against_strategy_search": true,
+  "advantage_over_fixed_24_months_on_confirmation": {
+    "f1_block_mean_difference": 0.0054505664062018955,
+    "note": "within noise, and measured on the blocks that picked the rule"
+  },
+  "on_1_september_2026": {
+    "window_half_width_days": 90,
+    "half_life_years": 0.5,
+    "cutoff_min_next_12_months": 0.18933333333333327,
+    "cutoff_max_next_12_months": 0.21999999999999995,
+    "cutoff_min_test_hours": 0.19933333333333333,
+    "cutoff_max_test_hours": 0.2093333333333334,
+    "fixed_cutoffs": {
+      "Fixed, last 1 month": 0.2,
+      "Fixed, last 3 months": 0.17,
+      "Fixed, last 12 months": 0.2,
+      "Fixed, last 24 months": 0.2,
+      "Fixed, all history": 0.19
+    }
+  },
+  "confirmation_f1_block_mean": {
+    "Fixed, last 1 month": 0.5185348193848023,
+    "Fixed, last 3 months": 0.4972406553298743,
+    "Fixed, last 12 months": 0.5357957226159867,
+    "Fixed, last 24 months": 0.5366202021544292,
+    "Fixed, all history": 0.5306386448889984,
+    "Seasonal calendar window": 0.5420707685606311
+  },
+  "test_looked_at_before": "September to December 2026 was the test period of every earlier version and prompted this change; only the new rule had not been run on it"
+}

@@ -1,0 +1,486 @@
+name,settings,MAE,RMSE,CSI,POD,FAR,bias,largest,CSI_5mm,CSI_day16
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=5.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2897,0.7103,0.1073,0.1814,0.792,0.8722,2.5,0.0,0.2409090909090909
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=5.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.2931,0.7153,0.1064,0.1948,0.8101,1.0258,2.5,0.0,0.2577777777777778
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=5.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.2967,0.7215,0.1026,0.2021,0.8276,1.1722,2.5,0.0,0.2510460251046025
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=5.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3004,0.7274,0.1039,0.2186,0.8348,1.3227,2.5,0.0,0.26422764227642276
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=5.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3096,0.7419,0.1011,0.2474,0.8541,1.6959,2.5,0.0,0.2900763358778626
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2937,0.7171,0.1044,0.1938,0.8153,1.0495,2.5,0.0,0.2555066079295154
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.2984,0.7243,0.1043,0.2124,0.8299,1.2485,2.5,0.0,0.26141078838174275
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.303,0.7328,0.1028,0.2258,0.8412,1.4216,2.5,0.0,0.2648221343873518
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3073,0.7383,0.1014,0.2392,0.8504,1.599,2.5,0.0,0.2786259541984733
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3178,0.7554,0.0955,0.2588,0.8686,1.9691,2.5,0.0,0.2949640287769784
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=50.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2984,0.7242,0.1038,0.2113,0.8306,1.2474,2.5,0.0,0.2742616033755274
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=50.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.3044,0.7343,0.1021,0.2289,0.8443,1.4701,2.5,0.0,0.2755905511811024
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=50.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.3093,0.7413,0.1014,0.2464,0.8531,1.6773,2.5,0.0,0.28679245283018867
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=50.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.315,0.7503,0.0979,0.2567,0.8634,1.8794,2.5,0.0,0.2851985559566787
+oper1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=50.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3273,0.7695,0.093,0.2814,0.878,2.3062,2.5,0.0,0.3003412969283277
+oper1,inputs=tr25+rain_hours_6+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2925,0.7161,0.0948,0.168,0.8213,0.9402,2.5,0.0,0.248868778280543
+oper1,inputs=tr25+rain_hours_6+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.2958,0.7192,0.1014,0.1948,0.8255,1.1165,2.5,0.0,0.2643171806167401
+oper1,inputs=tr25+rain_hours_6+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.3001,0.7265,0.1002,0.2093,0.8386,1.2969,2.5,0.0,0.28270042194092826
+oper1,inputs=tr25+rain_hours_6+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3033,0.731,0.1027,0.2289,0.843,1.4577,2.5,0.0,0.2793522267206478
+oper1,inputs=tr25+rain_hours_6+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3125,0.7443,0.1012,0.2577,0.8572,1.8052,2.5,0.0,0.2867647058823529
+oper1,inputs=tr25+rain_hours_6;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2955,0.7156,0.0874,0.1464,0.8216,0.8206,2.5,0.0,0.23684210526315788
+oper1,inputs=tr25+rain_hours_6;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.2987,0.7203,0.0899,0.1639,0.834,0.9876,2.5,0.0,0.23931623931623933
+oper1,inputs=tr25+rain_hours_6;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.303,0.7258,0.0931,0.1866,0.8433,1.1907,2.5,0.0,0.26141078838174275
+oper1,inputs=tr25+rain_hours_6;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3092,0.7352,0.0957,0.2144,0.8526,1.4546,2.5,0.0,0.2755905511811024
+oper1,inputs=tr25+rain_hours_6;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.321,0.7521,0.097,0.2598,0.8659,1.9371,2.5,0.0,0.30685920577617326
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2844,0.7194,0.1047,0.2082,0.8262,1.1979,2.5,0.0,0.2857142857142857
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.29,0.7278,0.103,0.2278,0.8417,1.4392,2.5,0.0,0.2962962962962963
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.296,0.7371,0.1041,0.2536,0.8498,1.6887,2.5,0.0,0.29457364341085274
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3021,0.7462,0.105,0.2784,0.8558,1.9299,2.5,0.0,0.32342007434944237
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.313,0.7638,0.104,0.3165,0.8658,2.3588,2.5,0.0,0.3059210526315789
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+sdist;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2848,0.71,0.1078,0.1938,0.8046,0.9918,2.5,0.0,0.2830188679245283
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+sdist;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.2879,0.7152,0.1084,0.2093,0.8163,1.1392,2.5,0.0,0.2882882882882883
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+sdist;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.2914,0.721,0.1087,0.2258,0.8266,1.3021,2.5,0.0,0.28879310344827586
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+sdist;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.2955,0.7267,0.1065,0.2381,0.8385,1.4742,2.5,0.0,0.2987551867219917
+oper1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+sdist;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3072,0.7431,0.1041,0.2763,0.8568,1.9299,2.5,0.0,0.3155893536121673
+oper1,inputs=tr25+intensity_lag1+rain_hours_24+wspd;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2969,0.7244,0.0914,0.1701,0.8352,1.032,2.5,0.0,0.24675324675324675
+oper1,inputs=tr25+intensity_lag1+rain_hours_24+wspd;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.3003,0.73,0.0882,0.1753,0.8492,1.1619,2.5,0.0,0.24380165289256198
+oper1,inputs=tr25+intensity_lag1+rain_hours_24+wspd;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.3038,0.7356,0.0893,0.1897,0.8557,1.3144,2.5,0.0,0.2693877551020408
+oper1,inputs=tr25+intensity_lag1+rain_hours_24+wspd;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3075,0.7412,0.0917,0.2093,0.8596,1.4907,2.5,0.0,0.29365079365079366
+oper1,inputs=tr25+intensity_lag1+rain_hours_24+wspd;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3174,0.7566,0.0879,0.2299,0.8753,1.8443,2.5,0.0,0.2962962962962963
+oper1,inputs=tr25_6+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2946,0.7181,0.1027,0.1948,0.8217,1.0928,2.5,0.0,0.2543103448275862
+oper1,inputs=tr25_6+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.3001,0.7265,0.0998,0.2093,0.8398,1.3062,2.5,0.0,0.26666666666666666
+oper1,inputs=tr25_6+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.3046,0.7338,0.1001,0.2258,0.8475,1.4804,2.5,0.0,0.268
+oper1,inputs=tr25_6+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3094,0.7412,0.0998,0.2423,0.8549,1.6701,2.5,0.0,0.27692307692307694
+oper1,inputs=tr25_6+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3189,0.7555,0.0962,0.266,0.8691,2.032,2.5,0.0,0.2988929889298893
+oper1,inputs=tr25_1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2948,0.7181,0.1062,0.199,0.8144,1.0722,2.5,0.0,0.26180257510729615
+oper1,inputs=tr25_1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.299,0.7248,0.1071,0.2186,0.8265,1.2598,2.5,0.0,0.26337448559670784
+oper1,inputs=tr25_1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.303,0.7316,0.1053,0.2299,0.8372,1.4124,2.5,0.0,0.26294820717131473
+oper1,inputs=tr25_1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.307,0.7386,0.1034,0.2412,0.8469,1.5753,2.5,0.0,0.2751937984496124
+oper1,inputs=tr25_1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3171,0.7535,0.0978,0.2619,0.8649,1.9381,2.5,0.0,0.2898550724637681
+oper1,inputs=s25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2956,0.719,0.1044,0.1928,0.8147,1.0402,2.5,0.0,0.24675324675324675
+oper1,inputs=s25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.3003,0.7262,0.1027,0.2082,0.8314,1.2351,2.5,0.0,0.2603305785123967
+oper1,inputs=s25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.3046,0.7326,0.1035,0.2268,0.84,1.4175,2.5,0.0,0.26693227091633465
+oper1,inputs=s25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3078,0.7376,0.1049,0.2433,0.8443,1.5629,2.5,0.0,0.28125
+oper1,inputs=s25+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3184,0.7542,0.0979,0.2619,0.8648,1.9371,2.5,0.0,0.2743682310469314
+oper1,inputs=tr1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 0.75,0.2981,0.7219,0.0955,0.1835,0.8338,1.1041,2.5,0.0,0.2553191489361702
+oper1,inputs=tr1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.0,0.3023,0.7275,0.0994,0.2082,0.8403,1.3041,2.5,0.0,0.2550607287449393
+oper1,inputs=tr1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.25,0.3069,0.7338,0.1,0.2268,0.8482,1.4938,2.5,0.0,0.25680933852140075
+oper1,inputs=tr1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 1.5,0.3112,0.7417,0.0977,0.2361,0.8571,1.6526,2.5,0.0,0.27137546468401486
+oper1,inputs=tr1+rain_hours_6+wspd+rain_hours_24;shrink=20.0;amount=same grid shrink 5;cut=replay pooled bias 2.0,0.3216,0.7599,0.0933,0.2577,0.8724,2.0206,2.5,0.0,0.2846975088967972
+oper2,A_s5;amount=same grid;cut=replay pooled bias 1.0 over last 13 blocks,0.2931,0.7153,0.1064,0.1948,0.8101,1.0258,2.5,0.0,0.2577777777777778
+oper2,A_s5;amount=same grid;cut=replay pooled bias 1.4 over last 13 blocks,0.2989,0.7249,0.1044,0.2144,0.8309,1.268,2.5,0.0,0.2612244897959184
+oper2,A_s5;amount=same grid;cut=replay pooled bias 1.0 over last 8 blocks,0.2934,0.716,0.1061,0.1959,0.8119,1.0412,2.5,0.0,0.25663716814159293
+oper2,A_s5;amount=same grid;cut=replay pooled bias 1.4 over last 8 blocks,0.2999,0.7274,0.1051,0.2196,0.8323,1.3093,2.5,0.0,0.2601626016260163
+oper2,A_s5;amount=same grid;cut=replay pooled bias 1.0 over last 6 blocks,0.2936,0.7163,0.1052,0.1948,0.814,1.0474,2.5,0.0,0.2610619469026549
+oper2,A_s5;amount=same grid;cut=replay pooled bias 1.4 over last 6 blocks,0.3009,0.7284,0.1045,0.2237,0.836,1.3639,2.5,0.0,0.27309236947791166
+oper2,A_s5;amount=same grid;cut=replay pooled bias 1.0 over last 4 blocks,0.2953,0.7194,0.1021,0.1948,0.8234,1.1031,2.5,0.0,0.25316455696202533
+oper2,A_s5;amount=same grid;cut=replay pooled bias 1.4 over last 4 blocks,0.3049,0.7335,0.0998,0.2258,0.8482,1.4876,2.5,0.0,0.26459143968871596
+oper2,A_s20;amount=same grid;cut=replay pooled bias 1.0 over last 13 blocks,0.2984,0.7243,0.1043,0.2124,0.8299,1.2485,2.5,0.0,0.26141078838174275
+oper2,A_s20;amount=same grid;cut=replay pooled bias 1.4 over last 13 blocks,0.3053,0.7357,0.1019,0.233,0.8466,1.5186,2.5,0.0,0.2723735408560311
+oper2,A_s20;amount=same grid;cut=replay pooled bias 1.0 over last 8 blocks,0.2978,0.7231,0.1044,0.2103,0.8283,1.2247,2.5,0.0,0.2572614107883817
+oper2,A_s20;amount=same grid;cut=replay pooled bias 1.4 over last 8 blocks,0.3052,0.736,0.1014,0.2309,0.8469,1.5082,2.5,0.0,0.26953125
+oper2,A_s20;amount=same grid;cut=replay pooled bias 1.0 over last 6 blocks,0.2974,0.7225,0.1032,0.2062,0.8288,1.2041,2.5,0.0,0.2625
+oper2,A_s20;amount=same grid;cut=replay pooled bias 1.4 over last 6 blocks,0.3055,0.736,0.1012,0.232,0.8479,1.5247,2.5,0.0,0.27626459143968873
+oper2,A_s20;amount=same grid;cut=replay pooled bias 1.0 over last 4 blocks,0.2977,0.7233,0.103,0.2062,0.8292,1.2072,2.5,0.0,0.25311203319502074
+oper2,A_s20;amount=same grid;cut=replay pooled bias 1.4 over last 4 blocks,0.3087,0.7402,0.0973,0.232,0.8564,1.6155,2.5,0.0,0.2737642585551331
+oper2,F_s20;amount=same grid;cut=replay pooled bias 1.0 over last 13 blocks,0.2879,0.7152,0.1084,0.2093,0.8163,1.1392,2.5,0.0,0.2882882882882883
+oper2,F_s20;amount=same grid;cut=replay pooled bias 1.4 over last 13 blocks,0.2939,0.7237,0.1085,0.2361,0.8328,1.4124,2.5,0.0,0.2875
+oper2,F_s20;amount=same grid;cut=replay pooled bias 1.0 over last 8 blocks,0.288,0.7153,0.1076,0.2072,0.8171,1.133,2.5,0.0,0.28378378378378377
+oper2,F_s20;amount=same grid;cut=replay pooled bias 1.4 over last 8 blocks,0.2943,0.7245,0.1081,0.2371,0.8343,1.4309,2.5,0.0,0.2875
+oper2,F_s20;amount=same grid;cut=replay pooled bias 1.0 over last 6 blocks,0.288,0.7152,0.108,0.2082,0.8169,1.1371,2.5,0.0,0.28378378378378377
+oper2,F_s20;amount=same grid;cut=replay pooled bias 1.4 over last 6 blocks,0.2949,0.7251,0.1081,0.2402,0.8358,1.4629,2.5,0.0,0.2946058091286307
+oper2,F_s20;amount=same grid;cut=replay pooled bias 1.0 over last 4 blocks,0.2884,0.7164,0.1042,0.2021,0.8229,1.1412,2.5,0.0,0.2927927927927928
+oper2,F_s20;amount=same grid;cut=replay pooled bias 1.4 over last 4 blocks,0.2963,0.7272,0.1062,0.2392,0.8396,1.4907,2.5,0.0,0.29508196721311475
+oper2,E_s20;amount=same grid;cut=replay pooled bias 1.0 over last 13 blocks,0.29,0.7278,0.103,0.2278,0.8417,1.4392,2.5,0.0,0.2962962962962963
+oper2,E_s20;amount=same grid;cut=replay pooled bias 1.4 over last 13 blocks,0.2995,0.7417,0.1059,0.2711,0.8519,1.8309,2.5,0.0,0.32196969696969696
+oper2,E_s20;amount=same grid;cut=replay pooled bias 1.0 over last 8 blocks,0.2891,0.7269,0.1021,0.2216,0.8407,1.3918,2.5,0.0,0.2892561983471074
+oper2,E_s20;amount=same grid;cut=replay pooled bias 1.4 over last 8 blocks,0.2986,0.7405,0.1055,0.267,0.8514,1.7969,2.5,0.0,0.31679389312977096
+oper2,E_s20;amount=same grid;cut=replay pooled bias 1.0 over last 6 blocks,0.2874,0.7242,0.1041,0.2196,0.8348,1.3289,2.5,0.0,0.28870292887029286
+oper2,E_s20;amount=same grid;cut=replay pooled bias 1.4 over last 6 blocks,0.2971,0.7388,0.105,0.2598,0.8503,1.7351,2.5,0.0,0.31153846153846154
+oper2,E_s20;amount=same grid;cut=replay pooled bias 1.0 over last 4 blocks,0.2853,0.721,0.1044,0.2113,0.829,1.2361,2.5,0.0,0.28085106382978725
+oper2,E_s20;amount=same grid;cut=replay pooled bias 1.4 over last 4 blocks,0.2962,0.7379,0.1029,0.2495,0.851,1.6742,2.5,0.0,0.29343629343629346
+oper2,A2_s20;amount=same grid;cut=replay pooled bias 1.0 over last 13 blocks,0.2958,0.7192,0.1014,0.1948,0.8255,1.1165,2.5,0.0,0.2643171806167401
+oper2,A2_s20;amount=same grid;cut=replay pooled bias 1.4 over last 13 blocks,0.3018,0.7293,0.1,0.2155,0.8427,1.3701,2.5,0.0,0.27800829875518673
+oper2,A2_s20;amount=same grid;cut=replay pooled bias 1.0 over last 8 blocks,0.2959,0.719,0.1008,0.1938,0.8264,1.1165,2.5,0.0,0.2643171806167401
+oper2,A2_s20;amount=same grid;cut=replay pooled bias 1.4 over last 8 blocks,0.3022,0.7305,0.1006,0.2186,0.8428,1.3907,2.5,0.0,0.2757201646090535
+oper2,A2_s20;amount=same grid;cut=replay pooled bias 1.0 over last 6 blocks,0.2956,0.7193,0.0998,0.1907,0.8269,1.1021,2.5,0.0,0.26222222222222225
+oper2,A2_s20;amount=same grid;cut=replay pooled bias 1.4 over last 6 blocks,0.3031,0.7305,0.1021,0.2258,0.843,1.4381,2.5,0.0,0.27530364372469635
+oper2,A2_s20;amount=same grid;cut=replay pooled bias 1.0 over last 4 blocks,0.297,0.7217,0.1,0.1959,0.8304,1.1546,2.5,0.0,0.2543103448275862
+oper2,A2_s20;amount=same grid;cut=replay pooled bias 1.4 over last 4 blocks,0.3063,0.7353,0.098,0.2258,0.8523,1.5289,2.5,0.0,0.28174603174603174
+oper2,A_s5;score EWM half-life 0.5 h;cut=replay pooled bias 1.0 over last 8 blocks,0.2934,0.7158,0.1081,0.199,0.8085,1.0392,2.5,0.0,0.2577777777777778
+oper2,A_s5;score EWM half-life 0.5 h;cut=replay pooled bias 1.4 over last 8 blocks,0.3,0.7274,0.1052,0.2196,0.8319,1.3062,2.5,0.0,0.26859504132231404
+oper2,A_s5;score EWM half-life 1.0 h;cut=replay pooled bias 1.0 over last 8 blocks,0.2932,0.7151,0.107,0.1948,0.8083,1.0165,2.5,0.0,0.248868778280543
+oper2,A_s5;score EWM half-life 1.0 h;cut=replay pooled bias 1.4 over last 8 blocks,0.3004,0.7283,0.1027,0.2144,0.8354,1.3031,2.5,0.0,0.25630252100840334
+oper2,A_s5;score EWM half-life 2.0 h;cut=replay pooled bias 1.0 over last 8 blocks,0.2944,0.7172,0.1029,0.1897,0.8166,1.034,2.5,0.0,0.24311926605504589
+oper2,A_s5;score EWM half-life 2.0 h;cut=replay pooled bias 1.4 over last 8 blocks,0.3013,0.7296,0.0981,0.2041,0.8411,1.2845,2.5,0.0,0.24347826086956523
+oper2,F_s20;score EWM half-life 0.5 h;cut=replay pooled bias 1.0 over last 8 blocks,0.2882,0.7151,0.1083,0.2093,0.8168,1.1423,2.5,0.0,0.2825112107623318
+oper2,F_s20;score EWM half-life 0.5 h;cut=replay pooled bias 1.4 over last 8 blocks,0.2946,0.7255,0.1076,0.2371,0.8355,1.4412,2.5,0.0,0.3034188034188034
+oper2,F_s20;score EWM half-life 1.0 h;cut=replay pooled bias 1.0 over last 8 blocks,0.2891,0.7163,0.1064,0.2082,0.8212,1.1649,2.5,0.0,0.2785388127853881
+oper2,F_s20;score EWM half-life 1.0 h;cut=replay pooled bias 1.4 over last 8 blocks,0.2955,0.7267,0.1074,0.2381,0.8364,1.4557,2.5,0.0,0.2875536480686695
+oper2,F_s20;score EWM half-life 2.0 h;cut=replay pooled bias 1.0 over last 8 blocks,0.2908,0.7185,0.1026,0.2041,0.829,1.1938,2.5,0.0,0.27906976744186046
+oper2,F_s20;score EWM half-life 2.0 h;cut=replay pooled bias 1.4 over last 8 blocks,0.2964,0.7271,0.1042,0.2309,0.8403,1.4464,2.5,0.0,0.29646017699115046
+oper2,"A_s5;flagged hours get max(amount,2.5);cut=replay pooled bias 1.0 over last 8 blocks",0.2934,0.716,0.1061,0.1959,0.8119,1.0412,2.5,0.0,0.25663716814159293
+oper2,"A_s5;flagged hours get max(amount,3.0);cut=replay pooled bias 1.0 over last 8 blocks",0.3005,0.7322,0.1061,0.1959,0.8119,1.0412,3.0,0.0,0.2663755458515284
+oper2,"A_s5;flagged hours get max(amount,3.5);cut=replay pooled bias 1.0 over last 8 blocks",0.3081,0.754,0.1061,0.1959,0.8119,1.0412,3.5,0.0,0.2777777777777778
+oper2,"A_s5;flagged hours get max(amount,4.0);cut=replay pooled bias 1.0 over last 8 blocks",0.3161,0.7809,0.1061,0.1959,0.8119,1.0412,4.0,0.0,0.2754237288135593
+oper2,"A_s5;flagged hours get max(amount,4.5);cut=replay pooled bias 1.0 over last 8 blocks",0.3244,0.8123,0.1061,0.1959,0.8119,1.0412,4.5,0.0,0.2803347280334728
+oper2,"A_s5;flagged hours get max(amount,2.5);cut=replay pooled bias 1.4 over last 8 blocks",0.2999,0.7274,0.1051,0.2196,0.8323,1.3093,2.5,0.0,0.2601626016260163
+oper2,"A_s5;flagged hours get max(amount,3.0);cut=replay pooled bias 1.4 over last 8 blocks",0.3093,0.7501,0.1051,0.2196,0.8323,1.3093,3.0,0.0,0.2698412698412698
+oper2,"A_s5;flagged hours get max(amount,3.5);cut=replay pooled bias 1.4 over last 8 blocks",0.3194,0.7793,0.1051,0.2196,0.8323,1.3093,3.5,0.0,0.26744186046511625
+oper2,"A_s5;flagged hours get max(amount,4.0);cut=replay pooled bias 1.4 over last 8 blocks",0.3298,0.8143,0.1051,0.2196,0.8323,1.3093,4.0,0.0,0.2751937984496124
+oper2,"A_s5;flagged hours get max(amount,4.5);cut=replay pooled bias 1.4 over last 8 blocks",0.3408,0.8543,0.1051,0.2196,0.8323,1.3093,4.5,0.0,0.277992277992278
+oper3,A variant: base A;shrink=2.0;cut=replay pooled bias 1.0 over last 8 blocks,0.2918,0.7132,0.1084,0.1928,0.8015,0.9711,2.5,0.0,0.2556053811659193
+oper3,A variant: base A;shrink=2.0;cut=replay pooled bias 1.4 over last 8 blocks,0.298,0.7245,0.1041,0.2103,0.829,1.2299,2.5,0.0,0.2625
+oper3,A variant: base A;shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks,0.2934,0.716,0.1061,0.1959,0.8119,1.0412,2.5,0.0,0.25663716814159293
+oper3,A variant: base A;shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks,0.2999,0.7274,0.1051,0.2196,0.8323,1.3093,2.5,0.0,0.2601626016260163
+oper3,A;amount shrink 2.0;cut=replay pooled bias 1.0 over last 8 blocks,0.2938,0.716,0.1061,0.1959,0.8119,1.0412,2.5,0.0,0.2599118942731278
+oper3,A;amount shrink 20.0;cut=replay pooled bias 1.0 over last 8 blocks,0.2923,0.716,0.1061,0.1959,0.8119,1.0412,2.5,0.0,0.25339366515837103
+oper3,A variant: base A;shrink=10.0;cut=replay pooled bias 1.0 over last 8 blocks,0.2955,0.7196,0.1037,0.2,0.8227,1.1278,2.5,0.0,0.24892703862660945
+oper3,A variant: base A;shrink=10.0;cut=replay pooled bias 1.4 over last 8 blocks,0.3021,0.7315,0.1037,0.2247,0.8385,1.3918,2.5,0.0,0.26506024096385544
+oper3,"A variant: tr25 4 terms (0,.6,.9,1);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2972,0.7196,0.1061,0.2052,0.8197,1.1381,2.5,0.0,0.2663755458515284
+oper3,"A variant: tr25 4 terms (0,.6,.9,1);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.3046,0.733,0.1012,0.2227,0.8435,1.4227,2.5,0.0,0.2682926829268293
+oper3,"A variant: tr25 (0,.5,.9,.99,1);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2947,0.718,0.101,0.1856,0.8187,1.0237,2.5,0.0,0.22666666666666666
+oper3,"A variant: tr25 (0,.5,.9,.99,1);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.3023,0.7309,0.0988,0.2103,0.8428,1.3381,2.5,0.0,0.2388663967611336
+oper3,"A variant: tr25 6 terms (0,.3,.6,.8,.95,1);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2922,0.7164,0.1049,0.1948,0.8147,1.0515,2.5,0.0,0.2599118942731278
+oper3,"A variant: tr25 6 terms (0,.3,.6,.8,.95,1);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.2985,0.7278,0.1038,0.2175,0.8342,1.3124,2.5,0.0,0.2631578947368421
+oper3,"A variant: wspd q(0,.5,.9,1);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2923,0.7135,0.1054,0.1856,0.8037,0.9454,2.5,0.0,0.248868778280543
+oper3,"A variant: wspd q(0,.5,.9,1);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.2984,0.7246,0.1054,0.2124,0.827,1.2278,2.5,0.0,0.26556016597510373
+oper3,"A variant: wspd f(8,16,30);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2916,0.7118,0.1072,0.1887,0.8011,0.9485,2.5,0.0,0.2602739726027397
+oper3,"A variant: wspd f(8,16,30);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.2995,0.7268,0.1021,0.2103,0.8344,1.2701,2.5,0.0,0.25206611570247933
+oper3,"A variant: wspd f(5,25);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2932,0.7139,0.1032,0.1856,0.8113,0.9835,2.5,0.0,0.2669683257918552
+oper3,"A variant: wspd f(5,25);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.2997,0.7258,0.1003,0.2062,0.8366,1.2619,2.5,0.0,0.26359832635983266
+oper3,"A variant: rh6 f(0,2,6);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2974,0.7155,0.1085,0.1969,0.8055,1.0124,2.5,0.0,0.24778761061946902
+oper3,"A variant: rh6 f(0,2,6);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.3045,0.7283,0.1041,0.2155,0.8323,1.2845,2.5,0.0,0.26359832635983266
+oper3,"A variant: rh6 f(0,1,2,4,6);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2922,0.7156,0.1067,0.1948,0.8093,1.0216,2.5,0.0,0.25663716814159293
+oper3,"A variant: rh6 f(0,1,2,4,6);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.2998,0.7293,0.1014,0.2144,0.8386,1.3289,2.5,0.0,0.2612244897959184
+oper3,"A variant: rh24 f(0,3,12,24);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.2955,0.718,0.1034,0.1928,0.8176,1.0567,2.5,0.0,0.25862068965517243
+oper3,"A variant: rh24 f(0,3,12,24);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.3022,0.729,0.104,0.2216,0.8363,1.3536,2.5,0.0,0.27419354838709675
+oper3,"A variant: rh24 f(0,6,24);shrink=5.0;cut=replay pooled bias 1.0 over last 8 blocks",0.299,0.7175,0.1036,0.1948,0.8188,1.0753,2.5,0.0,0.2608695652173913
+oper3,"A variant: rh24 f(0,6,24);shrink=5.0;cut=replay pooled bias 1.4 over last 8 blocks",0.3051,0.7288,0.1039,0.2206,0.8358,1.3433,2.5,0.0,0.2661290322580645
+oper3,"A_s5;two levels: 2.5 at bias 1.0, 5.0 at 5mm-bias 0.25",0.2997,0.7358,0.1061,0.1959,0.8119,1.0412,5.0,0.08134920634920635,0.2555066079295154
+oper3,"A_s5;two levels: 2.5 at bias 1.0, 5.0 at 5mm-bias 0.5",0.3055,0.756,0.1061,0.1959,0.8119,1.0412,5.0,0.078003120124805,0.2555066079295154
+oper3,"A_s5;two levels: 2.5 at bias 1.0, 5.0 at 5mm-bias 1.0",0.3125,0.7797,0.1061,0.1959,0.8119,1.0412,5.0,0.0821917808219178,0.25877192982456143
+oper3,"A_s5;two levels: 2.5 at bias 1.4, 5.0 at 5mm-bias 0.25",0.3062,0.747,0.1051,0.2196,0.8323,1.3093,5.0,0.08134920634920635,0.25806451612903225
+oper3,"A_s5;two levels: 2.5 at bias 1.4, 5.0 at 5mm-bias 0.5",0.312,0.7667,0.1051,0.2196,0.8323,1.3093,5.0,0.078003120124805,0.25806451612903225
+oper3,"A_s5;two levels: 2.5 at bias 1.4, 5.0 at 5mm-bias 1.0",0.3192,0.7909,0.1051,0.2196,0.8323,1.3093,5.0,0.08178438661710037,0.2620967741935484
+oper4,A_s5;levels: 2.5 at bias 1.0; 5.0 ranked by s5 at 5mm-bias 0.15,0.2981,0.7302,0.1061,0.1959,0.8119,1.0412,5.0,0.08172043010752689,0.25663716814159293
+oper4,A_s5;levels: 2.5 at bias 1.0; 5.0 ranked by s5 at 5mm-bias 0.25,0.2997,0.7358,0.1061,0.1959,0.8119,1.0412,5.0,0.08134920634920635,0.2555066079295154
+oper4,A_s5;levels: 2.5 at bias 1.0; 5.0 ranked by s5 at 5mm-bias 0.5,0.3055,0.756,0.1061,0.1959,0.8119,1.0412,5.0,0.078003120124805,0.2555066079295154
+oper4,A_s5;levels: 2.5 at bias 1.0; 5.0 ranked by s at 5mm-bias 0.15,0.2958,0.7224,0.1061,0.1959,0.8119,1.0412,5.0,0.08333333333333333,0.25663716814159293
+oper4,A_s5;levels: 2.5 at bias 1.0; 5.0 ranked by s at 5mm-bias 0.25,0.297,0.7262,0.1061,0.1959,0.8119,1.0412,5.0,0.07816091954022988,0.25663716814159293
+oper4,A_s5;levels: 2.5 at bias 1.0; 5.0 ranked by s at 5mm-bias 0.5,0.3021,0.7437,0.1061,0.1959,0.8119,1.0412,5.0,0.07789855072463768,0.25663716814159293
+oper4,A_s5;levels: 2.5 at bias 1.4; 5.0 ranked by s5 at 5mm-bias 0.15,0.3045,0.7414,0.1051,0.2196,0.8323,1.3093,5.0,0.08172043010752689,0.2591093117408907
+oper4,A_s5;levels: 2.5 at bias 1.4; 5.0 ranked by s5 at 5mm-bias 0.25,0.3062,0.747,0.1051,0.2196,0.8323,1.3093,5.0,0.08134920634920635,0.25806451612903225
+oper4,A_s5;levels: 2.5 at bias 1.4; 5.0 ranked by s5 at 5mm-bias 0.5,0.312,0.7667,0.1051,0.2196,0.8323,1.3093,5.0,0.078003120124805,0.25806451612903225
+oper4,A_s5;levels: 2.5 at bias 1.4; 5.0 ranked by s at 5mm-bias 0.15,0.3023,0.7338,0.1051,0.2196,0.8323,1.3093,5.0,0.08333333333333333,0.2601626016260163
+oper4,A_s5;levels: 2.5 at bias 1.4; 5.0 ranked by s at 5mm-bias 0.25,0.3035,0.7375,0.1051,0.2196,0.8323,1.3093,5.0,0.07816091954022988,0.2601626016260163
+oper4,A_s5;levels: 2.5 at bias 1.4; 5.0 ranked by s at 5mm-bias 0.5,0.3086,0.7547,0.1051,0.2196,0.8323,1.3093,5.0,0.07789855072463768,0.2601626016260163
+final_try,balanced as written,0.2912,0.7126,0.1078,0.1897,0.8002,0.9495,2.5,0.0,0.24774774774774774
+final_try,"heavy: REFERENCE=zero, LEVEL5_SHARE=0.25",0.2948,0.7199,0.1063,0.1959,0.8113,1.0381,5.0,0.014492753623188406,0.25663716814159293
+final_grid,gate ref; BIAS_TARGET=1.0; ROOM_USED=0.35,0.2908,0.7119,0.1081,0.1876,0.7969,0.9237,2.5,0.0,0.24434389140271492
+final_grid,gate ref; BIAS_TARGET=1.0; ROOM_USED=0.75,0.2926,0.7148,0.1063,0.1928,0.8084,1.0062,2.5,0.0,0.24444444444444444
+final_grid,gate ref; BIAS_TARGET=1.0; ROOM_USED=1.0,0.2933,0.7156,0.1064,0.1959,0.8111,1.0371,2.5,0.0,0.25663716814159293
+final_grid,gate ref; BIAS_TARGET=0.8; ROOM_USED=0.5,0.2893,0.7095,0.1076,0.1794,0.7881,0.8464,2.5,0.0,0.24770642201834864
+final_grid,gate ref; BIAS_TARGET=1.25; ROOM_USED=0.5,0.2936,0.7163,0.1098,0.2041,0.8081,1.0639,2.5,0.0,0.2687224669603524
+final_grid,zero ref; BIAS_TARGET=1.0; ROOM_USED=0.5; no 5 mm level,0.2933,0.7156,0.1063,0.1959,0.8113,1.0381,2.5,0.0,0.25663716814159293
+final_grid,zero ref; BIAS_TARGET=1.25; ROOM_USED=0.5; no 5 mm level,0.2959,0.7203,0.106,0.2062,0.8209,1.1515,2.5,0.0,0.26382978723404255
+final_grid,zero ref; BIAS_TARGET=1.5; ROOM_USED=0.5; no 5 mm level,0.2974,0.7236,0.1065,0.2134,0.8247,1.2175,2.5,0.0,0.2680851063829787
+final_grid,zero ref; BIAS_TARGET=1.75; ROOM_USED=0.5; no 5 mm level,0.2992,0.7265,0.1047,0.2165,0.8315,1.2845,2.5,0.0,0.26141078838174275
+final_grid,zero ref; BIAS_TARGET=1.0; ROOM_USED=0.5; LEVEL5_SHARE=0.1,0.2936,0.7131,0.1063,0.1959,0.8113,1.0381,5.0,0.05217391304347826,0.25663716814159293
+final_grid,zero ref; BIAS_TARGET=1.0; ROOM_USED=0.5; LEVEL5_SHARE=0.5,0.2959,0.724,0.1063,0.1959,0.8113,1.0381,5.0,0.02406417112299465,0.25663716814159293
+final_grid,gate ref; BIAS_TARGET=1.0; REPLAY_BLOCKS=4,0.2931,0.7159,0.1036,0.1887,0.8133,1.0103,2.5,0.0,0.2391304347826087
+final_grid,gate ref; BIAS_TARGET=1.0; REPLAY_BLOCKS=6,0.2917,0.7134,0.1063,0.1887,0.8043,0.9639,2.5,0.0,0.25
+final_grid,gate ref; BIAS_TARGET=1.0; REPLAY_BLOCKS=12,0.2909,0.712,0.1081,0.1887,0.798,0.934,2.5,0.0,0.248868778280543
+final_grid,gate ref; BIAS_TARGET=1.0; SHRINK=2.0,0.2905,0.7107,0.1082,0.1845,0.7926,0.8897,2.5,0.0,0.2409090909090909
+final_grid,gate ref; BIAS_TARGET=1.0; SHRINK=20.0,0.2937,0.718,0.106,0.2021,0.8177,1.1082,2.5,0.0,0.25663716814159293
+level5,zero ref; BIAS_TARGET=1.0; LEVEL5_SHARE=0.1; ROOM_USED=0.5,0.2936,0.7131,0.1063,0.1959,0.8113,1.0381,5.0,0.05217391304347826,0.25663716814159293
+level5,zero ref; BIAS_TARGET=1.0; LEVEL5_SHARE=0.1; ROOM_USED=99.0,0.2954,0.7213,0.1061,0.1959,0.8119,1.0412,5.0,0.07848101265822785,0.25663716814159293
+level5,zero ref; BIAS_TARGET=1.0; LEVEL5_SHARE=0.25; ROOM_USED=0.5,0.2948,0.7199,0.1063,0.1959,0.8113,1.0381,5.0,0.014492753623188406,0.25663716814159293
+level5,zero ref; BIAS_TARGET=1.0; LEVEL5_SHARE=0.25; ROOM_USED=99.0,0.297,0.7262,0.1061,0.1959,0.8119,1.0412,5.0,0.07816091954022988,0.25663716814159293
+level5,zero ref; BIAS_TARGET=1.0; LEVEL5_SHARE=0.5; ROOM_USED=99.0,0.3021,0.7437,0.1061,0.1959,0.8119,1.0412,5.0,0.07789855072463768,0.25663716814159293
+final_grid2,zero ref; BIAS_TARGET=1.0; ROOM_USED=0.5; LEVEL5_SHARE=0.1,0.2936,0.7131,0.1063,0.1959,0.8113,1.0381,5.0,0.05217391304347826,0.25663716814159293
+final_grid2,zero ref; BIAS_TARGET=1.25; ROOM_USED=0.5; LEVEL5_SHARE=0.1,0.2968,0.723,0.106,0.2062,0.8209,1.1515,5.0,0.009146341463414634,0.26382978723404255
+final_grid2,zero ref; BIAS_TARGET=1.5; ROOM_USED=0.5; LEVEL5_SHARE=0.1,0.298,0.7257,0.1065,0.2134,0.8247,1.2175,5.0,0.006349206349206349,0.2680851063829787
+FINAL heavy_class,as delivered,0.2912,0.7126,0.1078,0.1897,0.8002,0.9495,2.5,0.0,0.24774774774774774
+FINAL heavy_class_heavy,as delivered,0.2936,0.7131,0.1063,0.1959,0.8113,1.0381,5.0,0.05217391304347826,0.25663716814159293
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=soft product plain;no marks,0.3056,0.7216,0.0,0.0,,0.0,1.251,0.0,0.07103825136612021
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.3106,0.7157,0.0923,0.1268,0.7464,0.5,2.5,0.0,0.1708542713567839
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.3153,0.7189,0.1048,0.166,0.7785,0.7495,2.5,0.0,0.22115384615384615
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.3205,0.7251,0.1067,0.1928,0.8072,1.0,2.5,0.0,0.2409090909090909
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3269,0.7346,0.1059,0.2155,0.8276,1.2495,2.5,0.0,0.26180257510729615
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3337,0.7453,0.1028,0.233,0.8447,1.5,2.5,0.0,0.2619047619047619
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.348,0.7662,0.0969,0.2649,0.8675,2.0,2.5,0.0,0.2801418439716312
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=amount of the same rule grid;no marks,0.2783,0.6999,0.0,0.0,,0.0,2.116,0.0,0.20588235294117646
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2831,0.7023,0.0923,0.1268,0.7464,0.5,2.5,0.0,0.23557692307692307
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.2874,0.7069,0.1048,0.166,0.7785,0.7495,2.5,0.0,0.24537037037037038
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.2923,0.7139,0.1067,0.1928,0.8072,1.0,2.5,0.0,0.24553571428571427
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.2982,0.7238,0.1059,0.2155,0.8276,1.2495,2.5,0.0,0.2719665271966527
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3046,0.7349,0.1028,0.233,0.8447,1.5,2.5,0.0,0.27626459143968873
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3182,0.7566,0.0969,0.2649,0.8675,2.0,2.5,0.0,0.2939068100358423
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=mean of both;no marks,0.29,0.7071,0.0,0.0,,0.0,1.547,0.0,0.13471502590673576
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2952,0.7059,0.0923,0.1268,0.7464,0.5,2.5,0.0,0.19900497512437812
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.2997,0.7101,0.1048,0.166,0.7785,0.7495,2.5,0.0,0.22748815165876776
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.3048,0.7168,0.1067,0.1928,0.8072,1.0,2.5,0.0,0.25229357798165136
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.311,0.7267,0.1059,0.2155,0.8276,1.2495,2.5,0.0,0.2692307692307692
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3177,0.7376,0.1028,0.233,0.8447,1.5,2.5,0.0,0.2677165354330709
+cost1,inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3317,0.7592,0.0969,0.2649,0.8675,2.0,2.5,0.0,0.2939068100358423
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=soft product plain;no marks,0.3056,0.7216,0.0,0.0,,0.0,1.251,0.0,0.07103825136612021
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.3127,0.7251,0.0675,0.0948,0.8103,0.5,2.5,0.0,0.20812182741116753
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.3181,0.7306,0.0781,0.1268,0.8308,0.7495,2.5,0.0,0.23333333333333334
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.324,0.7344,0.085,0.1567,0.8433,1.0,2.5,0.0,0.24545454545454545
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3285,0.7387,0.0948,0.1948,0.8441,1.2495,2.5,0.0,0.25877192982456143
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3331,0.7423,0.1043,0.2361,0.8426,1.5,2.5,0.0,0.2674897119341564
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3455,0.7585,0.109,0.2948,0.8526,2.0,2.5,0.0,0.2915129151291513
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=amount of the same rule grid;no marks,0.2622,0.6963,0.0,0.0,,0.0,1.976,0.0,0.24489795918367346
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2685,0.7032,0.0675,0.0948,0.8103,0.5,2.5,0.0,0.265
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.2732,0.7097,0.0781,0.1268,0.8308,0.7495,2.5,0.0,0.26540284360189575
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.2785,0.7151,0.085,0.1567,0.8433,1.0,2.5,0.0,0.2772727272727273
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.2827,0.7205,0.0948,0.1948,0.8441,1.2495,2.5,0.0,0.27155172413793105
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.2871,0.7253,0.1043,0.2361,0.8426,1.5,2.5,0.0,0.291497975708502
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.2986,0.7427,0.109,0.2948,0.8526,2.0,2.5,0.0,0.3161764705882353
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=mean of both;no marks,0.2812,0.7042,0.0,0.0,,0.0,1.423,0.0,0.16129032258064516
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2884,0.71,0.0675,0.0948,0.8103,0.5,2.5,0.0,0.22613065326633167
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.2935,0.7162,0.0781,0.1268,0.8308,0.7495,2.5,0.0,0.24757281553398058
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.2991,0.7211,0.085,0.1567,0.8433,1.0,2.5,0.0,0.2626728110599078
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3035,0.726,0.0948,0.1948,0.8441,1.2495,2.5,0.0,0.2687224669603524
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3081,0.7304,0.1043,0.2361,0.8426,1.5,2.5,0.0,0.2816326530612245
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+conv+sdist;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3202,0.7474,0.109,0.2948,0.8526,2.0,2.5,0.0,0.3048327137546468
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=soft product plain;no marks,0.3056,0.7216,0.0,0.0,,0.0,1.251,0.0,0.07103825136612021
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.3117,0.7178,0.0858,0.1186,0.7629,0.5,2.5,0.0,0.18137254901960784
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.3173,0.7254,0.0878,0.1412,0.8116,0.7495,2.5,0.0,0.20642201834862386
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.3223,0.7308,0.0948,0.1732,0.8268,1.0,2.5,0.0,0.24347826086956523
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3287,0.7389,0.0937,0.1928,0.8457,1.2495,2.5,0.0,0.2530612244897959
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3352,0.7466,0.0978,0.2227,0.8515,1.5,2.5,0.0,0.25384615384615383
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3482,0.7634,0.0977,0.267,0.8665,2.0,2.5,0.0,0.2857142857142857
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=amount of the same rule grid;no marks,0.2836,0.7021,0.0,0.0,,0.0,2.176,0.0,0.205
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2891,0.7052,0.0858,0.1186,0.7629,0.5,2.5,0.0,0.2358490566037736
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.2939,0.7129,0.0878,0.1412,0.8116,0.7495,2.5,0.0,0.2420091324200913
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.2985,0.7195,0.0948,0.1732,0.8268,1.0,2.5,0.0,0.2446351931330472
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3042,0.728,0.0937,0.1928,0.8457,1.2495,2.5,0.0,0.2674897119341564
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.31,0.7363,0.0978,0.2227,0.8515,1.5,2.5,0.0,0.28346456692913385
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3222,0.7543,0.0977,0.267,0.8665,2.0,2.5,0.0,0.30604982206405695
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=mean of both;no marks,0.2926,0.7084,0.0,0.0,,0.0,1.539,0.0,0.13089005235602094
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2987,0.7086,0.0858,0.1186,0.7629,0.5,2.5,0.0,0.20588235294117646
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.304,0.7165,0.0878,0.1412,0.8116,0.7495,2.5,0.0,0.22727272727272727
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.3088,0.7227,0.0948,0.1732,0.8268,1.0,2.5,0.0,0.2413793103448276
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.315,0.7311,0.0937,0.1928,0.8457,1.2495,2.5,0.0,0.25925925925925924
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3212,0.7393,0.0978,0.2227,0.8515,1.5,2.5,0.0,0.26171875
+cost1,inputs=tr25+rain_hours_6;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3338,0.7569,0.0977,0.267,0.8665,2.0,2.5,0.0,0.3
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=soft product plain;no marks,0.3056,0.7216,0.0,0.0,,0.0,1.251,0.0,0.07103825136612021
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.3123,0.7205,0.073,0.1021,0.7959,0.5,2.5,0.0,0.2028985507246377
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.3185,0.7299,0.0761,0.1237,0.8349,0.7495,2.5,0.0,0.2361111111111111
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.3243,0.7374,0.0844,0.1557,0.8443,1.0,2.5,0.0,0.26382978723404255
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3304,0.744,0.0872,0.1804,0.8556,1.2495,2.5,0.0,0.27091633466135456
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3373,0.7522,0.0879,0.2021,0.8653,1.5,2.5,0.0,0.2744360902255639
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3501,0.7681,0.0915,0.2515,0.8742,2.0,2.5,0.0,0.30612244897959184
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=amount of the same rule grid;no marks,0.2692,0.6975,0.001,0.001,0.0,0.001,2.533,0.0,0.19689119170984457
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2752,0.7035,0.073,0.1021,0.7959,0.5,2.533,0.0,0.23809523809523808
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.2806,0.7135,0.0761,0.1237,0.8349,0.7495,2.533,0.0,0.27314814814814814
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.2857,0.7218,0.0844,0.1557,0.8443,1.0,2.533,0.0,0.2838983050847458
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.2914,0.7294,0.0872,0.1804,0.8556,1.2495,2.533,0.0,0.30364372469635625
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.2976,0.738,0.0879,0.2021,0.8653,1.5,2.533,0.0,0.30038022813688214
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3095,0.7551,0.0915,0.2515,0.8742,2.0,2.533,0.0,0.33691756272401435
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=mean of both;no marks,0.2847,0.7047,0.0,0.0,,0.0,1.69,0.0,0.12698412698412698
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2914,0.708,0.073,0.1021,0.7959,0.5,2.5,0.0,0.22115384615384615
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.2973,0.718,0.0761,0.1237,0.8349,0.7495,2.5,0.0,0.25462962962962965
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.3028,0.7261,0.0844,0.1557,0.8443,1.0,2.5,0.0,0.26582278481012656
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3088,0.7334,0.0872,0.1804,0.8556,1.2495,2.5,0.0,0.285140562248996
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3154,0.7419,0.0879,0.2021,0.8653,1.5,2.5,0.0,0.2916666666666667
+cost1,inputs=tr25+rain_hours_6+intensity_lag1+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3279,0.7587,0.0915,0.2515,0.8742,2.0,2.5,0.0,0.32517482517482516
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=soft product plain;no marks,0.3056,0.7216,0.0,0.0,,0.0,1.251,0.0,0.07103825136612021
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.3113,0.7183,0.0802,0.1113,0.7773,0.5,2.5,0.0,0.19
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.3164,0.7233,0.0906,0.1454,0.8061,0.7495,2.5,0.0,0.23222748815165878
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.3216,0.7297,0.0992,0.1804,0.8196,1.0,2.5,0.0,0.25339366515837103
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3272,0.7359,0.1026,0.2093,0.8325,1.2495,2.5,0.0,0.27705627705627706
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3331,0.7436,0.1038,0.2351,0.8433,1.5,2.5,0.0,0.2874493927125506
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=soft product plain;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3461,0.7614,0.1052,0.2856,0.8572,2.0,2.5,0.0,0.30685920577617326
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=amount of the same rule grid;no marks,0.2657,0.6966,0.0,0.0,,0.0,2.11,0.0,0.19387755102040816
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2713,0.7009,0.0802,0.1113,0.7773,0.5,2.5,0.0,0.23113207547169812
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.2758,0.7067,0.0906,0.1454,0.8061,0.7495,2.5,0.0,0.24423963133640553
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.2806,0.714,0.0992,0.1804,0.8196,1.0,2.5,0.0,0.27802690582959644
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.2858,0.7212,0.1026,0.2093,0.8325,1.2495,2.5,0.0,0.296137339055794
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.2913,0.7298,0.1038,0.2351,0.8433,1.5,2.5,0.0,0.29959514170040485
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=amount of the same rule grid;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.3034,0.7486,0.1052,0.2856,0.8572,2.0,2.5,0.0,0.32
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=mean of both;no marks,0.2832,0.7045,0.0,0.0,,0.0,1.504,0.0,0.13829787234042554
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.5,0.2891,0.7057,0.0802,0.1113,0.7773,0.5,2.5,0.0,0.21782178217821782
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 0.75,0.294,0.7113,0.0906,0.1454,0.8061,0.7495,2.5,0.0,0.23943661971830985
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.0,0.2991,0.7183,0.0992,0.1804,0.8196,1.0,2.5,0.0,0.26605504587155965
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.25,0.3046,0.7252,0.1026,0.2093,0.8325,1.2495,2.5,0.0,0.2943722943722944
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 1.5,0.3103,0.7335,0.1038,0.2351,0.8433,1.5,2.5,0.0,0.2967479674796748
+cost1,inputs=tr25+rain_hours_6+rain_hours_24+wspd+conv;shrink=20;base=mean of both;cut=pooled rank over the development blocks themselves (not causal) at bias 2.0,0.323,0.7521,0.1052,0.2856,0.8572,2.0,2.5,0.0,0.31386861313868614
+"select1 (ranking only, no amounts)","round 0;inputs=tr25;shrink=20;ROC 0.786;PR 0.074;rank CSI at bias 1: 0.065 (first6 0.046, last5 0.115);at bias 1.5: 0.065",,,0.0653,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=tr1;shrink=20;ROC 0.790;PR 0.067;rank CSI at bias 1: 0.054 (first6 0.043, last5 0.124);at bias 1.5: 0.061",,,0.0543,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=tr05;shrink=20;ROC 0.787;PR 0.063;rank CSI at bias 1: 0.043 (first6 0.043, last5 0.125);at bias 1.5: 0.060",,,0.043,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=s25;shrink=20;ROC 0.782;PR 0.068;rank CSI at bias 1: 0.061 (first6 0.044, last5 0.107);at bias 1.5: 0.063",,,0.0613,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=s1;shrink=20;ROC 0.789;PR 0.064;rank CSI at bias 1: 0.052 (first6 0.044, last5 0.103);at bias 1.5: 0.060",,,0.0521,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=pres;shrink=20;ROC 0.729;PR 0.049;rank CSI at bias 1: 0.028 (first6 0.037, last5 0.035);at bias 1.5: 0.030",,,0.0281,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=dwpt;shrink=20;ROC 0.706;PR 0.035;rank CSI at bias 1: 0.009 (first6 0.014, last5 0.010);at bias 1.5: 0.014",,,0.0094,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=rhum;shrink=20;ROC 0.671;PR 0.034;rank CSI at bias 1: 0.013 (first6 0.018, last5 0.007);at bias 1.5: 0.013",,,0.0125,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=temp;shrink=20;ROC 0.643;PR 0.031;rank CSI at bias 1: 0.022 (first6 0.010, last5 0.017);at bias 1.5: 0.021",,,0.0221,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=wspd;shrink=20;ROC 0.555;PR 0.023;rank CSI at bias 1: 0.007 (first6 0.004, last5 0.019);at bias 1.5: 0.009",,,0.0073,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=sdist;shrink=20;ROC 0.722;PR 0.047;rank CSI at bias 1: 0.042 (first6 0.045, last5 0.021);at bias 1.5: 0.037",,,0.0425,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=hsh;shrink=20;ROC 0.511;PR 0.020;rank CSI at bias 1: 0.006 (first6 0.007, last5 0.007);at bias 1.5: 0.007",,,0.0062,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=cb;shrink=20;ROC 0.451;PR 0.029;rank CSI at bias 1: 0.043 (first6 0.047, last5 0.035);at bias 1.5: 0.062",,,0.043,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=tcu;shrink=20;ROC 0.406;PR 0.022;rank CSI at bias 1: 0.039 (first6 0.036, last5 0.044);at bias 1.5: 0.032",,,0.0391,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=conv;shrink=20;ROC 0.478;PR 0.035;rank CSI at bias 1: 0.048 (first6 0.040, last5 0.049);at bias 1.5: 0.057",,,0.0475,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=intensity_lag1;shrink=20;ROC 0.620;PR 0.051;rank CSI at bias 1: 0.054 (first6 0.058, last5 0.050);at bias 1.5: 0.065",,,0.0538,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=rain_hours_6;shrink=20;ROC 0.688;PR 0.054;rank CSI at bias 1: 0.054 (first6 0.052, last5 0.040);at bias 1.5: 0.060",,,0.0538,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=rain_hours_24;shrink=20;ROC 0.710;PR 0.047;rank CSI at bias 1: 0.039 (first6 0.017, last5 0.069);at bias 1.5: 0.043",,,0.0385,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=thunder_hours_6;shrink=20;ROC 0.494;PR 0.032;rank CSI at bias 1: 0.041 (first6 0.039, last5 0.056);at bias 1.5: 0.044",,,0.0408,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=thunder_lag1;shrink=20;ROC 0.458;PR 0.025;rank CSI at bias 1: 0.049 (first6 0.050, last5 0.044);at bias 1.5: 0.042",,,0.0492,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=rain_lag1;shrink=20;ROC 0.615;PR 0.039;rank CSI at bias 1: 0.013 (first6 0.021, last5 0.023);at bias 1.5: 0.020",,,0.0131,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=cloud_base;shrink=20;ROC 0.623;PR 0.030;rank CSI at bias 1: 0.013 (first6 0.016, last5 0.014);at bias 1.5: 0.015",,,0.0131,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=cloud_low;shrink=20;ROC 0.560;PR 0.028;rank CSI at bias 1: 0.006 (first6 0.005, last5 0.021);at bias 1.5: 0.013",,,0.0062,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=cloud_cover;shrink=20;ROC 0.560;PR 0.022;rank CSI at bias 1: 0.009 (first6 0.011, last5 0.008);at bias 1.5: 0.007",,,0.0094,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=ceiling;shrink=20;ROC 0.571;PR 0.025;rank CSI at bias 1: 0.006 (first6 0.004, last5 0.026);at bias 1.5: 0.010",,,0.0057,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=vis;shrink=20;ROC 0.491;PR 0.020;rank CSI at bias 1: 0.009 (first6 0.007, last5 0.014);at bias 1.5: 0.007",,,0.0094,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=vis_d1;shrink=20;ROC 0.499;PR 0.022;rank CSI at bias 1: 0.014 (first6 0.010, last5 0.022);at bias 1.5: 0.015",,,0.0136,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=temp_d1;shrink=20;ROC 0.514;PR 0.023;rank CSI at bias 1: 0.022 (first6 0.022, last5 0.023);at bias 1.5: 0.028",,,0.0221,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=temp_d3;shrink=20;ROC 0.500;PR 0.019;rank CSI at bias 1: 0.006 (first6 0.011, last5 0.016);at bias 1.5: 0.006",,,0.0062,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=rhum_d3;shrink=20;ROC 0.480;PR 0.019;rank CSI at bias 1: 0.010 (first6 0.010, last5 0.003);at bias 1.5: 0.010",,,0.0104,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=pres_d3;shrink=20;ROC 0.449;PR 0.018;rank CSI at bias 1: 0.004 (first6 0.005, last5 0.007);at bias 1.5: 0.004",,,0.0041,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=wind_east;shrink=20;ROC 0.547;PR 0.025;rank CSI at bias 1: 0.020 (first6 0.009, last5 0.054);at bias 1.5: 0.016",,,0.02,,,1.0,,,
+"select1 (ranking only, no amounts)","round 0;inputs=wind_north;shrink=20;ROC 0.511;PR 0.020;rank CSI at bias 1: 0.002 (first6 0.003, last5 0.005);at bias 1.5: 0.002",,,0.0015,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+tr1;shrink=20;ROC 0.787;PR 0.069;rank CSI at bias 1: 0.065 (first6 0.043, last5 0.118);at bias 1.5: 0.064",,,0.0648,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+tr05;shrink=20;ROC 0.788;PR 0.068;rank CSI at bias 1: 0.064 (first6 0.043, last5 0.124);at bias 1.5: 0.064",,,0.0636,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+s25;shrink=20;ROC 0.789;PR 0.074;rank CSI at bias 1: 0.065 (first6 0.045, last5 0.115);at bias 1.5: 0.063",,,0.0653,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+s1;shrink=20;ROC 0.793;PR 0.071;rank CSI at bias 1: 0.064 (first6 0.043, last5 0.115);at bias 1.5: 0.064",,,0.0636,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+pres;shrink=20;ROC 0.784;PR 0.083;rank CSI at bias 1: 0.067 (first6 0.051, last5 0.111);at bias 1.5: 0.065",,,0.0671,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+dwpt;shrink=20;ROC 0.784;PR 0.074;rank CSI at bias 1: 0.061 (first6 0.043, last5 0.120);at bias 1.5: 0.065",,,0.0607,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+rhum;shrink=20;ROC 0.790;PR 0.071;rank CSI at bias 1: 0.060 (first6 0.044, last5 0.122);at bias 1.5: 0.066",,,0.0601,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+temp;shrink=20;ROC 0.786;PR 0.082;rank CSI at bias 1: 0.073 (first6 0.050, last5 0.117);at bias 1.5: 0.068",,,0.073,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+wspd;shrink=20;ROC 0.786;PR 0.076;rank CSI at bias 1: 0.067 (first6 0.038, last5 0.115);at bias 1.5: 0.065",,,0.0665,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+sdist;shrink=20;ROC 0.790;PR 0.082;rank CSI at bias 1: 0.066 (first6 0.061, last5 0.097);at bias 1.5: 0.069",,,0.0659,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+hsh;shrink=20;ROC 0.789;PR 0.072;rank CSI at bias 1: 0.065 (first6 0.039, last5 0.118);at bias 1.5: 0.065",,,0.0653,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+cb;shrink=20;ROC 0.802;PR 0.083;rank CSI at bias 1: 0.069 (first6 0.052, last5 0.103);at bias 1.5: 0.078",,,0.0689,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+tcu;shrink=20;ROC 0.790;PR 0.081;rank CSI at bias 1: 0.076 (first6 0.051, last5 0.130);at bias 1.5: 0.072",,,0.076,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+conv;shrink=20;ROC 0.807;PR 0.088;rank CSI at bias 1: 0.082 (first6 0.071, last5 0.108);at bias 1.5: 0.087",,,0.082,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+intensity_lag1;shrink=20;ROC 0.817;PR 0.120;rank CSI at bias 1: 0.093 (first6 0.065, last5 0.125);at bias 1.5: 0.098",,,0.093,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+rain_hours_6;shrink=20;ROC 0.820;PR 0.120;rank CSI at bias 1: 0.095 (first6 0.061, last5 0.133);at bias 1.5: 0.098",,,0.0948,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+rain_hours_24;shrink=20;ROC 0.818;PR 0.100;rank CSI at bias 1: 0.087 (first6 0.065, last5 0.117);at bias 1.5: 0.090",,,0.0868,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+thunder_hours_6;shrink=20;ROC 0.802;PR 0.079;rank CSI at bias 1: 0.071 (first6 0.050, last5 0.108);at bias 1.5: 0.070",,,0.0706,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+thunder_lag1;shrink=20;ROC 0.795;PR 0.079;rank CSI at bias 1: 0.065 (first6 0.043, last5 0.115);at bias 1.5: 0.075",,,0.0648,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+rain_lag1;shrink=20;ROC 0.817;PR 0.129;rank CSI at bias 1: 0.097 (first6 0.063, last5 0.131);at bias 1.5: 0.094",,,0.0967,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+cloud_base;shrink=20;ROC 0.796;PR 0.074;rank CSI at bias 1: 0.069 (first6 0.043, last5 0.114);at bias 1.5: 0.067",,,0.0695,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+cloud_low;shrink=20;ROC 0.793;PR 0.070;rank CSI at bias 1: 0.057 (first6 0.040, last5 0.110);at bias 1.5: 0.061",,,0.0572,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+cloud_cover;shrink=20;ROC 0.791;PR 0.081;rank CSI at bias 1: 0.053 (first6 0.041, last5 0.089);at bias 1.5: 0.053",,,0.0526,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+ceiling;shrink=20;ROC 0.798;PR 0.086;rank CSI at bias 1: 0.068 (first6 0.047, last5 0.118);at bias 1.5: 0.075",,,0.0683,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+vis;shrink=20;ROC 0.785;PR 0.068;rank CSI at bias 1: 0.061 (first6 0.043, last5 0.117);at bias 1.5: 0.065",,,0.0613,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+vis_d1;shrink=20;ROC 0.786;PR 0.069;rank CSI at bias 1: 0.062 (first6 0.043, last5 0.118);at bias 1.5: 0.062",,,0.0619,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+temp_d1;shrink=20;ROC 0.796;PR 0.076;rank CSI at bias 1: 0.061 (first6 0.047, last5 0.115);at bias 1.5: 0.068",,,0.0613,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+temp_d3;shrink=20;ROC 0.792;PR 0.080;rank CSI at bias 1: 0.066 (first6 0.044, last5 0.111);at bias 1.5: 0.068",,,0.0659,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+rhum_d3;shrink=20;ROC 0.791;PR 0.075;rank CSI at bias 1: 0.069 (first6 0.046, last5 0.113);at bias 1.5: 0.067",,,0.0695,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+pres_d3;shrink=20;ROC 0.784;PR 0.072;rank CSI at bias 1: 0.054 (first6 0.043, last5 0.111);at bias 1.5: 0.058",,,0.0538,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+wind_east;shrink=20;ROC 0.785;PR 0.105;rank CSI at bias 1: 0.068 (first6 0.052, last5 0.125);at bias 1.5: 0.071",,,0.0677,,,1.0,,,
+"select1 (ranking only, no amounts)","round 1;inputs=tr25+wind_north;shrink=20;ROC 0.795;PR 0.093;rank CSI at bias 1: 0.071 (first6 0.052, last5 0.125);at bias 1.5: 0.070",,,0.0712,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+tr1;shrink=20;ROC 0.815;PR 0.113;rank CSI at bias 1: 0.091 (first6 0.058, last5 0.134);at bias 1.5: 0.094",,,0.0911,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+tr05;shrink=20;ROC 0.815;PR 0.113;rank CSI at bias 1: 0.092 (first6 0.058, last5 0.130);at bias 1.5: 0.094",,,0.0923,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+s25;shrink=20;ROC 0.819;PR 0.114;rank CSI at bias 1: 0.094 (first6 0.058, last5 0.140);at bias 1.5: 0.098",,,0.0942,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+s1;shrink=20;ROC 0.820;PR 0.114;rank CSI at bias 1: 0.092 (first6 0.056, last5 0.140);at bias 1.5: 0.094",,,0.0923,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+pres;shrink=20;ROC 0.819;PR 0.119;rank CSI at bias 1: 0.095 (first6 0.063, last5 0.133);at bias 1.5: 0.096",,,0.0954,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+dwpt;shrink=20;ROC 0.818;PR 0.115;rank CSI at bias 1: 0.090 (first6 0.057, last5 0.131);at bias 1.5: 0.092",,,0.0899,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+rhum;shrink=20;ROC 0.815;PR 0.117;rank CSI at bias 1: 0.089 (first6 0.055, last5 0.135);at bias 1.5: 0.094",,,0.0893,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+temp;shrink=20;ROC 0.822;PR 0.110;rank CSI at bias 1: 0.095 (first6 0.061, last5 0.134);at bias 1.5: 0.094",,,0.0948,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+wspd;shrink=20;ROC 0.819;PR 0.116;rank CSI at bias 1: 0.101 (first6 0.069, last5 0.144);at bias 1.5: 0.104",,,0.101,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+sdist;shrink=20;ROC 0.830;PR 0.110;rank CSI at bias 1: 0.086 (first6 0.075, last5 0.101);at bias 1.5: 0.097",,,0.0862,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+hsh;shrink=20;ROC 0.821;PR 0.107;rank CSI at bias 1: 0.096 (first6 0.057, last5 0.140);at bias 1.5: 0.098",,,0.096,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+cb;shrink=20;ROC 0.832;PR 0.120;rank CSI at bias 1: 0.091 (first6 0.062, last5 0.128);at bias 1.5: 0.096",,,0.0911,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+tcu;shrink=20;ROC 0.823;PR 0.121;rank CSI at bias 1: 0.094 (first6 0.062, last5 0.134);at bias 1.5: 0.096",,,0.0942,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+conv;shrink=20;ROC 0.836;PR 0.124;rank CSI at bias 1: 0.097 (first6 0.070, last5 0.130);at bias 1.5: 0.101",,,0.0967,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+intensity_lag1;shrink=20;ROC 0.822;PR 0.105;rank CSI at bias 1: 0.089 (first6 0.054, last5 0.130);at bias 1.5: 0.092",,,0.0893,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+rain_hours_24;shrink=20;ROC 0.825;PR 0.113;rank CSI at bias 1: 0.099 (first6 0.074, last5 0.133);at bias 1.5: 0.102",,,0.0992,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+thunder_hours_6;shrink=20;ROC 0.824;PR 0.110;rank CSI at bias 1: 0.090 (first6 0.057, last5 0.134);at bias 1.5: 0.093",,,0.0899,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+thunder_lag1;shrink=20;ROC 0.823;PR 0.117;rank CSI at bias 1: 0.092 (first6 0.058, last5 0.135);at bias 1.5: 0.091",,,0.0917,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+rain_lag1;shrink=20;ROC 0.823;PR 0.123;rank CSI at bias 1: 0.095 (first6 0.071, last5 0.134);at bias 1.5: 0.098",,,0.0954,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+cloud_base;shrink=20;ROC 0.820;PR 0.102;rank CSI at bias 1: 0.094 (first6 0.066, last5 0.133);at bias 1.5: 0.099",,,0.0942,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+cloud_low;shrink=20;ROC 0.823;PR 0.105;rank CSI at bias 1: 0.092 (first6 0.063, last5 0.117);at bias 1.5: 0.100",,,0.0923,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+cloud_cover;shrink=20;ROC 0.813;PR 0.094;rank CSI at bias 1: 0.083 (first6 0.062, last5 0.108);at bias 1.5: 0.099",,,0.0832,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+ceiling;shrink=20;ROC 0.824;PR 0.112;rank CSI at bias 1: 0.093 (first6 0.070, last5 0.121);at bias 1.5: 0.102",,,0.093,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+vis;shrink=20;ROC 0.821;PR 0.112;rank CSI at bias 1: 0.094 (first6 0.060, last5 0.133);at bias 1.5: 0.098",,,0.0942,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+vis_d1;shrink=20;ROC 0.819;PR 0.106;rank CSI at bias 1: 0.095 (first6 0.059, last5 0.138);at bias 1.5: 0.096",,,0.0948,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+temp_d1;shrink=20;ROC 0.828;PR 0.112;rank CSI at bias 1: 0.092 (first6 0.058, last5 0.137);at bias 1.5: 0.098",,,0.0917,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+temp_d3;shrink=20;ROC 0.824;PR 0.117;rank CSI at bias 1: 0.095 (first6 0.063, last5 0.135);at bias 1.5: 0.097",,,0.0948,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+rhum_d3;shrink=20;ROC 0.823;PR 0.114;rank CSI at bias 1: 0.093 (first6 0.060, last5 0.131);at bias 1.5: 0.096",,,0.093,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+pres_d3;shrink=20;ROC 0.818;PR 0.115;rank CSI at bias 1: 0.093 (first6 0.063, last5 0.133);at bias 1.5: 0.100",,,0.093,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+wind_east;shrink=20;ROC 0.817;PR 0.119;rank CSI at bias 1: 0.097 (first6 0.064, last5 0.135);at bias 1.5: 0.100",,,0.0973,,,1.0,,,
+"select1 (ranking only, no amounts)","round 2;inputs=tr25+rain_hours_6+wind_north;shrink=20;ROC 0.820;PR 0.130;rank CSI at bias 1: 0.091 (first6 0.064, last5 0.125);at bias 1.5: 0.099",,,0.0905,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+tr1;shrink=20;ROC 0.815;PR 0.111;rank CSI at bias 1: 0.095 (first6 0.057, last5 0.143);at bias 1.5: 0.101",,,0.0954,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+tr05;shrink=20;ROC 0.815;PR 0.111;rank CSI at bias 1: 0.097 (first6 0.056, last5 0.146);at bias 1.5: 0.101",,,0.0973,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+s25;shrink=20;ROC 0.818;PR 0.114;rank CSI at bias 1: 0.101 (first6 0.065, last5 0.147);at bias 1.5: 0.101",,,0.101,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+s1;shrink=20;ROC 0.819;PR 0.114;rank CSI at bias 1: 0.097 (first6 0.062, last5 0.146);at bias 1.5: 0.102",,,0.0973,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+pres;shrink=20;ROC 0.818;PR 0.116;rank CSI at bias 1: 0.102 (first6 0.067, last5 0.146);at bias 1.5: 0.103",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+dwpt;shrink=20;ROC 0.819;PR 0.113;rank CSI at bias 1: 0.101 (first6 0.063, last5 0.143);at bias 1.5: 0.101",,,0.101,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+rhum;shrink=20;ROC 0.813;PR 0.112;rank CSI at bias 1: 0.097 (first6 0.058, last5 0.150);at bias 1.5: 0.095",,,0.0973,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+temp;shrink=20;ROC 0.822;PR 0.113;rank CSI at bias 1: 0.099 (first6 0.062, last5 0.146);at bias 1.5: 0.101",,,0.0992,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+sdist;shrink=20;ROC 0.831;PR 0.112;rank CSI at bias 1: 0.091 (first6 0.076, last5 0.108);at bias 1.5: 0.107",,,0.0905,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+hsh;shrink=20;ROC 0.818;PR 0.112;rank CSI at bias 1: 0.104 (first6 0.064, last5 0.153);at bias 1.5: 0.096",,,0.1035,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+cb;shrink=20;ROC 0.831;PR 0.117;rank CSI at bias 1: 0.097 (first6 0.062, last5 0.141);at bias 1.5: 0.102",,,0.0967,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+tcu;shrink=20;ROC 0.821;PR 0.113;rank CSI at bias 1: 0.093 (first6 0.054, last5 0.141);at bias 1.5: 0.098",,,0.093,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+conv;shrink=20;ROC 0.834;PR 0.117;rank CSI at bias 1: 0.090 (first6 0.052, last5 0.140);at bias 1.5: 0.098",,,0.0899,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+intensity_lag1;shrink=20;ROC 0.817;PR 0.102;rank CSI at bias 1: 0.087 (first6 0.048, last5 0.135);at bias 1.5: 0.091",,,0.0868,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+rain_hours_24;shrink=20;ROC 0.824;PR 0.117;rank CSI at bias 1: 0.107 (first6 0.084, last5 0.134);at bias 1.5: 0.103",,,0.1067,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+thunder_hours_6;shrink=20;ROC 0.823;PR 0.110;rank CSI at bias 1: 0.094 (first6 0.063, last5 0.130);at bias 1.5: 0.092",,,0.0936,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+thunder_lag1;shrink=20;ROC 0.821;PR 0.115;rank CSI at bias 1: 0.098 (first6 0.066, last5 0.140);at bias 1.5: 0.099",,,0.0979,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+rain_lag1;shrink=20;ROC 0.821;PR 0.119;rank CSI at bias 1: 0.101 (first6 0.073, last5 0.138);at bias 1.5: 0.100",,,0.101,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+cloud_base;shrink=20;ROC 0.818;PR 0.102;rank CSI at bias 1: 0.101 (first6 0.071, last5 0.137);at bias 1.5: 0.100",,,0.101,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+cloud_low;shrink=20;ROC 0.822;PR 0.104;rank CSI at bias 1: 0.095 (first6 0.061, last5 0.137);at bias 1.5: 0.099",,,0.0948,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+cloud_cover;shrink=20;ROC 0.812;PR 0.092;rank CSI at bias 1: 0.086 (first6 0.067, last5 0.111);at bias 1.5: 0.089",,,0.0862,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+ceiling;shrink=20;ROC 0.823;PR 0.112;rank CSI at bias 1: 0.094 (first6 0.067, last5 0.135);at bias 1.5: 0.101",,,0.0936,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+vis;shrink=20;ROC 0.819;PR 0.112;rank CSI at bias 1: 0.097 (first6 0.061, last5 0.140);at bias 1.5: 0.100",,,0.0967,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+vis_d1;shrink=20;ROC 0.817;PR 0.104;rank CSI at bias 1: 0.097 (first6 0.056, last5 0.141);at bias 1.5: 0.099",,,0.0967,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+temp_d1;shrink=20;ROC 0.826;PR 0.110;rank CSI at bias 1: 0.094 (first6 0.059, last5 0.141);at bias 1.5: 0.102",,,0.0936,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+temp_d3;shrink=20;ROC 0.822;PR 0.114;rank CSI at bias 1: 0.097 (first6 0.063, last5 0.143);at bias 1.5: 0.099",,,0.0967,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+rhum_d3;shrink=20;ROC 0.822;PR 0.114;rank CSI at bias 1: 0.099 (first6 0.061, last5 0.144);at bias 1.5: 0.102",,,0.0985,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+pres_d3;shrink=20;ROC 0.816;PR 0.112;rank CSI at bias 1: 0.099 (first6 0.067, last5 0.140);at bias 1.5: 0.101",,,0.0992,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+wind_east;shrink=20;ROC 0.815;PR 0.112;rank CSI at bias 1: 0.094 (first6 0.060, last5 0.138);at bias 1.5: 0.098",,,0.0936,,,1.0,,,
+"select1 (ranking only, no amounts)","round 3;inputs=tr25+rain_hours_6+wspd+wind_north;shrink=20;ROC 0.820;PR 0.134;rank CSI at bias 1: 0.094 (first6 0.067, last5 0.131);at bias 1.5: 0.099",,,0.0942,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+tr1;shrink=20;ROC 0.821;PR 0.114;rank CSI at bias 1: 0.101 (first6 0.067, last5 0.137);at bias 1.5: 0.099",,,0.101,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+tr05;shrink=20;ROC 0.820;PR 0.115;rank CSI at bias 1: 0.099 (first6 0.067, last5 0.137);at bias 1.5: 0.097",,,0.0985,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+s25;shrink=20;ROC 0.822;PR 0.117;rank CSI at bias 1: 0.102 (first6 0.078, last5 0.134);at bias 1.5: 0.101",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+s1;shrink=20;ROC 0.823;PR 0.118;rank CSI at bias 1: 0.105 (first6 0.074, last5 0.143);at bias 1.5: 0.101",,,0.1054,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+pres;shrink=20;ROC 0.826;PR 0.117;rank CSI at bias 1: 0.110 (first6 0.079, last5 0.146);at bias 1.5: 0.104",,,0.1098,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+dwpt;shrink=20;ROC 0.825;PR 0.115;rank CSI at bias 1: 0.103 (first6 0.075, last5 0.128);at bias 1.5: 0.102",,,0.1029,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+rhum;shrink=20;ROC 0.815;PR 0.117;rank CSI at bias 1: 0.094 (first6 0.056, last5 0.144);at bias 1.5: 0.091",,,0.0936,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+temp;shrink=20;ROC 0.828;PR 0.114;rank CSI at bias 1: 0.102 (first6 0.077, last5 0.134);at bias 1.5: 0.104",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist;shrink=20;ROC 0.836;PR 0.115;rank CSI at bias 1: 0.109 (first6 0.083, last5 0.131);at bias 1.5: 0.106",,,0.1086,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+hsh;shrink=20;ROC 0.825;PR 0.115;rank CSI at bias 1: 0.100 (first6 0.064, last5 0.137);at bias 1.5: 0.102",,,0.1004,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+cb;shrink=20;ROC 0.835;PR 0.118;rank CSI at bias 1: 0.104 (first6 0.078, last5 0.135);at bias 1.5: 0.103",,,0.1035,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+tcu;shrink=20;ROC 0.825;PR 0.112;rank CSI at bias 1: 0.096 (first6 0.073, last5 0.133);at bias 1.5: 0.103",,,0.096,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+conv;shrink=20;ROC 0.838;PR 0.118;rank CSI at bias 1: 0.099 (first6 0.069, last5 0.140);at bias 1.5: 0.104",,,0.0992,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+intensity_lag1;shrink=20;ROC 0.822;PR 0.103;rank CSI at bias 1: 0.092 (first6 0.061, last5 0.124);at bias 1.5: 0.093",,,0.0917,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+thunder_hours_6;shrink=20;ROC 0.829;PR 0.111;rank CSI at bias 1: 0.102 (first6 0.082, last5 0.122);at bias 1.5: 0.098",,,0.1023,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+thunder_lag1;shrink=20;ROC 0.826;PR 0.115;rank CSI at bias 1: 0.105 (first6 0.079, last5 0.130);at bias 1.5: 0.098",,,0.1048,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+rain_lag1;shrink=20;ROC 0.826;PR 0.122;rank CSI at bias 1: 0.107 (first6 0.083, last5 0.137);at bias 1.5: 0.105",,,0.1067,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+cloud_base;shrink=20;ROC 0.820;PR 0.104;rank CSI at bias 1: 0.104 (first6 0.083, last5 0.124);at bias 1.5: 0.099",,,0.1035,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+cloud_low;shrink=20;ROC 0.825;PR 0.104;rank CSI at bias 1: 0.093 (first6 0.064, last5 0.125);at bias 1.5: 0.098",,,0.093,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+cloud_cover;shrink=20;ROC 0.810;PR 0.089;rank CSI at bias 1: 0.077 (first6 0.076, last5 0.086);at bias 1.5: 0.085",,,0.0772,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+ceiling;shrink=20;ROC 0.827;PR 0.114;rank CSI at bias 1: 0.102 (first6 0.075, last5 0.120);at bias 1.5: 0.106",,,0.1023,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+vis;shrink=20;ROC 0.825;PR 0.115;rank CSI at bias 1: 0.101 (first6 0.077, last5 0.135);at bias 1.5: 0.100",,,0.101,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+vis_d1;shrink=20;ROC 0.822;PR 0.106;rank CSI at bias 1: 0.102 (first6 0.077, last5 0.133);at bias 1.5: 0.098",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+temp_d1;shrink=20;ROC 0.828;PR 0.111;rank CSI at bias 1: 0.098 (first6 0.075, last5 0.128);at bias 1.5: 0.102",,,0.0979,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+temp_d3;shrink=20;ROC 0.826;PR 0.113;rank CSI at bias 1: 0.104 (first6 0.081, last5 0.131);at bias 1.5: 0.103",,,0.1042,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+rhum_d3;shrink=20;ROC 0.827;PR 0.117;rank CSI at bias 1: 0.102 (first6 0.071, last5 0.138);at bias 1.5: 0.103",,,0.1023,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+pres_d3;shrink=20;ROC 0.821;PR 0.115;rank CSI at bias 1: 0.104 (first6 0.077, last5 0.130);at bias 1.5: 0.103",,,0.1042,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+wind_east;shrink=20;ROC 0.821;PR 0.107;rank CSI at bias 1: 0.101 (first6 0.074, last5 0.135);at bias 1.5: 0.098",,,0.101,,,1.0,,,
+"select1 (ranking only, no amounts)","round 4;inputs=tr25+rain_hours_6+wspd+rain_hours_24+wind_north;shrink=20;ROC 0.823;PR 0.135;rank CSI at bias 1: 0.102 (first6 0.074, last5 0.122);at bias 1.5: 0.100",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+tr1;shrink=20;ROC 0.832;PR 0.113;rank CSI at bias 1: 0.102 (first6 0.078, last5 0.135);at bias 1.5: 0.105",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+tr05;shrink=20;ROC 0.831;PR 0.114;rank CSI at bias 1: 0.102 (first6 0.077, last5 0.131);at bias 1.5: 0.105",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+s25;shrink=20;ROC 0.834;PR 0.117;rank CSI at bias 1: 0.104 (first6 0.079, last5 0.134);at bias 1.5: 0.107",,,0.1035,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+s1;shrink=20;ROC 0.834;PR 0.118;rank CSI at bias 1: 0.104 (first6 0.079, last5 0.133);at bias 1.5: 0.105",,,0.1035,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+pres;shrink=20;ROC 0.835;PR 0.116;rank CSI at bias 1: 0.109 (first6 0.086, last5 0.131);at bias 1.5: 0.109",,,0.1086,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+dwpt;shrink=20;ROC 0.833;PR 0.113;rank CSI at bias 1: 0.100 (first6 0.077, last5 0.115);at bias 1.5: 0.104",,,0.0998,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+rhum;shrink=20;ROC 0.830;PR 0.116;rank CSI at bias 1: 0.102 (first6 0.070, last5 0.134);at bias 1.5: 0.100",,,0.1023,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+temp;shrink=20;ROC 0.839;PR 0.116;rank CSI at bias 1: 0.105 (first6 0.087, last5 0.133);at bias 1.5: 0.113",,,0.1048,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+hsh;shrink=20;ROC 0.835;PR 0.110;rank CSI at bias 1: 0.095 (first6 0.076, last5 0.124);at bias 1.5: 0.104",,,0.0954,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+cb;shrink=20;ROC 0.844;PR 0.115;rank CSI at bias 1: 0.109 (first6 0.078, last5 0.133);at bias 1.5: 0.105",,,0.1092,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+tcu;shrink=20;ROC 0.836;PR 0.111;rank CSI at bias 1: 0.102 (first6 0.081, last5 0.120);at bias 1.5: 0.103",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+conv;shrink=20;ROC 0.846;PR 0.114;rank CSI at bias 1: 0.092 (first6 0.070, last5 0.099);at bias 1.5: 0.111",,,0.0917,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+intensity_lag1;shrink=20;ROC 0.833;PR 0.100;rank CSI at bias 1: 0.090 (first6 0.063, last5 0.117);at bias 1.5: 0.089",,,0.0899,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+thunder_hours_6;shrink=20;ROC 0.839;PR 0.113;rank CSI at bias 1: 0.109 (first6 0.079, last5 0.131);at bias 1.5: 0.101",,,0.1086,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+thunder_lag1;shrink=20;ROC 0.837;PR 0.112;rank CSI at bias 1: 0.108 (first6 0.082, last5 0.131);at bias 1.5: 0.107",,,0.1079,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+rain_lag1;shrink=20;ROC 0.839;PR 0.121;rank CSI at bias 1: 0.110 (first6 0.085, last5 0.143);at bias 1.5: 0.113",,,0.1098,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+cloud_base;shrink=20;ROC 0.835;PR 0.104;rank CSI at bias 1: 0.095 (first6 0.083, last5 0.100);at bias 1.5: 0.100",,,0.0954,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+cloud_low;shrink=20;ROC 0.834;PR 0.103;rank CSI at bias 1: 0.080 (first6 0.071, last5 0.086);at bias 1.5: 0.090",,,0.0802,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+cloud_cover;shrink=20;ROC 0.822;PR 0.091;rank CSI at bias 1: 0.083 (first6 0.078, last5 0.090);at bias 1.5: 0.085",,,0.0832,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+ceiling;shrink=20;ROC 0.839;PR 0.108;rank CSI at bias 1: 0.102 (first6 0.095, last5 0.118);at bias 1.5: 0.108",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+vis;shrink=20;ROC 0.833;PR 0.106;rank CSI at bias 1: 0.104 (first6 0.081, last5 0.118);at bias 1.5: 0.098",,,0.1035,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+vis_d1;shrink=20;ROC 0.833;PR 0.103;rank CSI at bias 1: 0.095 (first6 0.076, last5 0.117);at bias 1.5: 0.100",,,0.0948,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+temp_d1;shrink=20;ROC 0.836;PR 0.109;rank CSI at bias 1: 0.102 (first6 0.082, last5 0.122);at bias 1.5: 0.104",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+temp_d3;shrink=20;ROC 0.836;PR 0.108;rank CSI at bias 1: 0.104 (first6 0.083, last5 0.122);at bias 1.5: 0.106",,,0.1035,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+rhum_d3;shrink=20;ROC 0.839;PR 0.113;rank CSI at bias 1: 0.108 (first6 0.084, last5 0.130);at bias 1.5: 0.109",,,0.1079,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+pres_d3;shrink=20;ROC 0.835;PR 0.114;rank CSI at bias 1: 0.106 (first6 0.086, last5 0.127);at bias 1.5: 0.103",,,0.106,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+wind_east;shrink=20;ROC 0.833;PR 0.105;rank CSI at bias 1: 0.102 (first6 0.074, last5 0.125);at bias 1.5: 0.103",,,0.1016,,,1.0,,,
+"select1 (ranking only, no amounts)","round 5;inputs=tr25+rain_hours_6+wspd+rain_hours_24+sdist+wind_north;shrink=20;ROC 0.833;PR 0.115;rank CSI at bias 1: 0.105 (first6 0.081, last5 0.138);at bias 1.5: 0.108",,,0.1054,,,1.0,,,
+"yardstick, not a strategy","gradient boosting on all 33 inputs + 5 scores + hour + season, walk-forward: ROC 0.849, PR 0.127, best rank CSI 0.116 at bias 1.05, rank CSI at bias 1: 0.114",,,0.114,,,1.0,,,

@@ -1,0 +1,130 @@
+{
+  "station": "VMI0000VVNB",
+  "raw_reports": 189650,
+  "first_report_utc": "2016-01-01 00:00:00+00:00",
+  "last_report_utc": "2026-12-16 19:30:00+00:00",
+  "duplicate_report_timestamps": 0,
+  "reports_without_readable_metar": 4,
+  "label_check_2016_2024": {
+    "reports": 155915,
+    "both_rain": 15261,
+    "only_this_parser": 0,
+    "only_noaa_decoder": 1
+  },
+  "label_check_2025_2026": {
+    "reports": 33735,
+    "both_rain": 3515,
+    "only_this_parser": 1,
+    "only_noaa_decoder": 647
+  },
+  "hours_in_period": 96068,
+  "hours_without_on_hour_report": 1286,
+  "hours_with_missing_input": 18,
+  "hours_outside_range_checks": 0,
+  "grid_cell_noibai": [
+    21.25,
+    105.75
+  ],
+  "grid_cell_hadong": [
+    21.0,
+    105.75
+  ],
+  "meteostat_prcp_source_hours": {
+    "nan": 55951,
+    "dwd_mosmix": 38813
+  },
+  "amount_hours_available": {
+    "prcp_era5": 94744,
+    "prcp_ifs": 86086,
+    "prcp_power": 94764,
+    "prcp_meteostat": 38813
+  },
+  "hadong_gauge_records": {
+    "gauge_6h": 1856,
+    "gauge_12h": 2595,
+    "gauge_18h": 1487,
+    "gauge_24h": 3645
+  },
+  "hadong_gauge_24h_by_year": {
+    "2016": 357,
+    "2017": 354,
+    "2018": 359,
+    "2019": 362,
+    "2020": 362,
+    "2021": 359,
+    "2022": 355,
+    "2023": 359,
+    "2024": 356,
+    "2025": 360,
+    "2026": 62
+  },
+  "final_hours": 94764,
+  "final_rain_hours": 11793,
+  "final_rain_share": 0.12444599214891731,
+  "first_hour_local": "2016-01-01 07:00:00",
+  "last_hour_local": "2026-12-17 02:00:00",
+  "by_year": {
+    "2016": {
+      "hours": 8694,
+      "rain_hours": 956,
+      "rain_share": 0.10996089256958823
+    },
+    "2017": {
+      "hours": 8684,
+      "rain_hours": 1161,
+      "rain_share": 0.13369415016121602
+    },
+    "2018": {
+      "hours": 8640,
+      "rain_hours": 1119,
+      "rain_share": 0.1295138888888889
+    },
+    "2019": {
+      "hours": 8657,
+      "rain_hours": 958,
+      "rain_share": 0.11066189211043087
+    },
+    "2020": {
+      "hours": 8665,
+      "rain_hours": 1054,
+      "rain_share": 0.12163877668782458
+    },
+    "2021": {
+      "hours": 8634,
+      "rain_hours": 997,
+      "rain_share": 0.11547370859393097
+    },
+    "2022": {
+      "hours": 8666,
+      "rain_hours": 1158,
+      "rain_share": 0.1336256635125779
+    },
+    "2023": {
+      "hours": 8585,
+      "rain_hours": 956,
+      "rain_share": 0.11135701805474665
+    },
+    "2024": {
+      "hours": 8665,
+      "rain_hours": 1255,
+      "rain_share": 0.14483554529717255
+    },
+    "2025": {
+      "hours": 8624,
+      "rain_hours": 1284,
+      "rain_share": 0.14888682745825602
+    },
+    "2026": {
+      "hours": 8250,
+      "rain_hours": 895,
+      "rain_share": 0.10848484848484849
+    }
+  },
+  "sources": {
+    "inputs_and_rain_label": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/{year}/psv/GHCNh_{station}_{year}.psv",
+    "prcp_era5_and_prcp_ifs": "https://archive-api.open-meteo.com/v1/archive?latitude={lat}&longitude={lon}&start_date={year}-01-01&end_date={end}&hourly=precipitation&models=era5,ecmwf_ifs&timezone=GMT",
+    "prcp_power": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR&community=AG&longitude={lon}&latitude={lat}&start={year}0101&end={end}&format=JSON&time-standard=UTC",
+    "prcp_meteostat": "https://data.meteostat.net/hourly/{year}/48820.csv.gz",
+    "hadong_gauge": "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/{year}/psv/GHCNh_{station}_{year}.psv"
+  }
+}

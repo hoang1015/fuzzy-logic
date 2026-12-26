@@ -1,0 +1,536 @@
+rule_base,inputs,rule,constant,support
+1,nwp_area x nwp_rain,IF nwp_area ~ 0 AND nwp_rain ~ 0,-0.4224,39560.7007
+1,nwp_area x nwp_rain,IF nwp_area ~ 0 AND nwp_rain ~ 0.1824,-0.2256,5952.9678
+1,nwp_area x nwp_rain,IF nwp_area ~ 0 AND nwp_rain ~ 0.7465,-0.0529,20.0428
+1,nwp_area x nwp_rain,IF nwp_area ~ 0 AND nwp_rain ~ 3.413,0.0112,0.0
+1,nwp_area x nwp_rain,IF nwp_area ~ 0 AND nwp_rain UNKNOWN,0.0,0.0
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.2046 AND nwp_rain ~ 0,-0.213,7057.9919
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.2046 AND nwp_rain ~ 0.1824,-0.1813,17650.6576
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.2046 AND nwp_rain ~ 0.7465,0.032,4312.7934
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.2046 AND nwp_rain ~ 3.413,0.081,5.6329
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.2046 AND nwp_rain UNKNOWN,0.0,0.0
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.734 AND nwp_rain ~ 0,-0.0349,25.5367
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.734 AND nwp_rain ~ 0.1824,0.0785,3874.3162
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.734 AND nwp_rain ~ 0.7465,-0.027,11517.563
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.734 AND nwp_rain ~ 3.413,0.2413,922.1587
+1,nwp_area x nwp_rain,IF nwp_area ~ 0.734 AND nwp_rain UNKNOWN,0.0,0.0
+1,nwp_area x nwp_rain,IF nwp_area ~ 3.081 AND nwp_rain ~ 0,0.0191,0.0
+1,nwp_area x nwp_rain,IF nwp_area ~ 3.081 AND nwp_rain ~ 0.1824,0.0827,3.6009
+1,nwp_area x nwp_rain,IF nwp_area ~ 3.081 AND nwp_rain ~ 0.7465,0.1984,872.6435
+1,nwp_area x nwp_rain,IF nwp_area ~ 3.081 AND nwp_rain ~ 3.413,0.4565,494.3941
+1,nwp_area x nwp_rain,IF nwp_area ~ 3.081 AND nwp_rain UNKNOWN,0.0,0.0
+1,nwp_area x nwp_rain,IF nwp_area UNKNOWN AND nwp_rain ~ 0,0.0,0.0
+1,nwp_area x nwp_rain,IF nwp_area UNKNOWN AND nwp_rain ~ 0.1824,0.0,0.0
+1,nwp_area x nwp_rain,IF nwp_area UNKNOWN AND nwp_rain ~ 0.7465,0.0,0.0
+1,nwp_area x nwp_rain,IF nwp_area UNKNOWN AND nwp_rain ~ 3.413,0.0,0.0
+1,nwp_area x nwp_rain,IF nwp_area UNKNOWN AND nwp_rain UNKNOWN,-0.0435,24.0
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0 AND gefs_area ~ 0,-0.4319,33014.9151
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0 AND gefs_area ~ 0.1548,-0.1748,7587.7539
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0 AND gefs_area ~ 0.6055,0.0173,557.3593
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0 AND gefs_area ~ 3.156,0.0711,7.5807
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0 AND gefs_area UNKNOWN,-0.0629,4221.2968
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.2069 AND gefs_area ~ 0,-0.4264,7908.8967
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.2069 AND gefs_area ~ 0.1548,-0.2201,13081.7498
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.2069 AND gefs_area ~ 0.6055,0.1699,4942.0618
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.2069 AND gefs_area ~ 3.156,0.178,118.0886
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.2069 AND gefs_area UNKNOWN,-0.0229,2579.9087
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.8475 AND gefs_area ~ 0,-0.2298,735.8797
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.8475 AND gefs_area ~ 0.1548,0.0153,5309.9908
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.8475 AND gefs_area ~ 0.6055,0.3216,8297.9988
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.8475 AND gefs_area ~ 3.156,0.4058,793.387
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 0.8475 AND gefs_area UNKNOWN,-0.1435,1700.8155
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 3.384 AND gefs_area ~ 0,-0.0882,5.4558
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 3.384 AND gefs_area ~ 0.1548,0.0173,139.8129
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 3.384 AND gefs_area ~ 0.6055,0.2145,773.0608
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 3.384 AND gefs_area ~ 3.156,0.3852,313.0084
+2,gsm_area_12 x gefs_area,IF gsm_area_12 ~ 3.384 AND gefs_area UNKNOWN,0.048,181.9791
+2,gsm_area_12 x gefs_area,IF gsm_area_12 UNKNOWN AND gefs_area ~ 0,0.0,0.0
+2,gsm_area_12 x gefs_area,IF gsm_area_12 UNKNOWN AND gefs_area ~ 0.1548,0.0,0.0
+2,gsm_area_12 x gefs_area,IF gsm_area_12 UNKNOWN AND gefs_area ~ 0.6055,0.0,0.0
+2,gsm_area_12 x gefs_area,IF gsm_area_12 UNKNOWN AND gefs_area ~ 3.156,0.0,0.0
+2,gsm_area_12 x gefs_area,IF gsm_area_12 UNKNOWN AND gefs_area UNKNOWN,-0.0435,24.0
+3,gefs_past x gefs_next,IF gefs_past ~ 0 AND gefs_next ~ 0,-0.3688,30015.6154
+3,gefs_past x gefs_next,IF gefs_past ~ 0 AND gefs_next ~ 0.123,-0.2084,8400.2547
+3,gefs_past x gefs_next,IF gefs_past ~ 0 AND gefs_next ~ 0.5504,0.0293,1424.3701
+3,gefs_past x gefs_next,IF gefs_past ~ 0 AND gefs_next ~ 3.08,0.0477,56.2173
+3,gefs_past x gefs_next,IF gefs_past ~ 0 AND gefs_next UNKNOWN,0.0,0.0
+3,gefs_past x gefs_next,IF gefs_past ~ 0.1235 AND gefs_next ~ 0,-0.1731,8060.2138
+3,gefs_past x gefs_next,IF gefs_past ~ 0.1235 AND gefs_next ~ 0.123,0.0913,11417.0432
+3,gefs_past x gefs_next,IF gefs_past ~ 0.1235 AND gefs_next ~ 0.5504,0.1878,5951.1806
+3,gefs_past x gefs_next,IF gefs_past ~ 0.1235 AND gefs_next ~ 3.08,0.1146,334.1329
+3,gefs_past x gefs_next,IF gefs_past ~ 0.1235 AND gefs_next UNKNOWN,0.0,0.0
+3,gefs_past x gefs_next,IF gefs_past ~ 0.5271 AND gefs_next ~ 0,-0.0855,1532.0803
+3,gefs_past x gefs_next,IF gefs_past ~ 0.5271 AND gefs_next ~ 0.123,0.0973,5957.8807
+3,gefs_past x gefs_next,IF gefs_past ~ 0.5271 AND gefs_next ~ 0.5504,0.1676,7794.4194
+3,gefs_past x gefs_next,IF gefs_past ~ 0.5271 AND gefs_next ~ 3.08,0.194,837.0466
+3,gefs_past x gefs_next,IF gefs_past ~ 0.5271 AND gefs_next UNKNOWN,0.0,0.0
+3,gefs_past x gefs_next,IF gefs_past ~ 2.756 AND gefs_next ~ 0,-0.085,66.5994
+3,gefs_past x gefs_next,IF gefs_past ~ 2.756 AND gefs_next ~ 0.123,-0.1035,389.9181
+3,gefs_past x gefs_next,IF gefs_past ~ 2.756 AND gefs_next ~ 0.5504,0.0378,1044.8296
+3,gefs_past x gefs_next,IF gefs_past ~ 2.756 AND gefs_next ~ 3.08,0.2818,305.198
+3,gefs_past x gefs_next,IF gefs_past ~ 2.756 AND gefs_next UNKNOWN,0.0,0.0
+3,gefs_past x gefs_next,IF gefs_past UNKNOWN AND gefs_next ~ 0,0.0,0.0
+3,gefs_past x gefs_next,IF gefs_past UNKNOWN AND gefs_next ~ 0.123,0.0,0.0
+3,gefs_past x gefs_next,IF gefs_past UNKNOWN AND gefs_next ~ 0.5504,0.0,0.0
+3,gefs_past x gefs_next,IF gefs_past UNKNOWN AND gefs_next ~ 3.08,0.0,0.0
+3,gefs_past x gefs_next,IF gefs_past UNKNOWN AND gefs_next UNKNOWN,-0.2249,8708.0
+4,day x temp,IF day ~ 0 AND temp ~ 14,-0.2793,11117.1298
+4,day x temp,IF day ~ 0 AND temp ~ 25,-0.0632,10128.7792
+4,day x temp,IF day ~ 0 AND temp ~ 28,0.0535,1292.6827
+4,day x temp,IF day ~ 0 AND temp ~ 34,0.0004,199.3943
+4,day x temp,IF day ~ 0 AND temp UNKNOWN,0.0,0.0
+4,day x temp,IF day ~ 91.31 AND temp ~ 14,-0.0559,5853.7125
+4,day x temp,IF day ~ 91.31 AND temp ~ 25,0.1719,11246.7214
+4,day x temp,IF day ~ 91.31 AND temp ~ 28,0.204,4873.7506
+4,day x temp,IF day ~ 91.31 AND temp ~ 34,-0.0889,1818.9365
+4,day x temp,IF day ~ 91.31 AND temp UNKNOWN,0.0,0.0
+4,day x temp,IF day ~ 182.6 AND temp ~ 14,0.0379,206.9802
+4,day x temp,IF day ~ 182.6 AND temp ~ 25,0.2261,4651.4775
+4,day x temp,IF day ~ 182.6 AND temp ~ 28,-0.0541,11444.6404
+4,day x temp,IF day ~ 182.6 AND temp ~ 34,-0.2316,7399.5347
+4,day x temp,IF day ~ 182.6 AND temp UNKNOWN,0.0,0.0
+4,day x temp,IF day ~ 273.9 AND temp ~ 14,-0.0714,1946.996
+4,day x temp,IF day ~ 273.9 AND temp ~ 25,0.0525,8191.2043
+4,day x temp,IF day ~ 273.9 AND temp ~ 28,0.047,8275.5933
+4,day x temp,IF day ~ 273.9 AND temp ~ 34,0.0512,3647.4679
+4,day x temp,IF day ~ 273.9 AND temp UNKNOWN,0.0,0.0
+4,day x temp,IF day UNKNOWN AND temp ~ 14,0.0,0.0
+4,day x temp,IF day UNKNOWN AND temp ~ 25,0.0,0.0
+4,day x temp,IF day UNKNOWN AND temp ~ 28,0.0,0.0
+4,day x temp,IF day UNKNOWN AND temp ~ 34,0.0,0.0
+4,day x temp,IF day UNKNOWN AND temp UNKNOWN,0.0,0.0
+5,pres x pres_minus_gsm,IF pres ~ 996 AND pres_minus_gsm ~ -2.6,0.1806,1179.3375
+5,pres x pres_minus_gsm,IF pres ~ 996 AND pres_minus_gsm ~ -0.6,0.2782,2602.2761
+5,pres x pres_minus_gsm,IF pres ~ 996 AND pres_minus_gsm ~ 0.5,-0.0005,1850.2784
+5,pres x pres_minus_gsm,IF pres ~ 996 AND pres_minus_gsm ~ 2.7,-0.0665,481.858
+5,pres x pres_minus_gsm,IF pres ~ 996 AND pres_minus_gsm UNKNOWN,-0.0041,0.0
+5,pres x pres_minus_gsm,IF pres ~ 1004 AND pres_minus_gsm ~ -2.6,0.1132,3306.9625
+5,pres x pres_minus_gsm,IF pres ~ 1004 AND pres_minus_gsm ~ -0.6,0.1983,9089.1967
+5,pres x pres_minus_gsm,IF pres ~ 1004 AND pres_minus_gsm ~ 0.5,-0.0171,9622.3429
+5,pres x pres_minus_gsm,IF pres ~ 1004 AND pres_minus_gsm ~ 2.7,-0.1131,3347.2481
+5,pres x pres_minus_gsm,IF pres ~ 1004 AND pres_minus_gsm UNKNOWN,-0.0062,0.0
+5,pres x pres_minus_gsm,IF pres ~ 1010 AND pres_minus_gsm ~ -2.6,0.136,6018.6608
+5,pres x pres_minus_gsm,IF pres ~ 1010 AND pres_minus_gsm ~ -0.6,-0.0097,13290.9888
+5,pres x pres_minus_gsm,IF pres ~ 1010 AND pres_minus_gsm ~ 0.5,-0.045,13101.7686
+5,pres x pres_minus_gsm,IF pres ~ 1010 AND pres_minus_gsm ~ 2.7,-0.162,5384.0109
+5,pres x pres_minus_gsm,IF pres ~ 1010 AND pres_minus_gsm UNKNOWN,-0.0114,0.5
+5,pres x pres_minus_gsm,IF pres ~ 1024 AND pres_minus_gsm ~ -2.6,-0.0612,3072.7393
+5,pres x pres_minus_gsm,IF pres ~ 1024 AND pres_minus_gsm ~ -0.6,-0.149,7832.657
+5,pres x pres_minus_gsm,IF pres ~ 1024 AND pres_minus_gsm ~ 0.5,-0.119,8226.8833
+5,pres x pres_minus_gsm,IF pres ~ 1024 AND pres_minus_gsm ~ 2.7,-0.1198,3863.7923
+5,pres x pres_minus_gsm,IF pres ~ 1024 AND pres_minus_gsm UNKNOWN,-0.0218,23.5
+5,pres x pres_minus_gsm,IF pres UNKNOWN AND pres_minus_gsm ~ -2.6,0.0,0.0
+5,pres x pres_minus_gsm,IF pres UNKNOWN AND pres_minus_gsm ~ -0.6,0.0,0.0
+5,pres x pres_minus_gsm,IF pres UNKNOWN AND pres_minus_gsm ~ 0.5,0.0,0.0
+5,pres x pres_minus_gsm,IF pres UNKNOWN AND pres_minus_gsm ~ 2.7,0.0,0.0
+5,pres x pres_minus_gsm,IF pres UNKNOWN AND pres_minus_gsm UNKNOWN,0.0,0.0
+6,temp x hour,IF temp ~ 14 AND hour ~ 0,-0.1555,2796.8486
+6,temp x hour,IF temp ~ 14 AND hour ~ 3,-0.0642,3112.3334
+6,temp x hour,IF temp ~ 14 AND hour ~ 6,0.0764,3219.8789
+6,temp x hour,IF temp ~ 14 AND hour ~ 9,0.1091,2537.3031
+6,temp x hour,IF temp ~ 14 AND hour ~ 12,0.0737,1710.0303
+6,temp x hour,IF temp ~ 14 AND hour ~ 15,-0.0456,1461.9697
+6,temp x hour,IF temp ~ 14 AND hour ~ 18,-0.1538,1874.394
+6,temp x hour,IF temp ~ 14 AND hour ~ 21,-0.2087,2412.0607
+6,temp x hour,IF temp ~ 14 AND hour UNKNOWN,0.0,0.0
+6,temp x hour,IF temp ~ 25 AND hour ~ 0,0.0859,4883.1517
+6,temp x hour,IF temp ~ 25 AND hour ~ 3,0.2312,5282.4446
+6,temp x hour,IF temp ~ 25 AND hour ~ 6,0.2287,5167.5658
+6,temp x hour,IF temp ~ 25 AND hour ~ 9,0.1449,3969.0304
+6,temp x hour,IF temp ~ 25 AND hour ~ 12,0.1015,3345.4142
+6,temp x hour,IF temp ~ 25 AND hour ~ 15,0.0106,3222.1415
+6,temp x hour,IF temp ~ 25 AND hour ~ 18,-0.2039,3822.8284
+6,temp x hour,IF temp ~ 25 AND hour ~ 21,-0.2116,4525.6062
+6,temp x hour,IF temp ~ 25 AND hour UNKNOWN,0.0,0.0
+6,temp x hour,IF temp ~ 28 AND hour ~ 0,0.2784,3331.2224
+6,temp x hour,IF temp ~ 28 AND hour ~ 3,0.1055,2906.2223
+6,temp x hour,IF temp ~ 28 AND hour ~ 6,-0.0865,2890.4446
+6,temp x hour,IF temp ~ 28 AND hour ~ 9,-0.214,3540.7779
+6,temp x hour,IF temp ~ 28 AND hour ~ 12,-0.0361,3203.9446
+6,temp x hour,IF temp ~ 28 AND hour ~ 15,0.2702,3082.9446
+6,temp x hour,IF temp ~ 28 AND hour ~ 18,-0.0638,3395.4446
+6,temp x hour,IF temp ~ 28 AND hour ~ 21,-0.0034,3535.6668
+6,temp x hour,IF temp ~ 28 AND hour UNKNOWN,0.0,0.0
+6,temp x hour,IF temp ~ 34 AND hour ~ 0,0.1121,492.7778
+6,temp x hour,IF temp ~ 34 AND hour ~ 3,-0.0095,212.0
+6,temp x hour,IF temp ~ 34 AND hour ~ 6,-0.1385,255.7778
+6,temp x hour,IF temp ~ 34 AND hour ~ 9,-0.337,1506.5556
+6,temp x hour,IF temp ~ 34 AND hour ~ 12,-0.2292,3282.6112
+6,temp x hour,IF temp ~ 34 AND hour ~ 15,0.227,3779.6112
+6,temp x hour,IF temp ~ 34 AND hour ~ 18,0.0466,2458.6667
+6,temp x hour,IF temp ~ 34 AND hour ~ 21,0.0595,1077.3334
+6,temp x hour,IF temp ~ 34 AND hour UNKNOWN,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour ~ 0,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour ~ 3,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour ~ 6,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour ~ 9,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour ~ 12,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour ~ 15,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour ~ 18,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour ~ 21,0.0,0.0
+6,temp x hour,IF temp UNKNOWN AND hour UNKNOWN,0.0,0.0
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour ~ 0,-0.1205,5576.2877
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour ~ 3,-0.1219,5625.9542
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour ~ 6,-0.1008,5733.3369
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour ~ 9,-0.0966,5752.9464
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour ~ 12,-0.0231,5807.96
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour ~ 15,-0.0192,5751.2447
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour ~ 18,-0.0877,5663.2676
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour ~ 21,-0.1199,5622.7147
+7,nwp_area x hour,IF nwp_area ~ 0 AND hour UNKNOWN,0.0,0.0
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour ~ 0,-0.0655,3678.3069
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour ~ 3,-0.0117,3803.3777
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour ~ 6,0.014,3793.3746
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour ~ 9,-0.1393,3716.1471
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour ~ 12,0.0063,3552.683
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour ~ 15,0.1539,3473.865
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour ~ 18,-0.0717,3461.1545
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour ~ 21,-0.1672,3548.1676
+7,nwp_area x hour,IF nwp_area ~ 0.2046 AND hour UNKNOWN,0.0,0.0
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour ~ 0,0.2801,2080.5218
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour ~ 3,0.1832,1926.7957
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour ~ 6,0.0589,1847.6863
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour ~ 9,-0.0567,1907.9929
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour ~ 12,-0.0648,1992.3038
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour ~ 15,0.2021,2139.3687
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour ~ 18,-0.2307,2243.2799
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour ~ 21,-0.1142,2201.6258
+7,nwp_area x hour,IF nwp_area ~ 0.734 AND hour UNKNOWN,0.0,0.0
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour ~ 0,0.2321,165.8838
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour ~ 3,0.2189,153.8727
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour ~ 6,0.1138,156.2691
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour ~ 9,0.0014,173.5805
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour ~ 12,-0.0028,186.0534
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour ~ 15,0.1308,179.1886
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour ~ 18,0.0203,180.6315
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour ~ 21,0.0421,175.1588
+7,nwp_area x hour,IF nwp_area ~ 3.081 AND hour UNKNOWN,0.0,0.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour ~ 0,-0.0052,3.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour ~ 3,-0.0055,3.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour ~ 6,-0.0057,3.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour ~ 9,-0.0058,3.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour ~ 12,-0.0057,3.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour ~ 15,-0.0054,3.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour ~ 18,-0.0051,3.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour ~ 21,-0.0051,3.0
+7,nwp_area x hour,IF nwp_area UNKNOWN AND hour UNKNOWN,0.0,0.0
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0 AND rain_hours_6 ~ 0,-0.383,40059.674
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0 AND rain_hours_6 ~ 1,-0.1142,2642.5178
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0 AND rain_hours_6 ~ 3,-0.0969,1930.0746
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0 AND rain_hours_6 ~ 6,-0.0909,891.8793
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0 AND rain_hours_6 UNKNOWN,-0.0045,9.5655
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.2046 AND rain_hours_6 ~ 0,-0.0509,19404.0927
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.2046 AND rain_hours_6 ~ 1,-0.0364,4145.7764
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.2046 AND rain_hours_6 ~ 3,-0.0911,3591.0573
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.2046 AND rain_hours_6 ~ 6,-0.0972,1881.1719
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.2046 AND rain_hours_6 UNKNOWN,-0.0057,4.9776
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.734 AND rain_hours_6 ~ 0,0.2581,8104.0639
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.734 AND rain_hours_6 ~ 1,0.0496,3018.5295
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.734 AND rain_hours_6 ~ 3,-0.0791,3260.8885
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.734 AND rain_hours_6 ~ 6,0.0353,1953.6359
+8,nwp_area x rain_hours_6,IF nwp_area ~ 0.734 AND rain_hours_6 UNKNOWN,-0.0061,2.4569
+8,nwp_area x rain_hours_6,IF nwp_area ~ 3.081 AND rain_hours_6 ~ 0,0.1926,310.1694
+8,nwp_area x rain_hours_6,IF nwp_area ~ 3.081 AND rain_hours_6 ~ 1,0.1288,211.1763
+8,nwp_area x rain_hours_6,IF nwp_area ~ 3.081 AND rain_hours_6 ~ 3,0.1586,363.6464
+8,nwp_area x rain_hours_6,IF nwp_area ~ 3.081 AND rain_hours_6 ~ 6,0.2806,485.6464
+8,nwp_area x rain_hours_6,IF nwp_area ~ 3.081 AND rain_hours_6 UNKNOWN,-0.004,0.0
+8,nwp_area x rain_hours_6,IF nwp_area UNKNOWN AND rain_hours_6 ~ 0,-0.0209,23.0
+8,nwp_area x rain_hours_6,IF nwp_area UNKNOWN AND rain_hours_6 ~ 1,-0.0107,0.0
+8,nwp_area x rain_hours_6,IF nwp_area UNKNOWN AND rain_hours_6 ~ 3,-0.0058,0.0
+8,nwp_area x rain_hours_6,IF nwp_area UNKNOWN AND rain_hours_6 ~ 6,-0.0039,0.0
+8,nwp_area x rain_hours_6,IF nwp_area UNKNOWN AND rain_hours_6 UNKNOWN,-0.0021,1.0
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0 AND intensity_lag1 ~ 0,-0.4746,42948.132
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0 AND intensity_lag1 ~ 1,-0.1617,1704.3456
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0 AND intensity_lag1 ~ 2,-0.0573,470.3074
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0 AND intensity_lag1 ~ 3,-0.0033,15.893
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0 AND intensity_lag1 UNKNOWN,0.0072,395.0332
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.2046 AND intensity_lag1 ~ 0,-0.2804,24433.3869
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.2046 AND intensity_lag1 ~ 1,-0.0787,3257.2549
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.2046 AND intensity_lag1 ~ 2,-0.0049,903.2169
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.2046 AND intensity_lag1 ~ 3,0.0472,162.6771
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.2046 AND intensity_lag1 UNKNOWN,0.0356,270.5399
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.734 AND intensity_lag1 ~ 0,-0.0938,11965.2974
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.734 AND intensity_lag1 ~ 1,0.0395,2913.2714
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.734 AND intensity_lag1 ~ 2,0.0911,915.7559
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.734 AND intensity_lag1 ~ 3,0.1049,388.1652
+9,nwp_area x intensity_lag1,IF nwp_area ~ 0.734 AND intensity_lag1 UNKNOWN,0.1161,157.0846
+9,nwp_area x intensity_lag1,IF nwp_area ~ 3.081 AND intensity_lag1 ~ 0,-0.022,621.1837
+9,nwp_area x intensity_lag1,IF nwp_area ~ 3.081 AND intensity_lag1 ~ 1,0.137,428.1281
+9,nwp_area x intensity_lag1,IF nwp_area ~ 3.081 AND intensity_lag1 ~ 2,0.2324,206.7197
+9,nwp_area x intensity_lag1,IF nwp_area ~ 3.081 AND intensity_lag1 ~ 3,0.3228,103.2647
+9,nwp_area x intensity_lag1,IF nwp_area ~ 3.081 AND intensity_lag1 UNKNOWN,0.0864,11.3423
+9,nwp_area x intensity_lag1,IF nwp_area UNKNOWN AND intensity_lag1 ~ 0,-0.0209,23.0
+9,nwp_area x intensity_lag1,IF nwp_area UNKNOWN AND intensity_lag1 ~ 1,-0.0107,0.0
+9,nwp_area x intensity_lag1,IF nwp_area UNKNOWN AND intensity_lag1 ~ 2,-0.0058,0.0
+9,nwp_area x intensity_lag1,IF nwp_area UNKNOWN AND intensity_lag1 ~ 3,-0.0039,0.0
+9,nwp_area x intensity_lag1,IF nwp_area UNKNOWN AND intensity_lag1 UNKNOWN,-0.0021,1.0
+10,nwp_area x area_level,IF nwp_area ~ 0 AND area_level ~ 0,-0.4321,33616.4008
+10,nwp_area x area_level,IF nwp_area ~ 0 AND area_level ~ 0.1,-0.2056,6896.5638
+10,nwp_area x area_level,IF nwp_area ~ 0 AND area_level ~ 0.3,-0.0627,3909.199
+10,nwp_area x area_level,IF nwp_area ~ 0 AND area_level ~ 1.3,0.0087,372.3423
+10,nwp_area x area_level,IF nwp_area ~ 0 AND area_level UNKNOWN,0.0021,739.2053
+10,nwp_area x area_level,IF nwp_area ~ 0.2046 AND area_level ~ 0,-0.2271,12422.9759
+10,nwp_area x area_level,IF nwp_area ~ 0.2046 AND area_level ~ 0.1,-0.0435,7829.0278
+10,nwp_area x area_level,IF nwp_area ~ 0.2046 AND area_level ~ 0.3,-0.005,7186.2084
+10,nwp_area x area_level,IF nwp_area ~ 0.2046 AND area_level ~ 1.3,0.0244,1038.443
+10,nwp_area x area_level,IF nwp_area ~ 0.2046 AND area_level UNKNOWN,-0.0301,550.4207
+10,nwp_area x area_level,IF nwp_area ~ 0.734 AND area_level ~ 0,-0.0238,3801.5649
+10,nwp_area x area_level,IF nwp_area ~ 0.734 AND area_level ~ 0.1,0.0123,4416.1574
+10,nwp_area x area_level,IF nwp_area ~ 0.734 AND area_level ~ 0.3,0.0883,6401.6812
+10,nwp_area x area_level,IF nwp_area ~ 0.734 AND area_level ~ 1.3,0.1774,1405.3655
+10,nwp_area x area_level,IF nwp_area ~ 0.734 AND area_level UNKNOWN,0.0037,314.8055
+10,nwp_area x area_level,IF nwp_area ~ 3.081 AND area_level ~ 0,0.0261,106.0584
+10,nwp_area x area_level,IF nwp_area ~ 3.081 AND area_level ~ 0.1,0.0884,185.421
+10,nwp_area x area_level,IF nwp_area ~ 3.081 AND area_level ~ 0.3,0.1737,653.1783
+10,nwp_area x area_level,IF nwp_area ~ 3.081 AND area_level ~ 1.3,0.4477,410.4122
+10,nwp_area x area_level,IF nwp_area ~ 3.081 AND area_level UNKNOWN,0.0206,15.5685
+10,nwp_area x area_level,IF nwp_area UNKNOWN AND area_level ~ 0,-0.0209,23.0
+10,nwp_area x area_level,IF nwp_area UNKNOWN AND area_level ~ 0.1,-0.0107,0.0
+10,nwp_area x area_level,IF nwp_area UNKNOWN AND area_level ~ 0.3,-0.0058,0.0
+10,nwp_area x area_level,IF nwp_area UNKNOWN AND area_level ~ 1.3,-0.0039,0.0
+10,nwp_area x area_level,IF nwp_area UNKNOWN AND area_level UNKNOWN,-0.0021,1.0
+11,nwp_area x rhum,IF nwp_area ~ 0 AND rhum ~ 47,-0.1674,13601.1299
+11,nwp_area x rhum,IF nwp_area ~ 0 AND rhum ~ 79,-0.1957,19245.6135
+11,nwp_area x rhum,IF nwp_area ~ 0 AND rhum ~ 94,-0.2007,10033.9597
+11,nwp_area x rhum,IF nwp_area ~ 0 AND rhum ~ 100,-0.1257,2653.0083
+11,nwp_area x rhum,IF nwp_area ~ 0 AND rhum UNKNOWN,0.0,0.0
+11,nwp_area x rhum,IF nwp_area ~ 0.2046 AND rhum ~ 47,-0.0531,4080.9045
+11,nwp_area x rhum,IF nwp_area ~ 0.2046 AND rhum ~ 79,-0.0726,11758.5348
+11,nwp_area x rhum,IF nwp_area ~ 0.2046 AND rhum ~ 94,-0.1285,9682.0439
+11,nwp_area x rhum,IF nwp_area ~ 0.2046 AND rhum ~ 100,-0.0271,3505.5928
+11,nwp_area x rhum,IF nwp_area ~ 0.2046 AND rhum UNKNOWN,0.0,0.0
+11,nwp_area x rhum,IF nwp_area ~ 0.734 AND rhum ~ 47,0.0117,1427.7321
+11,nwp_area x rhum,IF nwp_area ~ 0.734 AND rhum ~ 79,0.0697,6057.0354
+11,nwp_area x rhum,IF nwp_area ~ 0.734 AND rhum ~ 94,0.1367,6077.1231
+11,nwp_area x rhum,IF nwp_area ~ 0.734 AND rhum ~ 100,0.0397,2777.6841
+11,nwp_area x rhum,IF nwp_area ~ 0.734 AND rhum UNKNOWN,0.0,0.0
+11,nwp_area x rhum,IF nwp_area ~ 3.081 AND rhum ~ 47,0.0354,48.4521
+11,nwp_area x rhum,IF nwp_area ~ 3.081 AND rhum ~ 79,0.0977,369.6646
+11,nwp_area x rhum,IF nwp_area ~ 3.081 AND rhum ~ 94,0.2972,603.807
+11,nwp_area x rhum,IF nwp_area ~ 3.081 AND rhum ~ 100,0.3263,348.7149
+11,nwp_area x rhum,IF nwp_area ~ 3.081 AND rhum UNKNOWN,0.0,0.0
+11,nwp_area x rhum,IF nwp_area UNKNOWN AND rhum ~ 47,-0.0112,2.0625
+11,nwp_area x rhum,IF nwp_area UNKNOWN AND rhum ~ 79,-0.0148,16.9375
+11,nwp_area x rhum,IF nwp_area UNKNOWN AND rhum ~ 94,-0.0105,5.0
+11,nwp_area x rhum,IF nwp_area UNKNOWN AND rhum ~ 100,-0.007,0.0
+11,nwp_area x rhum,IF nwp_area UNKNOWN AND rhum UNKNOWN,0.0,0.0
+12,nwp_area x cloud_low,IF nwp_area ~ 0 AND cloud_low ~ 0,-0.1653,34270.1403
+12,nwp_area x cloud_low,IF nwp_area ~ 0 AND cloud_low ~ 1.5,-0.1181,2781.7908
+12,nwp_area x cloud_low,IF nwp_area ~ 0 AND cloud_low ~ 3.5,-0.1841,4282.2315
+12,nwp_area x cloud_low,IF nwp_area ~ 0 AND cloud_low ~ 8,-0.2176,4188.9236
+12,nwp_area x cloud_low,IF nwp_area ~ 0 AND cloud_low UNKNOWN,-0.0046,10.6251
+12,nwp_area x cloud_low,IF nwp_area ~ 0.2046 AND cloud_low ~ 0,-0.0332,17365.4359
+12,nwp_area x cloud_low,IF nwp_area ~ 0.2046 AND cloud_low ~ 1.5,-0.0056,3374.2271
+12,nwp_area x cloud_low,IF nwp_area ~ 0.2046 AND cloud_low ~ 3.5,-0.1047,4617.9472
+12,nwp_area x cloud_low,IF nwp_area ~ 0.2046 AND cloud_low ~ 8,-0.1314,3660.9165
+12,nwp_area x cloud_low,IF nwp_area ~ 0.2046 AND cloud_low UNKNOWN,-0.0063,8.5492
+12,nwp_area x cloud_low,IF nwp_area ~ 0.734 AND cloud_low ~ 0,-0.1202,9271.8248
+12,nwp_area x cloud_low,IF nwp_area ~ 0.734 AND cloud_low ~ 1.5,0.0563,2624.376
+12,nwp_area x cloud_low,IF nwp_area ~ 0.734 AND cloud_low ~ 3.5,0.1208,3035.1091
+12,nwp_area x cloud_low,IF nwp_area ~ 0.734 AND cloud_low ~ 8,0.2083,1406.5256
+12,nwp_area x cloud_low,IF nwp_area ~ 0.734 AND cloud_low UNKNOWN,-0.0073,1.7392
+12,nwp_area x cloud_low,IF nwp_area ~ 3.081 AND cloud_low ~ 0,-0.0092,597.5991
+12,nwp_area x cloud_low,IF nwp_area ~ 3.081 AND cloud_low ~ 1.5,0.14,268.606
+12,nwp_area x cloud_low,IF nwp_area ~ 3.081 AND cloud_low ~ 3.5,0.2784,340.379
+12,nwp_area x cloud_low,IF nwp_area ~ 3.081 AND cloud_low ~ 8,0.3526,163.9679
+12,nwp_area x cloud_low,IF nwp_area ~ 3.081 AND cloud_low UNKNOWN,-0.0052,0.0864
+12,nwp_area x cloud_low,IF nwp_area UNKNOWN AND cloud_low ~ 0,-0.022,24.0
+12,nwp_area x cloud_low,IF nwp_area UNKNOWN AND cloud_low ~ 1.5,-0.0113,0.0
+12,nwp_area x cloud_low,IF nwp_area UNKNOWN AND cloud_low ~ 3.5,-0.0061,0.0
+12,nwp_area x cloud_low,IF nwp_area UNKNOWN AND cloud_low ~ 8,-0.0041,0.0
+12,nwp_area x cloud_low,IF nwp_area UNKNOWN AND cloud_low UNKNOWN,0.0,0.0
+13,nwp_area x wspd,IF nwp_area ~ 0 AND wspd ~ 1.8,-0.2088,7222.8053
+13,nwp_area x wspd,IF nwp_area ~ 0 AND wspd ~ 7.6,-0.2418,19452.9218
+13,nwp_area x wspd,IF nwp_area ~ 0 AND wspd ~ 13,-0.1778,16142.9052
+13,nwp_area x wspd,IF nwp_area ~ 0 AND wspd ~ 25.9,-0.0612,2715.0789
+13,nwp_area x wspd,IF nwp_area ~ 0 AND wspd UNKNOWN,0.0,0.0
+13,nwp_area x wspd,IF nwp_area ~ 0.2046 AND wspd ~ 1.8,-0.1048,3440.5731
+13,nwp_area x wspd,IF nwp_area ~ 0.2046 AND wspd ~ 7.6,-0.1413,11367.3823
+13,nwp_area x wspd,IF nwp_area ~ 0.2046 AND wspd ~ 13,-0.0846,11694.2116
+13,nwp_area x wspd,IF nwp_area ~ 0.2046 AND wspd ~ 25.9,0.0495,2524.9089
+13,nwp_area x wspd,IF nwp_area ~ 0.2046 AND wspd UNKNOWN,0.0,0.0
+13,nwp_area x wspd,IF nwp_area ~ 0.734 AND wspd ~ 1.8,-0.1021,1779.5616
+13,nwp_area x wspd,IF nwp_area ~ 0.734 AND wspd ~ 7.6,-0.0637,6389.134
+13,nwp_area x wspd,IF nwp_area ~ 0.734 AND wspd ~ 13,0.1657,6658.9611
+13,nwp_area x wspd,IF nwp_area ~ 0.734 AND wspd ~ 25.9,0.2579,1511.9179
+13,nwp_area x wspd,IF nwp_area ~ 0.734 AND wspd UNKNOWN,0.0,0.0
+13,nwp_area x wspd,IF nwp_area ~ 3.081 AND wspd ~ 1.8,0.0559,90.9911
+13,nwp_area x wspd,IF nwp_area ~ 3.081 AND wspd ~ 7.6,0.1058,381.9642
+13,nwp_area x wspd,IF nwp_area ~ 3.081 AND wspd ~ 13,0.2722,623.0774
+13,nwp_area x wspd,IF nwp_area ~ 3.081 AND wspd ~ 25.9,0.3227,274.6059
+13,nwp_area x wspd,IF nwp_area ~ 3.081 AND wspd UNKNOWN,0.0,0.0
+13,nwp_area x wspd,IF nwp_area UNKNOWN AND wspd ~ 1.8,-0.0127,5.1034
+13,nwp_area x wspd,IF nwp_area UNKNOWN AND wspd ~ 7.6,-0.0144,14.8966
+13,nwp_area x wspd,IF nwp_area UNKNOWN AND wspd ~ 13,-0.0099,4.0
+13,nwp_area x wspd,IF nwp_area UNKNOWN AND wspd ~ 25.9,-0.0066,0.0
+13,nwp_area x wspd,IF nwp_area UNKNOWN AND wspd UNKNOWN,0.0,0.0
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0 AND area_gauge_24 ~ 0,-0.4806,32495.2431
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0 AND area_gauge_24 ~ 1.41,-0.2361,9248.0471
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0 AND area_gauge_24 ~ 10.89,-0.0789,2904.8494
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0 AND area_gauge_24 ~ 57.21,-0.0319,169.3674
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0 AND area_gauge_24 UNKNOWN,0.1379,716.2043
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.2046 AND area_gauge_24 ~ 0,-0.3553,9281.6717
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.2046 AND area_gauge_24 ~ 1.41,-0.1108,10721.6449
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.2046 AND area_gauge_24 ~ 10.89,0.0866,7703.2055
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.2046 AND area_gauge_24 ~ 57.21,-0.0401,813.7182
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.2046 AND area_gauge_24 UNKNOWN,0.1384,506.8356
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.734 AND area_gauge_24 ~ 0,-0.0211,1705.28
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.734 AND area_gauge_24 ~ 1.41,0.1325,4425.8357
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.734 AND area_gauge_24 ~ 10.89,-0.011,8143.754
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.734 AND area_gauge_24 ~ 57.21,-0.1099,1804.8032
+14,nwp_area x area_gauge_24,IF nwp_area ~ 0.734 AND area_gauge_24 UNKNOWN,0.2673,259.9017
+14,nwp_area x area_gauge_24,IF nwp_area ~ 3.081 AND area_gauge_24 ~ 0,0.0826,50.8961
+14,nwp_area x area_gauge_24,IF nwp_area ~ 3.081 AND area_gauge_24 ~ 1.41,0.1847,188.6349
+14,nwp_area x area_gauge_24,IF nwp_area ~ 3.081 AND area_gauge_24 ~ 10.89,0.2318,715.1105
+14,nwp_area x area_gauge_24,IF nwp_area ~ 3.081 AND area_gauge_24 ~ 57.21,0.0592,408.9386
+14,nwp_area x area_gauge_24,IF nwp_area ~ 3.081 AND area_gauge_24 UNKNOWN,0.1983,7.0585
+14,nwp_area x area_gauge_24,IF nwp_area UNKNOWN AND area_gauge_24 ~ 0,-0.0148,17.0
+14,nwp_area x area_gauge_24,IF nwp_area UNKNOWN AND area_gauge_24 ~ 1.41,-0.0076,0.0
+14,nwp_area x area_gauge_24,IF nwp_area UNKNOWN AND area_gauge_24 ~ 10.89,-0.0041,0.0
+14,nwp_area x area_gauge_24,IF nwp_area UNKNOWN AND area_gauge_24 ~ 57.21,-0.0028,0.0
+14,nwp_area x area_gauge_24,IF nwp_area UNKNOWN AND area_gauge_24 UNKNOWN,-0.0143,7.0
+15,nwp_area x vis,IF nwp_area ~ 0 AND vis ~ 1500,-0.1906,5541.6866
+15,nwp_area x vis,IF nwp_area ~ 0 AND vis ~ 6000,-0.2093,12838.6878
+15,nwp_area x vis,IF nwp_area ~ 0 AND vis ~ 9000,-0.1367,5770.8484
+15,nwp_area x vis,IF nwp_area ~ 0 AND vis ~ 9999,-0.1519,21380.1232
+15,nwp_area x vis,IF nwp_area ~ 0 AND vis UNKNOWN,-0.0011,2.3656
+15,nwp_area x vis,IF nwp_area ~ 0.2046 AND vis ~ 1500,-0.0761,2933.8945
+15,nwp_area x vis,IF nwp_area ~ 0.2046 AND vis ~ 6000,-0.0941,6442.7028
+15,nwp_area x vis,IF nwp_area ~ 0.2046 AND vis ~ 9000,-0.0411,3327.7937
+15,nwp_area x vis,IF nwp_area ~ 0.2046 AND vis ~ 9999,-0.0686,16320.6624
+15,nwp_area x vis,IF nwp_area ~ 0.2046 AND vis UNKNOWN,-0.0014,2.0226
+15,nwp_area x vis,IF nwp_area ~ 0.734 AND vis ~ 1500,0.1489,853.6806
+15,nwp_area x vis,IF nwp_area ~ 0.734 AND vis ~ 6000,0.041,2774.6058
+15,nwp_area x vis,IF nwp_area ~ 0.734 AND vis ~ 9000,0.0719,1760.6925
+15,nwp_area x vis,IF nwp_area ~ 0.734 AND vis ~ 9999,-0.0029,10949.9839
+15,nwp_area x vis,IF nwp_area ~ 0.734 AND vis UNKNOWN,-0.0011,0.6118
+15,nwp_area x vis,IF nwp_area ~ 3.081 AND vis ~ 1500,0.2472,102.2495
+15,nwp_area x vis,IF nwp_area ~ 3.081 AND vis ~ 6000,0.1981,273.4929
+15,nwp_area x vis,IF nwp_area ~ 3.081 AND vis ~ 9000,0.1688,139.6656
+15,nwp_area x vis,IF nwp_area ~ 3.081 AND vis ~ 9999,0.1432,855.2305
+15,nwp_area x vis,IF nwp_area ~ 3.081 AND vis UNKNOWN,-0.0007,0.0
+15,nwp_area x vis,IF nwp_area UNKNOWN AND vis ~ 1500,-0.0076,0.4444
+15,nwp_area x vis,IF nwp_area UNKNOWN AND vis ~ 6000,-0.0111,7.2222
+15,nwp_area x vis,IF nwp_area UNKNOWN AND vis ~ 9000,-0.0131,11.3333
+15,nwp_area x vis,IF nwp_area UNKNOWN AND vis ~ 9999,-0.0117,5.0
+15,nwp_area x vis,IF nwp_area UNKNOWN AND vis UNKNOWN,0.0,0.0
+16,nwp_area x near_level,IF nwp_area ~ 0 AND near_level ~ 0,-0.4309,40897.959
+16,nwp_area x near_level,IF nwp_area ~ 0 AND near_level ~ 0.5,-0.189,3472.3695
+16,nwp_area x near_level,IF nwp_area ~ 0 AND near_level ~ 2,-0.0903,393.6628
+16,nwp_area x near_level,IF nwp_area ~ 0 AND near_level UNKNOWN,0.0206,769.7199
+16,nwp_area x near_level,IF nwp_area ~ 0.2046 AND near_level ~ 0,-0.1274,21518.5639
+16,nwp_area x near_level,IF nwp_area ~ 0.2046 AND near_level ~ 0.5,-0.1336,6046.1771
+16,nwp_area x near_level,IF nwp_area ~ 0.2046 AND near_level ~ 2,-0.021,885.1989
+16,nwp_area x near_level,IF nwp_area ~ 0.2046 AND near_level UNKNOWN,0.0008,577.1359
+16,nwp_area x near_level,IF nwp_area ~ 0.734 AND near_level ~ 0,0.0059,10052.6992
+16,nwp_area x near_level,IF nwp_area ~ 0.734 AND near_level ~ 0.5,-0.0481,5061.999
+16,nwp_area x near_level,IF nwp_area ~ 0.734 AND near_level ~ 2,0.218,895.9642
+16,nwp_area x near_level,IF nwp_area ~ 0.734 AND near_level UNKNOWN,0.082,328.9122
+16,nwp_area x near_level,IF nwp_area ~ 3.081 AND near_level ~ 0,0.0231,458.7779
+16,nwp_area x near_level,IF nwp_area ~ 3.081 AND near_level ~ 0.5,0.1608,630.1212
+16,nwp_area x near_level,IF nwp_area ~ 3.081 AND near_level ~ 2,0.469,263.5075
+16,nwp_area x near_level,IF nwp_area ~ 3.081 AND near_level UNKNOWN,0.1037,18.2319
+16,nwp_area x near_level,IF nwp_area UNKNOWN AND near_level ~ 0,-0.0217,23.0
+16,nwp_area x near_level,IF nwp_area UNKNOWN AND near_level ~ 0.5,-0.0118,0.0
+16,nwp_area x near_level,IF nwp_area UNKNOWN AND near_level ~ 2,-0.0079,0.0
+16,nwp_area x near_level,IF nwp_area UNKNOWN AND near_level UNKNOWN,-0.0021,1.0
+17,nwp_area x other_intensity,IF nwp_area ~ 0 AND other_intensity ~ 0,-0.4,37085.2561
+17,nwp_area x other_intensity,IF nwp_area ~ 0 AND other_intensity ~ 1,-0.2127,1304.2019
+17,nwp_area x other_intensity,IF nwp_area ~ 0 AND other_intensity ~ 2,-0.0758,268.4565
+17,nwp_area x other_intensity,IF nwp_area ~ 0 AND other_intensity ~ 3,0.0028,16.1554
+17,nwp_area x other_intensity,IF nwp_area ~ 0 AND other_intensity UNKNOWN,-0.004,6859.6413
+17,nwp_area x other_intensity,IF nwp_area ~ 0.2046 AND other_intensity ~ 0,-0.1896,22308.5354
+17,nwp_area x other_intensity,IF nwp_area ~ 0.2046 AND other_intensity ~ 1,-0.1567,2395.9296
+17,nwp_area x other_intensity,IF nwp_area ~ 0.2046 AND other_intensity ~ 2,-0.0262,466.5898
+17,nwp_area x other_intensity,IF nwp_area ~ 0.2046 AND other_intensity ~ 3,0.0857,96.3446
+17,nwp_area x other_intensity,IF nwp_area ~ 0.2046 AND other_intensity UNKNOWN,0.0056,3759.6765
+17,nwp_area x other_intensity,IF nwp_area ~ 0.734 AND other_intensity ~ 0,-0.0716,10681.0692
+17,nwp_area x other_intensity,IF nwp_area ~ 0.734 AND other_intensity ~ 1,0.0173,2588.9693
+17,nwp_area x other_intensity,IF nwp_area ~ 0.734 AND other_intensity ~ 2,0.1224,582.5539
+17,nwp_area x other_intensity,IF nwp_area ~ 0.734 AND other_intensity ~ 3,0.2164,267.7624
+17,nwp_area x other_intensity,IF nwp_area ~ 0.734 AND other_intensity UNKNOWN,-0.0267,2219.2197
+17,nwp_area x other_intensity,IF nwp_area ~ 3.081 AND other_intensity ~ 0,-0.0321,560.1393
+17,nwp_area x other_intensity,IF nwp_area ~ 3.081 AND other_intensity ~ 1,0.1498,348.8992
+17,nwp_area x other_intensity,IF nwp_area ~ 3.081 AND other_intensity ~ 2,0.2367,133.3998
+17,nwp_area x other_intensity,IF nwp_area ~ 3.081 AND other_intensity ~ 3,0.2201,65.7376
+17,nwp_area x other_intensity,IF nwp_area ~ 3.081 AND other_intensity UNKNOWN,0.1821,262.4626
+17,nwp_area x other_intensity,IF nwp_area UNKNOWN AND other_intensity ~ 0,0.0,0.0
+17,nwp_area x other_intensity,IF nwp_area UNKNOWN AND other_intensity ~ 1,0.0,0.0
+17,nwp_area x other_intensity,IF nwp_area UNKNOWN AND other_intensity ~ 2,0.0,0.0
+17,nwp_area x other_intensity,IF nwp_area UNKNOWN AND other_intensity ~ 3,0.0,0.0
+17,nwp_area x other_intensity,IF nwp_area UNKNOWN AND other_intensity UNKNOWN,-0.0435,24.0
+18,nwp_area x temp,IF nwp_area ~ 0 AND temp ~ 14,-0.3013,14378.1253
+18,nwp_area x temp,IF nwp_area ~ 0 AND temp ~ 25,-0.2138,18954.1958
+18,nwp_area x temp,IF nwp_area ~ 0 AND temp ~ 28,-0.0607,7824.356
+18,nwp_area x temp,IF nwp_area ~ 0 AND temp ~ 34,-0.1138,4377.0348
+18,nwp_area x temp,IF nwp_area ~ 0 AND temp UNKNOWN,0.0,0.0
+18,nwp_area x temp,IF nwp_area ~ 0.2046 AND temp ~ 14,-0.2704,3971.6671
+18,nwp_area x temp,IF nwp_area ~ 0.2046 AND temp ~ 25,-0.065,9841.8222
+18,nwp_area x temp,IF nwp_area ~ 0.2046 AND temp ~ 28,0.131,9736.5598
+18,nwp_area x temp,IF nwp_area ~ 0.2046 AND temp ~ 34,-0.0768,5477.0271
+18,nwp_area x temp,IF nwp_area ~ 0.2046 AND temp UNKNOWN,0.0,0.0
+18,nwp_area x temp,IF nwp_area ~ 0.734 AND temp ~ 14,0.009,707.2091
+18,nwp_area x temp,IF nwp_area ~ 0.734 AND temp ~ 25,0.22,4821.2603
+18,nwp_area x temp,IF nwp_area ~ 0.734 AND temp ~ 28,0.107,7736.4267
+18,nwp_area x temp,IF nwp_area ~ 0.734 AND temp ~ 34,-0.0781,3074.6787
+18,nwp_area x temp,IF nwp_area ~ 0.734 AND temp UNKNOWN,0.0,0.0
+18,nwp_area x temp,IF nwp_area ~ 3.081 AND temp ~ 14,0.2125,51.817
+18,nwp_area x temp,IF nwp_area ~ 3.081 AND temp ~ 25,0.4593,592.9041
+18,nwp_area x temp,IF nwp_area ~ 3.081 AND temp ~ 28,0.0802,589.3245
+18,nwp_area x temp,IF nwp_area ~ 3.081 AND temp ~ 34,0.0046,136.5929
+18,nwp_area x temp,IF nwp_area ~ 3.081 AND temp UNKNOWN,0.0,0.0
+18,nwp_area x temp,IF nwp_area UNKNOWN AND temp ~ 14,-0.0184,16.0
+18,nwp_area x temp,IF nwp_area UNKNOWN AND temp ~ 25,-0.0131,8.0
+18,nwp_area x temp,IF nwp_area UNKNOWN AND temp ~ 28,-0.0072,0.0
+18,nwp_area x temp,IF nwp_area UNKNOWN AND temp ~ 34,-0.0048,0.0
+18,nwp_area x temp,IF nwp_area UNKNOWN AND temp UNKNOWN,0.0,0.0
+19,nwp_area x day,IF nwp_area ~ 0 AND day ~ 0,-0.2484,17426.8014
+19,nwp_area x day,IF nwp_area ~ 0 AND day ~ 91.31,-0.1745,13211.7687
+19,nwp_area x day,IF nwp_area ~ 0 AND day ~ 182.6,-0.1072,5100.5469
+19,nwp_area x day,IF nwp_area ~ 0 AND day ~ 273.9,-0.1595,9794.5942
+19,nwp_area x day,IF nwp_area ~ 0 AND day UNKNOWN,0.0,0.0
+19,nwp_area x day,IF nwp_area ~ 0.2046 AND day ~ 0,-0.1947,4589.0832
+19,nwp_area x day,IF nwp_area ~ 0.2046 AND day ~ 91.31,-0.0675,7904.5605
+19,nwp_area x day,IF nwp_area ~ 0.2046 AND day ~ 182.6,-0.0502,9510.8764
+19,nwp_area x day,IF nwp_area ~ 0.2046 AND day ~ 273.9,0.0312,7022.5556
+19,nwp_area x day,IF nwp_area ~ 0.2046 AND day UNKNOWN,0.0,0.0
+19,nwp_area x day,IF nwp_area ~ 0.734 AND day ~ 0,0.0277,653.8653
+19,nwp_area x day,IF nwp_area ~ 0.734 AND day ~ 91.31,0.2539,2551.4999
+19,nwp_area x day,IF nwp_area ~ 0.734 AND day ~ 182.6,-0.0667,8425.0662
+19,nwp_area x day,IF nwp_area ~ 0.734 AND day ~ 273.9,0.0429,4709.1432
+19,nwp_area x day,IF nwp_area ~ 0.734 AND day UNKNOWN,0.0,0.0
+19,nwp_area x day,IF nwp_area ~ 3.081 AND day ~ 0,0.1431,44.7012
+19,nwp_area x day,IF nwp_area ~ 3.081 AND day ~ 91.31,0.2288,124.8262
+19,nwp_area x day,IF nwp_area ~ 3.081 AND day ~ 182.6,0.2103,666.1429
+19,nwp_area x day,IF nwp_area ~ 3.081 AND day ~ 273.9,0.1743,534.9682
+19,nwp_area x day,IF nwp_area ~ 3.081 AND day UNKNOWN,0.0,0.0
+19,nwp_area x day,IF nwp_area UNKNOWN AND day ~ 0,-0.0163,23.5346
+19,nwp_area x day,IF nwp_area UNKNOWN AND day ~ 91.31,-0.0098,0.4654
+19,nwp_area x day,IF nwp_area UNKNOWN AND day ~ 182.6,-0.0078,0.0
+19,nwp_area x day,IF nwp_area UNKNOWN AND day ~ 273.9,-0.0096,0.0
+19,nwp_area x day,IF nwp_area UNKNOWN AND day UNKNOWN,0.0,0.0
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0 AND sonde_pwat ~ 20.95,-0.3162,21301.5
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0 AND sonde_pwat ~ 55.2,-0.1804,18224.7248
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0 AND sonde_pwat ~ 66.42,-0.0192,2782.7052
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0 AND sonde_pwat ~ 74.66,0.0185,221.9351
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0 AND sonde_pwat UNKNOWN,-0.1923,3002.846
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.2046 AND sonde_pwat ~ 20.95,-0.1991,4217.5758
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.2046 AND sonde_pwat ~ 55.2,-0.0396,13311.6064
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.2046 AND sonde_pwat ~ 66.42,0.0658,8821.6259
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.2046 AND sonde_pwat ~ 74.66,0.0796,1488.8135
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.2046 AND sonde_pwat UNKNOWN,-0.188,1187.4541
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.734 AND sonde_pwat ~ 20.95,-0.011,388.3868
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.734 AND sonde_pwat ~ 55.2,0.0618,3899.7974
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.734 AND sonde_pwat ~ 66.42,0.0452,8314.3918
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.734 AND sonde_pwat ~ 74.66,0.1152,3325.7792
+20,nwp_area x sonde_pwat,IF nwp_area ~ 0.734 AND sonde_pwat UNKNOWN,0.0466,411.2194
+20,nwp_area x sonde_pwat,IF nwp_area ~ 3.081 AND sonde_pwat ~ 20.95,0.0711,14.1543
+20,nwp_area x sonde_pwat,IF nwp_area ~ 3.081 AND sonde_pwat ~ 55.2,0.1967,166.6107
+20,nwp_area x sonde_pwat,IF nwp_area ~ 3.081 AND sonde_pwat ~ 66.42,0.2618,671.9263
+20,nwp_area x sonde_pwat,IF nwp_area ~ 3.081 AND sonde_pwat ~ 74.66,0.0835,488.4668
+20,nwp_area x sonde_pwat,IF nwp_area ~ 3.081 AND sonde_pwat UNKNOWN,0.1436,29.4804
+20,nwp_area x sonde_pwat,IF nwp_area UNKNOWN AND sonde_pwat ~ 20.95,-0.0169,16.433
+20,nwp_area x sonde_pwat,IF nwp_area UNKNOWN AND sonde_pwat ~ 55.2,-0.0107,4.567
+20,nwp_area x sonde_pwat,IF nwp_area UNKNOWN AND sonde_pwat ~ 66.42,-0.0058,0.0
+20,nwp_area x sonde_pwat,IF nwp_area UNKNOWN AND sonde_pwat ~ 74.66,-0.0039,0.0
+20,nwp_area x sonde_pwat,IF nwp_area UNKNOWN AND sonde_pwat UNKNOWN,-0.0062,3.0

@@ -3,3 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.zip
 results/dataset.csv
+data/raw_ghcnh/
+data/raw_other/

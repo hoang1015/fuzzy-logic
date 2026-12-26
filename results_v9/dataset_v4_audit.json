@@ -1,0 +1,59 @@
+{
+  "station": "VMI0000VVNB",
+  "reports": 189650,
+  "reports_without_readable_metar": 4,
+  "readable_reports_without": {
+    "wind group": 19,
+    "visibility": 23,
+    "cloud group or no-cloud word": 40
+  },
+  "wind_direction_check": {
+    "reports_compared": 168048,
+    "equal": 168048
+  },
+  "visibility_check": {
+    "reports_compared": 176950,
+    "within_100_m": 176950
+  },
+  "cloud_cover_check": {
+    "reports_compared": 129739,
+    "equal": 129652
+  },
+  "hours": 94764,
+  "share_of_hours_with_value": {
+    "wdir": 0.8872,
+    "wdir_variable": 1.0,
+    "wind_east": 1.0,
+    "wind_north": 1.0,
+    "vis": 0.9999,
+    "vis_d1": 0.991,
+    "vis_d3": 0.9894,
+    "cloud_cover": 0.9998,
+    "cloud_low": 0.9998,
+    "cloud_base": 0.9998,
+    "ceiling": 0.9998,
+    "cb": 0.9998,
+    "tcu": 0.9998,
+    "wx_intensity": 1.0,
+    "wx_thunder": 1.0,
+    "rain_lag1": 0.9911,
+    "rain_lag2": 0.9902,
+    "rain_lag3": 0.9895,
+    "intensity_lag1": 0.9911,
+    "thunder_lag1": 0.9911,
+    "rain_hours_6": 0.9998,
+    "rain_hours_24": 1.0,
+    "thunder_hours_6": 0.9998
+  },
+  "hours_by_value": {
+    "cb": 3680,
+    "tcu": 2044,
+    "wx_thunder": 2065,
+    "wx_intensity": {
+      "0": 82977,
+      "1": 8553,
+      "2": 2547,
+      "3": 687
+    }
+  }
+}

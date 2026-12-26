@@ -1,0 +1,53 @@
+{
+  "dataset": "data\\v2_noibai_VVNB_2023_2026_hourly.csv",
+  "detector": "Baseline V1 threshold voting, unchanged",
+  "main_model": "V2 main",
+  "train_end_exclusive": "2026-08-01 00:00:00",
+  "validation_end_exclusive": "2026-09-01 00:00:00",
+  "test_end_exclusive": "2026-10-01 00:00:00",
+  "required_votes": {
+    "V2 same months as V1": 3,
+    "V2 main": 4,
+    "V2 rainy season only": 3,
+    "V2 main + 1h and 3h changes": 10
+  },
+  "validation_f1": {
+    "V2 same months as V1": 0.5382830626450116,
+    "V2 main": 0.5169491525423728,
+    "V2 rainy season only": 0.5269461077844312,
+    "V2 main + 1h and 3h changes": 0.5584415584415584
+  },
+  "input_agreement_v1_v2": {
+    "rhum": {
+      "hours_compared": 3664,
+      "identical_share": 1.0,
+      "mean_absolute_difference": 0.0
+    },
+    "temp": {
+      "hours_compared": 3664,
+      "identical_share": 1.0,
+      "mean_absolute_difference": 0.0
+    },
+    "pres": {
+      "hours_compared": 3664,
+      "identical_share": 0.9841703056768559,
+      "mean_absolute_difference": 0.026719432314410443
+    },
+    "wspd": {
+      "hours_compared": 3664,
+      "identical_share": 1.0,
+      "mean_absolute_difference": 0.0
+    },
+    "dwpt": {
+      "hours_compared": 3664,
+      "identical_share": 0.6763100436681223,
+      "mean_absolute_difference": 0.04427767188917044
+    }
+  },
+  "notes": [
+    "Rain labels are observed METAR present weather at Noi Bai.",
+    "The label is rain occurrence. No rainfall amount is observed.",
+    "September 2026 was examined before with Baseline V1.",
+    "No setting was chosen using September 2026 or later."
+  ]
+}

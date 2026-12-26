@@ -1,0 +1,39 @@
+variant,kappa,period,blocks,MAE_block_mean,RMSE_block_mean,blocks_with_MAE_not_above_hard_gate,hard_gate_MAE_block_mean,meets_MAE_condition,balanced_rule_would_choose
+reference: always 0 mm,,development,11,0.2046345979671151,0.7710347975063111,10,0.2352989984569433,True,
+"reference: hard gate, station score and label",,development,11,0.2352989984569433,0.7458059258875732,11,0.2352989984569433,True,
+as chosen,0.5,development,11,0.21654781759899702,0.7394641939640791,10,0.2352989984569433,True,score_as_input
+as chosen,0.6,development,11,0.21853296726651558,0.7373219616843328,10,0.2352989984569433,True,score_as_input
+as chosen,0.7,development,11,0.2202819168844348,0.735515143699423,9,0.2352989984569433,True,score_as_input
+as chosen,0.8,development,11,0.22190483595418353,0.7341094462066343,9,0.2352989984569433,True,this variant
+as chosen,0.9,development,11,0.22391365243806902,0.73282146897556,9,0.2352989984569433,True,this variant
+as chosen,1.0,development,11,0.22580205422907731,0.7315746285862444,7,0.2352989984569433,True,this variant
+replayed hard gate at its own cut-off,0.5,development,11,0.2213533068661185,0.7369950648677626,8,0.2352989984569433,True,score_as_input
+replayed hard gate at its own cut-off,0.6,development,11,0.22418765820679232,0.7350328968704466,7,0.2352989984569433,True,this variant
+replayed hard gate at its own cut-off,0.7,development,11,0.22696365258129667,0.7334622137152403,6,0.2352989984569433,True,this variant
+replayed hard gate at its own cut-off,0.8,development,11,0.23032798120261633,0.7317074709135233,6,0.2352989984569433,True,this variant
+replayed hard gate at its own cut-off,0.9,development,11,0.23288267214063393,0.730523982773904,6,0.2352989984569433,True,this variant
+replayed hard gate at its own cut-off,1.0,development,11,0.23513507484355411,0.7293152579846549,6,0.2352989984569433,True,this variant
+step instead of tolerance,0.8,development,11,0.2232523779650846,0.7431428567621,8,0.2352989984569433,True,score_as_input
+no trailing mean,0.8,development,11,0.2219537603524877,0.7376018106951975,9,0.2352989984569433,True,score_as_input
+station-taught score,0.8,development,11,0.22141597708886704,0.7400592382679999,10,0.2352989984569433,True,score_as_input
+"station score, no trailing mean",0.8,development,11,0.22087106163541478,0.7427809705377203,10,0.2352989984569433,True,score_as_input
+no rain score,0.8,development,11,0.2216802466296432,0.7398487297012104,10,0.2352989984569433,True,score_as_input
+reference: always 0 mm,,confirmation,5,0.2821611755640034,1.0322442229350037,4,0.29721228220860174,True,
+"reference: hard gate, station score and label",,confirmation,5,0.29721228220860174,0.9747440948763746,5,0.29721228220860174,True,
+as chosen,0.5,confirmation,5,0.28692767127316265,0.9599697007469606,4,0.29721228220860174,True,this variant
+as chosen,0.6,confirmation,5,0.28938310140961165,0.9582041661215713,4,0.29721228220860174,True,this variant
+as chosen,0.7,confirmation,5,0.29203978754716403,0.9564465231795729,3,0.29721228220860174,True,this variant
+as chosen,0.8,confirmation,5,0.2943872570589538,0.955099486687492,3,0.29721228220860174,True,this variant
+as chosen,0.9,confirmation,5,0.2964712907034828,0.9539519389789645,3,0.29721228220860174,True,this variant
+as chosen,1.0,confirmation,5,0.29913130839161794,0.9526764921857351,3,0.29721228220860174,False,soft_ramp
+replayed hard gate at its own cut-off,0.5,confirmation,5,0.29331855516470257,0.9557759375691941,3,0.29721228220860174,True,this variant
+replayed hard gate at its own cut-off,0.6,confirmation,5,0.29634523011779657,0.9540983342171975,3,0.29721228220860174,True,this variant
+replayed hard gate at its own cut-off,0.7,confirmation,5,0.3003906434602497,0.9522593864787897,3,0.29721228220860174,False,soft_ramp
+replayed hard gate at its own cut-off,0.8,confirmation,5,0.3039808237723177,0.9507330136003578,2,0.29721228220860174,False,soft_ramp
+replayed hard gate at its own cut-off,0.9,confirmation,5,0.30656191023914897,0.9497157142378615,1,0.29721228220860174,False,soft_ramp
+replayed hard gate at its own cut-off,1.0,confirmation,5,0.30981135662151527,0.9486230149573307,0,0.29721228220860174,False,soft_ramp
+step instead of tolerance,0.8,confirmation,5,0.3015010065377247,0.9560106290127848,1,0.29721228220860174,False,soft_ramp
+no trailing mean,0.8,confirmation,5,0.29174330894656686,0.9675907642213147,3,0.29721228220860174,True,soft_ramp
+station-taught score,0.8,confirmation,5,0.2878764649464994,0.9733809009645051,5,0.29721228220860174,True,soft_ramp
+"station score, no trailing mean",0.8,confirmation,5,0.2894642529417756,0.9812005325088202,5,0.29721228220860174,True,soft_ramp
+no rain score,0.8,confirmation,5,0.29003616589849546,0.9739495919316387,4,0.29721228220860174,True,soft_ramp

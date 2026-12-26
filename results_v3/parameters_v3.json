@@ -1,0 +1,31 @@
+{
+  "dataset": "data\\v3_noibai_VVNB_2016_2026_hourly.csv",
+  "detector": "Baseline V1 threshold voting, unchanged",
+  "amount_stage": "Baseline V1 fuzzy rules and centroid, unchanged",
+  "amount_reference": "prcp_era5",
+  "wet_threshold_mm": 0.1,
+  "train_end_exclusive": "2026-08-01 00:00:00",
+  "validation_end_exclusive": "2026-09-01 00:00:00",
+  "test_end_exclusive": "2026-10-01 00:00:00",
+  "required_votes": {
+    "V2 window (from 2023)": 4,
+    "V3 window (from 2016)": 4
+  },
+  "number_of_amount_rules": 723,
+  "output_centers": [
+    0.23769522261368495,
+    1.1967714442740018,
+    2.919399466035919,
+    5.826778984573322,
+    10.679583733743696
+  ],
+  "output_upper": 23.54,
+  "notes": [
+    "Rain labels are observed METAR present weather at Noi Bai.",
+    "Hourly amounts are model output, not gauge measurements.",
+    "Gauge totals exist only for 6, 12 and 24 hours at Ha Dong.",
+    "September 2026 was examined before with Baseline V1 and V2.",
+    "October to December 2026 was examined before with V2.",
+    "No setting was chosen using September 2026 or later."
+  ]
+}

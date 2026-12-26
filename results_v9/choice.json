@@ -1,0 +1,49 @@
+{
+  "main_event": "hour_2.5mm",
+  "hourly_events_mm": {
+    "hour_2.5mm": 2.5,
+    "hour_5mm": 5.0,
+    "hour_10mm": 10.0
+  },
+  "daily_events_mm": {
+    "day_16mm": 16.0,
+    "day_over_50mm": 50.0
+  },
+  "bias_range_of_both_rules": [
+    0.5,
+    2.0
+  ],
+  "picked_on_the_confirmation_blocks": {
+    "balanced": "distribution_map",
+    "heavy": "distribution_map"
+  },
+  "tied_on_the_event_and_also_run_on_the_test": "distribution_map_heavy",
+  "development_blocks_alone_would_pick": {
+    "balanced": "distribution_map",
+    "heavy": "distribution_map"
+  },
+  "detector_shrink": {
+    "station": 5.0,
+    "era5": 0.0,
+    "era5_05": 5.0,
+    "era5_1": 5.0,
+    "era5_25": 20.0
+  },
+  "files_the_comparison_was_made_from": {
+    "results_v9/walk_forward_frame.csv": "fb366446649227bd4bb5f510dab0b0cb40b58bcc6577f50cbf043450cf97a2c7",
+    "fuzzy_core.py": "161ab6f5d9cc2b38650e63256469cee9fbc21deaba50d1bfa347a70d1d0c27bf",
+    "heavy_search/harness.py": "5f2b43d0bdf2e2991b8dcd4328d6d4706ff46212133a7c722dee8ce6af4d23c6",
+    "heavy_search/strategies/distribution_map.py": "a04d8b42de2a5122f6ff8469eef5d6d3aeec6fbce9cef6847ef55597efaa8aa9",
+    "heavy_search/strategies/distribution_map_heavy.py": "2d0c3b5cf99416f4a3fe5ba3acf970479d2389186f8c2b1a8378e9ab5480278d",
+    "heavy_search/strategies/exceedance.py": "ca55ae5b33a6a9f221e9b128b220b93a423d3a7576c6399fd978bb1c16264207",
+    "heavy_search/strategies/exceedance_heavy.py": "844ad6352bd931605662ae4ed0f577a3c36b6490e41cc2501f7dee6e283c1143",
+    "heavy_search/strategies/heavy_class.py": "cf9f29bcaa63a8264c5d05742d92083e3f31473ee19c507efb95ec9e9829fb30",
+    "heavy_search/strategies/heavy_class_heavy.py": "0159449a13bf3ea26bf010f08efb71694d6fbb62bae1f2b75e4fee84ca315bfb",
+    "heavy_search/strategies/rich_amount.py": "e94d649e190d32d83d22589477cd5293f20b403e78e0991861bc6a3e7b4b1889",
+    "heavy_search/strategies/rich_amount_heavy.py": "27bf82c4dc66858cd607512f60b15a998eb7bca37903624c343e49002ae839aa",
+    "heavy_search/strategies/spell_context.py": "44b7866890eaa92edc98c902c0f73f74e9d10dd86dfb1eb3fa8d23a414f87fd8",
+    "heavy_search/strategies/spell_context_heavy.py": "3c09417ffc4b980e7e0655d193a574046c6e6bfe409b3daa50aeeb44e20b0651",
+    "amount_search/strategies/soft_product.py": "a7f25e0a68d70619396047c62f75f77c03899d10285518136bee9aac826913ed",
+    "amount_search/strategies/soft_product_rmse.py": "0b81ccba10c1db72d381dc6d9a8b349171079df5829e92df9f148ad3184ff311"
+  }
+}

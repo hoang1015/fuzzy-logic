@@ -1,0 +1,50 @@
+{
+  "source": "NOAA NCEI GHCNh",
+  "station": "VMI0000VVNB",
+  "raw_reports": 68232,
+  "first_report_utc": "2023-01-01 00:00:00+00:00",
+  "last_report_utc": "2026-12-16 19:30:00+00:00",
+  "duplicate_report_timestamps": 0,
+  "reports_without_readable_metar": 0,
+  "reports_raining_now": 7094,
+  "reports_recent_rain_only": 6,
+  "hours_in_period": 34700,
+  "hours_without_on_hour_report": 581,
+  "hours_with_missing_input": 2,
+  "missing_by_input": {
+    "rhum": 1,
+    "temp": 1,
+    "pres": 1,
+    "wspd": 0,
+    "dwpt": 1
+  },
+  "hours_outside_range_checks": 0,
+  "final_hours": 34117,
+  "final_rain_hours": 4390,
+  "final_rain_share": 0.1286748541782689,
+  "first_hour_local": "2023-01-01 07:00:00",
+  "last_hour_local": "2026-12-17 02:00:00",
+  "by_year": {
+    "2023": {
+      "hours": 8578,
+      "rain_hours": 956,
+      "rain_share": 0.11144788995103753
+    },
+    "2024": {
+      "hours": 8665,
+      "rain_hours": 1255,
+      "rain_share": 0.14483554529717255
+    },
+    "2025": {
+      "hours": 8624,
+      "rain_hours": 1284,
+      "rain_share": 0.14888682745825602
+    },
+    "2026": {
+      "hours": 8250,
+      "rain_hours": 895,
+      "rain_share": 0.10848484848484849
+    }
+  },
+  "label_definition": "rain = 1 when a METAR issued in the hour ending at the row time reports precipitation at the station (DZ, RA, SHRA, TSRA and so on, any intensity) or recent precipitation (RE group). Vicinity weather (VC) and trend forecasts are not counted."
+}

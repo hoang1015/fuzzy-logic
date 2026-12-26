@@ -1,0 +1,3 @@
+data,training_hours,rainy_training_hours,rainy_hours_over_1_mm,rainy_hours_over_5_mm,rainy_hours_over_10_mm,median_rainy_amount_mm,antecedents_possible,antecedents_fired,median_hours_per_antecedent,antecedents_seen_in_under_5_hours,antecedents_seen_in_under_20_hours,antecedents_with_conflict
+V1 data (MOSMIX),2208,233,121,18,7,1.1,1024,537,5.0,242,494,494
+V3 data (ERA5),91552,24258,5120,665,94,0.3,1024,723,262.0,49,118,709

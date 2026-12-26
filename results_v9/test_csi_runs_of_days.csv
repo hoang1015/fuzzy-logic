@@ -1,0 +1,7 @@
+period,quantity,low,high,share_of_draws_at_or_below_0
+September 2026,CSI of distribution_map (picked by both rules),0.0,0.2222222222222222,0.15
+September 2026,CSI of Persistence: 2.5 mm after a moderate or heavy rain report,0.0,0.5714285714285714,0.04525
+September 2026,CSI of the picked file minus CSI of persistence,-0.5714285714285714,0.0,0.97975
+September to 16 December 2026,CSI of distribution_map (picked by both rules),0.0,0.16,0.1925
+September to 16 December 2026,CSI of Persistence: 2.5 mm after a moderate or heavy rain report,0.0,0.25,0.07425
+September to 16 December 2026,CSI of the picked file minus CSI of persistence,-0.1638988095238095,0.007504070881226075,0.9675

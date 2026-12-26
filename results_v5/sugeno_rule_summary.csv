@@ -1,0 +1,5 @@
+data,model,shrink,training_hours_used,overall_mean_mm,rules,smallest_constant_mm,median_constant_mm,largest_constant_mm,rules_with_constant_over_2_mm,picked_by_validation
+V1 data (MOSMIX),"Sugeno, rain hours",0.0,233,1.913304721030043,537,0.3,1.455,8.546477863471111,162,False
+V1 data (MOSMIX),"Sugeno, flagged hours",0.0,891,0.3004489337822671,452,0.0,0.16461908164466132,3.3223920432670786,8,True
+V3 data (ERA5),"Sugeno, rain hours",20.0,24258,0.8544274053920357,723,0.3317833748722463,0.7894853461256406,2.814806269214959,8,False
+V3 data (ERA5),"Sugeno, flagged hours",0.0,39728,0.34749546919049534,571,0.0,0.16705882352941176,2.6248398911902666,4,True

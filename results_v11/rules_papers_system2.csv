@@ -1,0 +1,26 @@
+rule,training_hours,mean_of_these_hours
+IF temperature is VL AND wind is VL THEN VL,93.5,0.232
+IF temperature is VL AND wind is L THEN VL,417.9,0.231
+IF temperature is VL AND wind is N THEN L,544.8,0.281
+IF temperature is VL AND wind is H THEN L,400.4,0.367
+IF temperature is VL AND wind is VH THEN L,206.0,0.5
+IF temperature is L AND wind is VL THEN VL,145.8,0.207
+IF temperature is L AND wind is L THEN L,796.2,0.314
+IF temperature is L AND wind is N THEN L,930.0,0.419
+IF temperature is L AND wind is H THEN L,488.1,0.688
+IF temperature is L AND wind is VH THEN N,190.5,0.904
+IF temperature is N AND wind is VL THEN L,157.9,0.595
+IF temperature is N AND wind is L THEN L,976.8,0.713
+IF temperature is N AND wind is N THEN N,1359.3,0.822
+IF temperature is N AND wind is H THEN N,765.0,1.213
+IF temperature is N AND wind is VH THEN H,258.5,2.256
+IF temperature is H AND wind is VL THEN L,54.1,0.511
+IF temperature is H AND wind is L THEN L,303.7,0.693
+IF temperature is H AND wind is N THEN N,369.2,0.868
+IF temperature is H AND wind is H THEN N,216.7,1.124
+IF temperature is H AND wind is VH THEN H,71.0,2.103
+IF temperature is VH AND wind is VL (not used),0.2,0.0
+IF temperature is VH AND wind is L (not used),1.2,0.967
+IF temperature is VH AND wind is N (not used),1.0,3.328
+IF temperature is VH AND wind is H (not used),0.6,4.933
+IF temperature is VH AND wind is VH (not used),0.0,0.0

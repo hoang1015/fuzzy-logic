@@ -1,0 +1,21 @@
+event,ranker,ROC,PR_AUC,CSI_at_bias_1
+hour with 2.5 mm or more,boosting: five inputs,0.7894554580057443,0.09432777092079778,0.07360265633646929
+hour with 2.5 mm or more,boosting: five inputs + calendar,0.8161274640362932,0.10267178363471864,0.0892756878158338
+hour with 2.5 mm or more,boosting: all inputs of the hour + changes + calendar,0.8297005421201138,0.11630758269293813,0.10227272727272728
+hour with 2.5 mm or more,boosting: all inputs + earlier-hour reports + calendar,0.8427377597538854,0.12231280829305827,0.09728506787330317
+hour with 2.5 mm or more,boosting: all inputs + earlier reports + calendar + walk-forward scores,0.8437854723508993,0.11260290800293082,0.0935738444193912
+hour with 2.5 mm or more,fuzzy walk-forward score_station,0.6749554622157836,0.03670039692325306,0.028086910439851617
+hour with 2.5 mm or more,fuzzy walk-forward score_era5,0.7526697299503525,0.05792505042724251,0.049783549783549784
+hour with 2.5 mm or more,fuzzy walk-forward score_era5_05,0.7904325194958058,0.07409677963210064,0.05779716466739367
+hour with 2.5 mm or more,fuzzy walk-forward score_era5_1,0.7920941998510089,0.07875689900860046,0.06593406593406594
+hour with 2.5 mm or more,fuzzy walk-forward score_era5_25,0.7852883832607065,0.08462122019919295,0.06828193832599119
+hour with 5.0 mm or more,boosting: five inputs,0.8178439906593699,0.05015730110986152,0.06039076376554174
+hour with 5.0 mm or more,boosting: five inputs + calendar,0.8429766177101692,0.04734810105089653,0.06428571428571428
+hour with 5.0 mm or more,boosting: all inputs of the hour + changes + calendar,0.8479300112534629,0.04560898012134569,0.053003533568904596
+hour with 5.0 mm or more,boosting: all inputs + earlier-hour reports + calendar,0.8567457215085044,0.0529888676637495,0.062388591800356503
+hour with 5.0 mm or more,boosting: all inputs + earlier reports + calendar + walk-forward scores,0.853641492032281,0.04252324556858083,0.04929577464788732
+hour with 5.0 mm or more,fuzzy walk-forward score_station,0.6965688385157943,0.013263612348409925,0.005050505050505051
+hour with 5.0 mm or more,fuzzy walk-forward score_era5,0.7810734714330689,0.028944709321728174,0.031088082901554404
+hour with 5.0 mm or more,fuzzy walk-forward score_era5_05,0.8249893494520157,0.04002647126576456,0.031141868512110725
+hour with 5.0 mm or more,fuzzy walk-forward score_era5_1,0.8321879965338081,0.04508495258410132,0.043782837127845885
+hour with 5.0 mm or more,fuzzy walk-forward score_era5_25,0.828074737838681,0.04116269186635462,0.053003533568904596

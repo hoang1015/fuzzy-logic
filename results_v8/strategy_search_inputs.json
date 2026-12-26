@@ -1,0 +1,15 @@
+{
+  "results_v8/walk_forward_frame.csv": "188e345169cbbcc99ca9d4f22f3858ce1a4a16d5711e49c2a9aff2090c26f6e3",
+  "fuzzy_core.py": "161ab6f5d9cc2b38650e63256469cee9fbc21deaba50d1bfa347a70d1d0c27bf",
+  "amount_search/harness.py": "92adfeddb628590a957b7593c0b989a6cfacc048b7d55c866dd95ad94df14b5c",
+  "amount_search/strategies/direct_map.py": "3b27b2f22b5820eb85277375399bedaf4dfbde04c7d3366203a377e7e3a8b277",
+  "amount_search/strategies/direct_map_rmse.py": "426f83730e08b70f9ecf780a5a72418ec97dc906b725495e8ccaaf77aea4344a",
+  "amount_search/strategies/gate_label.py": "82c7770eb8d51df404477b29ff115e792fba2ce0806dd5b4021981d780eec569",
+  "amount_search/strategies/gate_label_rmse.py": "22da5d99afec4d50ae888da9d4b37c75462c83404edbfd911fe88ba25fd2a084",
+  "amount_search/strategies/score_as_input.py": "55f0ccf074b502beabbbd0cc1d58a85601b53ec85c182e0ba3451e66af439bd6",
+  "amount_search/strategies/score_as_input_rmse.py": "b03d00e3c8dd44c4bdf726633ce718e3604eddcaa9c13dccdb62de5767e8545d",
+  "amount_search/strategies/soft_product.py": "a7f25e0a68d70619396047c62f75f77c03899d10285518136bee9aac826913ed",
+  "amount_search/strategies/soft_product_rmse.py": "0b81ccba10c1db72d381dc6d9a8b349171079df5829e92df9f148ad3184ff311",
+  "amount_search/strategies/soft_ramp.py": "5cd28447759894cb4bc88821f09aef727666150e4c9e0399545c35ad587e26bc",
+  "amount_search/strategies/soft_ramp_rmse.py": "13e45311f3aa1c8c9040c97ef823d954ca6b8f79d11e954c8baffc10759350cd"
+}

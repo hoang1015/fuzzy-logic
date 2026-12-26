@@ -1,0 +1,3 @@
+dataset,station_data,rain_label,start,end,hours,hours_missing_in_period,duplicate_timestamps,rain_hours,rain_share,rain_hours_in_training
+V1,Meteostat 48820 (inputs mostly from GHCNh VVNB),"DWD MOSMIX model output, prcp > 0",2026-05-01 00:00:00,2026-09-30 23:00:00,3672,0,0,477,0.12990196078431374,233
+V2,NOAA GHCNh VMI0000VVNB (Noi Bai METAR),Observed: precipitation reported in METAR,2023-01-01 07:00:00,2026-12-17 02:00:00,34117,583,0,4390,0.1286748541782689,4013

@@ -1,0 +1,48 @@
+{
+  "detector_labels": {
+    "station": "rain reported in the METAR of the hour",
+    "era5": "ERA5 > 0 mm",
+    "era5_05": "ERA5 >= 0.5 mm"
+  },
+  "detector_shrink": {
+    "station": 5.0,
+    "era5": 0.0,
+    "era5_05": 5.0
+  },
+  "chosen_strategies": {
+    "balanced": "amount_search/strategies/soft_product.py",
+    "rmse": "amount_search/strategies/soft_product_rmse.py"
+  },
+  "chosen_on": "confirmation blocks March 2024 to August 2026, among ten strategy files developed on earlier blocks, by two rules fixed beforehand",
+  "choice_rechecked_against_strategy_search": true,
+  "rule_names": {
+    "Soft product minus a tolerance": "amount_search/strategies/soft_product.py",
+    "Soft product, plain": "amount_search/strategies/soft_product_rmse.py"
+  },
+  "soft_product": {
+    "score": "score_era5",
+    "trailing_mean_half_life_hours": 3.0,
+    "reliability_curve_term_positions": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.95,
+      0.99,
+      1.0
+    ],
+    "shrink": 5.0,
+    "mae_budget_share_kappa": 0.8,
+    "kappa_note": "0.5, 0.65, 0.8 and 1.0 were tried on the development blocks and 0.8 was kept (amount_search/search_logs/soft_product_log.csv). The balanced rule applied to the development blocks alone prefers 1.0, and with 1.0 the strategy fails that rule's MAE condition on the confirmation blocks: see soft_product_sensitivity.csv",
+    "tolerance_mm_september_to_february": 0.15,
+    "tolerance_mm_march_to_august": 0.27
+  },
+  "hard_gate_cutoff_on_1_september_2026": 0.2,
+  "test_looked_at_before": "September to December 2026 was the test period of every earlier version; only the new strategies had not been run on it"
+}

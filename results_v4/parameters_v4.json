@@ -1,0 +1,85 @@
+{
+  "what_changed": "rule generation only",
+  "support": "sum of firing strength x output membership",
+  "confidence": "support of a consequent / support of all",
+  "settings_chosen_on": "validation month, August 2026",
+  "minimum_coverage": 0.95,
+  "experiments": [
+    {
+      "data": "V1 data (MOSMIX)",
+      "rainy_training_hours": 233,
+      "antecedents_fired": 537,
+      "antecedents_with_conflict": 494,
+      "antecedents_seen_in_under_5_hours": 242,
+      "median_hours_per_antecedent": 5.0,
+      "v1_consequent_differs_from_majority": 97,
+      "median_confidence_of_v1_choice": 0.6276815332845905,
+      "median_confidence_of_v2_choice": 0.6415632465975248,
+      "v1_consequents": {
+        "RAIN_1": 268,
+        "RAIN_2": 223,
+        "RAIN_3": 25,
+        "RAIN_4": 13,
+        "RAIN_5": 8
+      },
+      "v2_consequents_kept": {
+        "RAIN_1": 150,
+        "RAIN_2": 48,
+        "RAIN_3": 0,
+        "RAIN_4": 0,
+        "RAIN_5": 0
+      },
+      "output_centers_mm": [
+        0.67,
+        1.829,
+        3.997,
+        7.404,
+        11.521
+      ],
+      "chosen": {
+        "conflicts": "winner",
+        "min_confidence": 0.5,
+        "min_frequency": 5,
+        "rules": 198
+      }
+    },
+    {
+      "data": "V3 data (ERA5)",
+      "rainy_training_hours": 24258,
+      "antecedents_fired": 723,
+      "antecedents_with_conflict": 709,
+      "antecedents_seen_in_under_5_hours": 49,
+      "median_hours_per_antecedent": 262.0,
+      "v1_consequent_differs_from_majority": 186,
+      "median_confidence_of_v1_choice": 0.6846707769866206,
+      "median_confidence_of_v2_choice": 0.7115438888237853,
+      "v1_consequents": {
+        "RAIN_1": 517,
+        "RAIN_2": 111,
+        "RAIN_3": 57,
+        "RAIN_4": 27,
+        "RAIN_5": 11
+      },
+      "v2_consequents_kept": {
+        "RAIN_1": 592,
+        "RAIN_2": 13,
+        "RAIN_3": 0,
+        "RAIN_4": 0,
+        "RAIN_5": 0
+      },
+      "output_centers_mm": [
+        0.238,
+        1.197,
+        2.919,
+        5.827,
+        10.68
+      ],
+      "chosen": {
+        "conflicts": "winner",
+        "min_confidence": 0.0,
+        "min_frequency": 20,
+        "rules": 605
+      }
+    }
+  ]
+}

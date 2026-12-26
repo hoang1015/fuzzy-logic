@@ -1,0 +1,26 @@
+rule,training_hours,mean_of_these_hours,answer
+IF weather level is Sunny AND forecast rain is VL THEN VL,27089.9,0.016,of its own hours
+IF weather level is Sunny AND forecast rain is L THEN L,5393.0,0.299,of its own hours
+IF weather level is Sunny AND forecast rain is N THEN N,1268.5,0.866,of its own hours
+IF weather level is Sunny AND forecast rain is H THEN N,215.7,1.675,of its own hours
+IF weather level is Sunny AND forecast rain is VH THEN H,4.8,3.373,of the closest rule
+IF weather level is Cloudy AND forecast rain is VL THEN VL,21085.5,0.036,of its own hours
+IF weather level is Cloudy AND forecast rain is L THEN L,7710.0,0.398,of its own hours
+IF weather level is Cloudy AND forecast rain is N THEN N,2781.6,1.019,of its own hours
+IF weather level is Cloudy AND forecast rain is H THEN H,699.6,1.906,of its own hours
+IF weather level is Cloudy AND forecast rain is VH THEN H,30.3,3.192,of its own hours
+IF weather level is Drizzle AND forecast rain is VL THEN VL,2607.1,0.093,of its own hours
+IF weather level is Drizzle AND forecast rain is L THEN L,2126.5,0.456,of its own hours
+IF weather level is Drizzle AND forecast rain is N THEN N,1380.1,1.238,of its own hours
+IF weather level is Drizzle AND forecast rain is H THEN H,668.6,2.482,of its own hours
+IF weather level is Drizzle AND forecast rain is VH THEN VH,84.1,6.871,of its own hours
+IF weather level is Wet AND forecast rain is VL THEN L,28.2,0.226,of its own hours
+IF weather level is Wet AND forecast rain is L THEN N,50.3,0.824,of its own hours
+IF weather level is Wet AND forecast rain is N THEN N,51.1,1.361,of its own hours
+IF weather level is Wet AND forecast rain is H THEN H,18.4,1.893,of its own hours
+IF weather level is Wet AND forecast rain is VH THEN VH,2.2,2.73,of the closest rule
+IF weather level is Heavy AND forecast rain is VL THEN L,0.0,0.0,of the closest rule
+IF weather level is Heavy AND forecast rain is L THEN N,0.0,0.0,of the closest rule
+IF weather level is Heavy AND forecast rain is N THEN N,0.0,0.0,of the closest rule
+IF weather level is Heavy AND forecast rain is H THEN H,0.0,0.0,of the closest rule
+IF weather level is Heavy AND forecast rain is VH THEN VH,0.0,0.0,of the closest rule

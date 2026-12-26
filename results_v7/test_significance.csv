@@ -1,0 +1,11 @@
+period,rule,against,hours_decided_differently,f1_difference,pooled_difference_low,pooled_difference_high
+September 2026,Seasonal calendar window,"Fixed, last 1 month",0,0.0,0.0,0.0
+September 2026,Seasonal calendar window,"Fixed, last 3 months",67,0.06918588496804678,-0.01207434919048562,0.16241319444444438
+September 2026,Seasonal calendar window,"Fixed, last 12 months",0,0.0,0.0,0.0
+September 2026,Seasonal calendar window,"Fixed, last 24 months",0,0.0,0.0,0.0
+September 2026,Seasonal calendar window,"Fixed, all history",22,-0.0028958351077420508,-0.058817169957413894,0.052396694214875986
+October to 16 December 2026,Seasonal calendar window,"Fixed, last 1 month",10,0.007936026806134977,0.0007258582391412138,0.018208173559200593
+October to 16 December 2026,Seasonal calendar window,"Fixed, last 3 months",125,0.012372425674088416,-0.03239255114624713,0.05219421767007512
+October to 16 December 2026,Seasonal calendar window,"Fixed, last 12 months",10,0.007936026806134977,0.0007258582391412138,0.018208173559200593
+October to 16 December 2026,Seasonal calendar window,"Fixed, last 24 months",10,0.007936026806134977,0.0007258582391412138,0.018208173559200593
+October to 16 December 2026,Seasonal calendar window,"Fixed, all history",41,0.01303842634008906,-0.009071848611139714,0.034125690209677075

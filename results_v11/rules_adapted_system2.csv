@@ -1,0 +1,26 @@
+rule,training_hours,mean_of_these_hours
+IF weather level is Sunny AND forecast rain is VL THEN VL,27089.9,0.024
+IF weather level is Sunny AND forecast rain is L THEN VL,5393.0,0.238
+IF weather level is Sunny AND forecast rain is N THEN N,1197.8,0.787
+IF weather level is Sunny AND forecast rain is H THEN N,279.7,1.401
+IF weather level is Sunny AND forecast rain is VH THEN H,19.5,2.372
+IF weather level is Cloudy AND forecast rain is VL THEN VL,21085.5,0.049
+IF weather level is Cloudy AND forecast rain is L THEN L,7710.0,0.328
+IF weather level is Cloudy AND forecast rain is N THEN N,2543.7,0.936
+IF weather level is Cloudy AND forecast rain is H THEN N,874.3,1.602
+IF weather level is Cloudy AND forecast rain is VH THEN H,99.9,2.493
+IF weather level is Drizzle AND forecast rain is VL THEN VL,2607.1,0.12
+IF weather level is Drizzle AND forecast rain is L THEN L,2126.5,0.412
+IF weather level is Drizzle AND forecast rain is N THEN N,1198.9,1.138
+IF weather level is Drizzle AND forecast rain is H THEN H,732.0,2.037
+IF weather level is Drizzle AND forecast rain is VH THEN VH,200.5,4.375
+IF weather level is Wet AND forecast rain is VL THEN L,28.2,0.268
+IF weather level is Wet AND forecast rain is L THEN N,50.3,0.753
+IF weather level is Wet AND forecast rain is N THEN N,45.3,1.446
+IF weather level is Wet AND forecast rain is H THEN H,23.4,1.91
+IF weather level is Wet AND forecast rain is VH (not used),3.2,2.419
+IF weather level is Heavy AND forecast rain is VL (not used),0.0,0.0
+IF weather level is Heavy AND forecast rain is L (not used),0.0,0.0
+IF weather level is Heavy AND forecast rain is N (not used),0.0,0.0
+IF weather level is Heavy AND forecast rain is H (not used),0.0,0.0
+IF weather level is Heavy AND forecast rain is VH (not used),0.0,0.0

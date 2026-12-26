@@ -1,0 +1,1189 @@
+measure,low,high,share_of_draws_better,station,period,strategy,against,days_resampled_together
+RMSE,-0.07763851236167497,-0.047809137561875166,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,1
+MAE,-0.0385842929497307,-0.026959877858606478,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,1
+hour_2.5mm_CSI,0.0261379405100119,0.0748476265362984,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,1
+hour_5mm_CSI,0.007840834513488307,0.11295415562139403,0.992,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,1
+day_16mm_CSI,0.11634916327453639,0.24943331612265005,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,1
+day_over_50mm_CSI,-0.07745755517826829,0.3313271103896102,0.896,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,1
+RMSE,-0.07849489939359902,-0.04470376511376986,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,5
+MAE,-0.04023279442039042,-0.025297510109942637,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,5
+hour_2.5mm_CSI,0.025023652076395255,0.07742367848323282,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,5
+hour_5mm_CSI,-0.0036771426982430294,0.11092903828197945,0.967,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,5
+day_16mm_CSI,0.11662497381176852,0.2582130616927667,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,5
+day_over_50mm_CSI,-0.07692307692307693,0.3493885001943472,0.872,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_v9,5
+RMSE,-0.19848019529763292,-0.15764362062212586,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,1
+MAE,-0.027071544619160146,-0.0087689836680499,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,1
+hour_2.5mm_CSI,0.08668535188788086,0.136833920772164,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,1
+hour_5mm_CSI,0.015934674002403088,0.11818585260892953,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,1
+day_16mm_CSI,0.3235182640360752,0.46569594690912475,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.2380252100840336,0.6251157407407406,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,1
+RMSE,-0.20296419795412893,-0.15370733850674836,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,5
+MAE,-0.02995160758049894,-0.00579219722918887,0.999,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,5
+hour_2.5mm_CSI,0.08465121223692419,0.13917776015771668,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,5
+hour_5mm_CSI,0.008262769272456307,0.11765231092436974,0.995,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,5
+day_16mm_CSI,0.32474366584061926,0.4702788111585056,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.22723607038123167,0.6296296296296297,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_persistence,5
+RMSE,-0.16189935027123548,-0.10360896130641091,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,1
+MAE,0.014187624143480298,0.030750887604923414,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.14809983692633646,0.21767743565374828,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,1
+hour_5mm_CSI,0.015934674002403088,0.11818585260892953,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,1
+day_16mm_CSI,0.42658851512062523,0.5625204694323144,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,1
+day_over_50mm_CSI,0.2380252100840336,0.6251157407407406,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,1
+RMSE,-0.1646756923627992,-0.09526370750025134,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,5
+MAE,0.011467401246112358,0.032362417725631656,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.14328864280814896,0.21949466352622582,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,5
+hour_5mm_CSI,0.008262769272456307,0.11765231092436974,0.995,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,5
+day_16mm_CSI,0.42744752526561286,0.5731892895015906,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,5
+day_over_50mm_CSI,0.22723607038123167,0.6296296296296297,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,mm_zero,5
+RMSE,-0.10280729905523939,-0.07223430548386188,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,1
+MAE,-0.0703156682032081,-0.055464871266475424,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,1
+hour_2.5mm_CSI,0.013390729565583633,0.053907961271367155,0.999,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,1
+hour_5mm_CSI,0.015934674002403088,0.11818585260892953,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,1
+day_16mm_CSI,0.014162564522586827,0.11985061842433495,0.996,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,1
+day_over_50mm_CSI,0.054534632034632026,0.3834007936507936,0.998,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,1
+RMSE,-0.10378917120150566,-0.06856208823178281,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,5
+MAE,-0.07386916075413988,-0.05304232517703564,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,5
+hour_2.5mm_CSI,0.011863779306186028,0.05434137401997701,0.999,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,5
+hour_5mm_CSI,0.008262769272456307,0.11765231092436974,0.995,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,5
+day_16mm_CSI,0.01867782700072533,0.12145509447558588,0.996,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,5
+day_over_50mm_CSI,0.04953277009728621,0.37221293119878024,0.993,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules,forecast_only,5
+RMSE,-0.06323335159690015,-0.028135299698923373,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,1
+MAE,-0.033468027498023446,-0.020513395849350517,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,0.0261379405100119,0.0748476265362984,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,0.05238022847960594,0.16848182225311176,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.0,0.19609450337512052,0.889,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,0.10968865126439366,0.24426129097930432,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,-0.09521364317841081,0.22027705998117564,0.791,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.06271361679700581,-0.025756134188561847,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,5
+MAE,-0.03449539255342374,-0.019380946421501018,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,0.025023652076395255,0.07742367848323282,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,0.04964624004804839,0.1667593477935777,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.0,0.2064627363737486,0.856,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,0.10994546593833725,0.25171643735825955,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,-0.10327105436516193,0.2380435934106679,0.74,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.17414766779868626,-0.13782276003390276,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,1
+MAE,-0.021189468976391037,-0.0033420138764836196,0.997,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,0.08668535188788086,0.136833920772164,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.08037135278514589,0.20833333333333334,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.0,0.19609450337512052,0.889,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,1
+day_16mm_CSI,0.3213767112683277,0.4623861030356827,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.2380252100840336,0.5757867132867133,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,1
+RMSE,-0.17647924364735965,-0.13577403966050558,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,5
+MAE,-0.02374989779946732,-0.00021943730190890587,0.976,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,0.08465121223692419,0.13917776015771668,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.07443471214693625,0.20626478084173297,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.0,0.2064627363737486,0.856,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,5
+day_16mm_CSI,0.3229656435734797,0.4669509247701502,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.22580645161290322,0.5601025641025641,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_many_heavy,mm_persistence,5
+RMSE,-0.0409907734870565,-0.016177812516926654,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,1
+MAE,-0.015403036341029429,-0.006408866651566364,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,-0.005761747134905268,0.02653314307634647,0.897,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,1
+hour_5mm_CSI,-0.0063197945404472,0.1038189863334246,0.942,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,1
+day_16mm_CSI,0.023727905903564068,0.13269817714911175,0.998,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,-0.2351315789473684,0.18994444444444433,0.381,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,1
+RMSE,-0.04183160639701232,-0.014212715805645405,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,5
+MAE,-0.016986789621535433,-0.0052674233401953235,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,-0.004457273768870576,0.025762546621895123,0.914,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,5
+hour_5mm_CSI,-0.01073982364484088,0.10272115085975661,0.902,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,5
+day_16mm_CSI,0.028900821198728638,0.13398235777862913,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,-0.2233897306397307,0.16608123569794037,0.375,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_v9,5
+RMSE,-0.16261273742364873,-0.12593795731663168,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,1
+MAE,-0.00424283156194022,0.012739013661634888,0.155,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,0.04905548484838381,0.09462911973633754,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.004032258064516129,0.10954506684980671,0.99,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,1
+day_16mm_CSI,0.22779000184964124,0.3518661758650764,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.11538461538461539,0.45454545454545453,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,1
+RMSE,-0.1653448429991372,-0.1230317667200494,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,5
+MAE,-0.0077673233349794465,0.015519417956155178,0.204,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,0.048270060076241454,0.09663223495426705,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.0,0.10469445818901531,0.956,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,5
+day_16mm_CSI,0.22609765713637395,0.3575085738246564,1.0,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.1,0.43756249999999997,0.999,Noi Bai,development (Sep 2018 to Feb 2024),amount_rules_obs,mm_persistence,5
+F1_block_mean,0.2839774580568758,0.3199489400469358,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules,flag_v7,1
+F1_pooled,0.28294806144092705,0.3170062759064087,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules,flag_v7,1
+F1_block_mean,0.280293780079447,0.32534411058613005,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules,flag_v7,5
+F1_pooled,0.2792732433745731,0.32052582550179454,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules,flag_v7,5
+F1_block_mean,0.07162513473196438,0.08885120357748143,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules,flag_persistence,1
+F1_pooled,0.07118439854068677,0.08780307058706616,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules,flag_persistence,1
+F1_block_mean,0.07206977959959156,0.0901525294727413,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules,flag_persistence,5
+F1_pooled,0.07043056749794539,0.08885200370653877,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules,flag_persistence,5
+F1_block_mean,0.06928857861364339,0.08543882313209622,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_obs,flag_persistence,1
+F1_pooled,0.06947152267283203,0.08527641694088826,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_obs,flag_persistence,1
+F1_block_mean,0.06906549546820209,0.08799898734482482,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_obs,flag_persistence,5
+F1_pooled,0.06849003468495225,0.08640269966282266,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_obs,flag_persistence,5
+F1_block_mean,0.22976882643550556,0.265003354516398,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_weather,flag_v7,1
+F1_pooled,0.23244960271215512,0.2648453075608524,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_weather,flag_v7,1
+F1_block_mean,0.2251225407027216,0.2694187946470841,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_weather,flag_v7,5
+F1_pooled,0.22677683869363177,0.26706410939618674,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_weather,flag_v7,5
+F1_block_mean,0.013407641910385626,0.03700121358969383,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_weather,flag_persistence,1
+F1_pooled,0.015144413608611374,0.038393008559967974,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_weather,flag_persistence,1
+F1_block_mean,0.01457337397673411,0.03818095549218662,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_weather,flag_persistence,5
+F1_pooled,0.015854876228506485,0.03839456820562965,1.0,Noi Bai,development (Sep 2018 to Feb 2024),detect_rules_weather,flag_persistence,5
+RMSE,-0.10091931264448385,-0.03968604425791429,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,1
+MAE,-0.05312911939117845,-0.0315288897436139,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,1
+hour_2.5mm_CSI,0.02830233497946468,0.07883898418070434,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,1
+hour_5mm_CSI,-0.0808187106209673,0.029415812767794862,0.245,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,1
+day_16mm_CSI,0.03901317517313452,0.21158934959130773,0.999,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,1
+day_over_50mm_CSI,0.012880899293942774,0.2515496715927749,0.984,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,1
+RMSE,-0.09804034413550064,-0.046374756085819174,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,5
+MAE,-0.05428838211824746,-0.031897916329954805,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,5
+hour_2.5mm_CSI,0.02820159073708437,0.08229626286119805,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,5
+hour_5mm_CSI,-0.07487760660642274,0.02713222140376723,0.208,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,5
+day_16mm_CSI,0.0375233513466547,0.21472144107411692,0.997,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,5
+day_over_50mm_CSI,0.010255427841634702,0.26154761904761903,0.98,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_v9,5
+RMSE,-0.21303892517394893,-0.15388028472791143,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,1
+MAE,-0.0282938234268156,0.0004889220137330515,0.968,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,1
+hour_2.5mm_CSI,0.08950621390393315,0.15861481638096314,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,1
+hour_5mm_CSI,0.013950671924036373,0.08334003215434083,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,1
+day_16mm_CSI,0.37203059593772553,0.5498852916009269,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.2,0.6,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,1
+RMSE,-0.21645557889511824,-0.14561322769673596,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,5
+MAE,-0.02979594143555624,0.003027044402166406,0.949,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,5
+hour_2.5mm_CSI,0.0809231575980543,0.16193571465696413,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,5
+hour_5mm_CSI,0.008808648981397766,0.0972492937853107,0.988,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,5
+day_16mm_CSI,0.3675355694494955,0.5418902901158524,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.1764066496163683,0.5714285714285714,0.999,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_persistence,5
+RMSE,-0.24525262752004706,-0.1415409451012234,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,1
+MAE,-0.002836706846912987,0.031223573775036813,0.048,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.17519636326363972,0.28614031625484576,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,1
+hour_5mm_CSI,0.013950671924036373,0.08334003215434083,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,1
+day_16mm_CSI,0.49279986522911057,0.6449534161490683,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,1
+day_over_50mm_CSI,0.2,0.6,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,1
+RMSE,-0.2528019461989393,-0.12439800073416647,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,5
+MAE,-0.004943064542982185,0.03269518483298811,0.061,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.1643820437255641,0.2851246973051229,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,5
+hour_5mm_CSI,0.008808648981397766,0.0972492937853107,0.988,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,5
+day_16mm_CSI,0.48483419096626645,0.6459363743884737,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,5
+day_over_50mm_CSI,0.1764066496163683,0.5714285714285714,0.999,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,mm_zero,5
+RMSE,-0.045982682498898614,-0.01020369865377542,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,1
+MAE,-0.0410113379776094,-0.023824626986232136,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,1
+hour_2.5mm_CSI,0.010515419388622545,0.05687780251617389,0.996,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,1
+hour_5mm_CSI,0.013950671924036373,0.08334003215434083,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,1
+day_16mm_CSI,-0.06045403556913347,0.04600114999993617,0.39,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,1
+day_over_50mm_CSI,-0.0578982612781955,0.20160015300267753,0.834,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,1
+RMSE,-0.0459746502080503,-0.00919858544507103,0.998,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,5
+MAE,-0.0427472061987276,-0.02313910805050952,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,5
+hour_2.5mm_CSI,0.008087385273659396,0.05807167199549227,0.993,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,5
+hour_5mm_CSI,0.008808648981397766,0.0972492937853107,0.988,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,5
+day_16mm_CSI,-0.05836385312567416,0.03780585803729643,0.364,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,5
+day_over_50mm_CSI,-0.05487726098191215,0.19485833859235394,0.83,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules,forecast_only,5
+RMSE,-0.10488987429651539,-0.030062669695000092,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,1
+MAE,-0.053403682627483934,-0.029005503722088103,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,0.02281728197677862,0.07727733336505342,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,-0.0018976196194586225,0.08009090383333503,0.969,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.0,0.30909744931327665,0.868,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,0.0656165472851588,0.2332040738866396,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,0.03878481432360742,0.29146974925235786,0.999,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.10068416412777263,-0.038150337625893926,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,5
+MAE,-0.05456851673087018,-0.02861166108095035,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,0.023327707823605368,0.08040914028821243,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,-0.0008798879335546854,0.080497081671795,0.967,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.0,0.28125,0.693,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,0.06756820867343716,0.23304778287257108,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,0.016639321468298107,0.3174725274725275,0.99,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.23302091812850806,-0.10251436054438082,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,1
+MAE,-0.024887702851735412,0.006220259388297376,0.885,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,0.08656070067213033,0.1530336125897866,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.0678928928928929,0.2241774891774892,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.0,0.30909744931327665,0.868,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,1
+day_16mm_CSI,0.3877820868618996,0.5584899774848551,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.2222222222222222,0.6086956521739131,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,1
+RMSE,-0.2229651421101737,-0.10654083966518467,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,5
+MAE,-0.02494334708054713,0.007753287644422995,0.841,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,0.08037962210419769,0.1587834071640896,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.05452590420332356,0.22371131398546368,0.999,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.0,0.28125,0.693,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,5
+day_16mm_CSI,0.38975847293044374,0.5534167656432509,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.19976190476190478,0.5667857142857141,0.999,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_many_heavy,mm_persistence,5
+RMSE,-0.048120039933172196,-0.009582370750341958,0.997,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,1
+MAE,-0.022570945570738573,-0.004545178795855558,0.998,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,-0.016353126277226473,0.019069775403302285,0.571,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,1
+hour_5mm_CSI,-0.07403676920722377,0.00010658496365825556,0.03,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.1276595744680851,0.868,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,1
+day_16mm_CSI,-0.03873015294046809,0.10548553791933236,0.772,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,0.028896755539281043,0.18668749999999995,0.998,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,1
+RMSE,-0.04682277427421145,-0.014884268606444206,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,5
+MAE,-0.02363271730157928,-0.003950155210491709,0.996,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,-0.016936106552714127,0.021789079686152086,0.598,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,5
+hour_5mm_CSI,-0.07121666306755803,0.0,0.01,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.13636363636363635,0.693,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,5
+day_16mm_CSI,-0.03815107582454141,0.11142052027366132,0.782,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,0.02669558769002596,0.1875493421052631,0.998,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_v9,5
+RMSE,-0.1851646318923567,-0.10428479004006005,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,1
+MAE,0.0020558883468108635,0.02789818949924364,0.012,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,0.04274752426193031,0.10039791260406469,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.0,0.12245288920165767,0.868,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.1276595744680851,0.868,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,1
+day_16mm_CSI,0.277952640299283,0.45214688761411637,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.16666666666666666,0.6,0.999,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,1
+RMSE,-0.18381597647831538,-0.09955300100322038,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,5
+MAE,0.0005531070185441471,0.03051309224120993,0.024,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,0.03502070428203178,0.10641408563312678,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.0,0.13463983050847456,0.693,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.13636363636363635,0.693,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,5
+day_16mm_CSI,0.2789016820649524,0.44207610584180695,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.13312500000000002,0.5833333333333334,0.998,Noi Bai,confirmation (Mar 2024 to Aug 2026),amount_rules_obs,mm_persistence,5
+F1_block_mean,0.20404419017200545,0.2483683098643775,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules,flag_v7,1
+F1_pooled,0.20439362730470897,0.24668479329377815,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules,flag_v7,1
+F1_block_mean,0.20010559182506582,0.25388330535346565,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules,flag_v7,5
+F1_pooled,0.2004119128151335,0.2519432769010555,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules,flag_v7,5
+F1_block_mean,0.0648338224892431,0.0878367552944252,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules,flag_persistence,1
+F1_pooled,0.06362612526311055,0.08602990916284854,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules,flag_persistence,1
+F1_block_mean,0.0627662499513538,0.08915767571260261,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules,flag_persistence,5
+F1_pooled,0.060597844918333865,0.08766391649278761,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules,flag_persistence,5
+F1_block_mean,0.06639257349410219,0.08873129490154728,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_obs,flag_persistence,1
+F1_pooled,0.0659597286860338,0.08787183595769547,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_obs,flag_persistence,1
+F1_block_mean,0.06515902612756329,0.09017228529985245,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_obs,flag_persistence,5
+F1_pooled,0.06378267937097633,0.09023215944101912,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_obs,flag_persistence,5
+F1_block_mean,0.15976520203282457,0.20351281226970244,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_weather,flag_v7,1
+F1_pooled,0.16277929463516966,0.2067777921986507,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_weather,flag_v7,1
+F1_block_mean,0.15610115403804412,0.20987503973988178,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_weather,flag_v7,5
+F1_pooled,0.15813152384913948,0.21178767840439863,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_weather,flag_v7,5
+F1_block_mean,0.01499288411868204,0.04836305059955581,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_weather,flag_persistence,1
+F1_pooled,0.016201968095008134,0.04940797116538475,1.0,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_weather,flag_persistence,1
+F1_block_mean,0.013294313154824064,0.049362192184075775,0.998,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_weather,flag_persistence,5
+F1_pooled,0.013898355039979503,0.05086117117157693,0.999,Noi Bai,confirmation (Mar 2024 to Aug 2026),detect_rules_weather,flag_persistence,5
+RMSE,-0.2508674688068834,0.0516990470775373,0.814,Noi Bai,September 2026,amount_rules,mm_v9,1
+MAE,-0.0720805894417003,0.00030013059471433584,0.971,Noi Bai,September 2026,amount_rules,mm_v9,1
+hour_2.5mm_CSI,-0.01958113746157224,0.3545010720411664,0.956,Noi Bai,September 2026,amount_rules,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_v9,1
+day_16mm_CSI,0.0,0.6666666666666667,0.654,Noi Bai,September 2026,amount_rules,mm_v9,1
+day_over_50mm_CSI,0.0,1.0,0.851,Noi Bai,September 2026,amount_rules,mm_v9,1
+RMSE,-0.19865230598048228,0.02376078707501668,0.911,Noi Bai,September 2026,amount_rules,mm_v9,5
+MAE,-0.08981217015967295,0.011070602752422548,0.938,Noi Bai,September 2026,amount_rules,mm_v9,5
+hour_2.5mm_CSI,-0.042857142857142844,0.3463203463203463,0.911,Noi Bai,September 2026,amount_rules,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_v9,5
+day_16mm_CSI,0.0,1.0,0.642,Noi Bai,September 2026,amount_rules,mm_v9,5
+day_over_50mm_CSI,0.0,1.0,0.745,Noi Bai,September 2026,amount_rules,mm_v9,5
+RMSE,-0.36361728566444274,-0.022981439490463187,0.998,Noi Bai,September 2026,amount_rules,mm_persistence,1
+MAE,-0.07683803709604779,0.04157549687517336,0.641,Noi Bai,September 2026,amount_rules,mm_persistence,1
+hour_2.5mm_CSI,-0.20715659340659343,0.303043020953638,0.715,Noi Bai,September 2026,amount_rules,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_persistence,1
+day_16mm_CSI,0.0,1.0,0.963,Noi Bai,September 2026,amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.0,1.0,0.851,Noi Bai,September 2026,amount_rules,mm_persistence,1
+RMSE,-0.340390263249097,0.00014535249212852566,0.974,Noi Bai,September 2026,amount_rules,mm_persistence,5
+MAE,-0.10887200439733985,0.05671097178970866,0.573,Noi Bai,September 2026,amount_rules,mm_persistence,5
+hour_2.5mm_CSI,-0.3492063492063492,0.21736111111111112,0.68,Noi Bai,September 2026,amount_rules,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_persistence,5
+day_16mm_CSI,0.0,1.0,0.938,Noi Bai,September 2026,amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.0,1.0,0.745,Noi Bai,September 2026,amount_rules,mm_persistence,5
+RMSE,-0.468952851651582,-0.10358086669881772,0.997,Noi Bai,September 2026,amount_rules,mm_zero,1
+MAE,-0.16893118149894243,0.031586066112355905,0.868,Noi Bai,September 2026,amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.12893145161290323,0.4634146341463415,0.988,Noi Bai,September 2026,amount_rules,mm_zero,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_zero,1
+day_16mm_CSI,1.0,1.0,0.995,Noi Bai,September 2026,amount_rules,mm_zero,1
+day_over_50mm_CSI,0.0,1.0,0.851,Noi Bai,September 2026,amount_rules,mm_zero,1
+RMSE,-0.5020737656660648,-0.014395327929931673,0.991,Noi Bai,September 2026,amount_rules,mm_zero,5
+MAE,-0.24793522697639253,0.04808450672351004,0.774,Noi Bai,September 2026,amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.0,0.40540540540540543,0.938,Noi Bai,September 2026,amount_rules,mm_zero,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,mm_zero,5
+day_16mm_CSI,0.0,1.0,0.959,Noi Bai,September 2026,amount_rules,mm_zero,5
+day_over_50mm_CSI,0.0,1.0,0.745,Noi Bai,September 2026,amount_rules,mm_zero,5
+RMSE,-0.05090863085392314,0.18678855620325766,0.388,Noi Bai,September 2026,amount_rules,forecast_only,1
+MAE,-0.03529220561765479,0.07802522649957085,0.369,Noi Bai,September 2026,amount_rules,forecast_only,1
+hour_2.5mm_CSI,-0.07936507936507936,0.05861249538575121,0.204,Noi Bai,September 2026,amount_rules,forecast_only,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,forecast_only,1
+day_16mm_CSI,0.0,0.6666666666666667,0.658,Noi Bai,September 2026,amount_rules,forecast_only,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,forecast_only,1
+RMSE,-0.04707705393672841,0.12014483682993769,0.327,Noi Bai,September 2026,amount_rules,forecast_only,5
+MAE,-0.03361834187145577,0.08955840272390982,0.362,Noi Bai,September 2026,amount_rules,forecast_only,5
+hour_2.5mm_CSI,-0.06666666666666665,0.09440559440559443,0.237,Noi Bai,September 2026,amount_rules,forecast_only,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,forecast_only,5
+day_16mm_CSI,0.0,0.6666666666666667,0.676,Noi Bai,September 2026,amount_rules,forecast_only,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules,forecast_only,5
+RMSE,-0.22353046125365605,0.1537902427642034,0.675,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,1
+MAE,-0.058686528403234836,0.04522550565011778,0.701,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,-0.09155167748917749,0.40890688259109315,0.933,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,0.0,0.6666666666666667,0.654,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,0.0,1.0,0.851,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.15333140847458104,0.09383636440979921,0.795,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,5
+MAE,-0.0745300718874253,0.061418959364284105,0.665,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,-0.1103896103896104,0.40282131661442006,0.893,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,0.0,1.0,0.642,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,0.0,1.0,0.745,Noi Bai,September 2026,amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.3420060377023533,0.05727264774987485,0.825,Noi Bai,September 2026,amount_many_heavy,mm_persistence,1
+MAE,-0.0654305998099781,0.06425416392725633,0.416,Noi Bai,September 2026,amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,-0.23641269841269844,0.30838209219858154,0.702,Noi Bai,September 2026,amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_many_heavy,mm_persistence,1
+day_16mm_CSI,0.0,1.0,0.963,Noi Bai,September 2026,amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.0,1.0,0.851,Noi Bai,September 2026,amount_many_heavy,mm_persistence,1
+RMSE,-0.26431658199805064,0.007682539684673788,0.943,Noi Bai,September 2026,amount_many_heavy,mm_persistence,5
+MAE,-0.050113535649920826,0.050728728973161434,0.402,Noi Bai,September 2026,amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,-0.2857142857142857,0.2349739504681364,0.673,Noi Bai,September 2026,amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_many_heavy,mm_persistence,5
+day_16mm_CSI,0.0,1.0,0.938,Noi Bai,September 2026,amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.0,1.0,0.745,Noi Bai,September 2026,amount_many_heavy,mm_persistence,5
+RMSE,-0.01540229921408151,0.09851789708585906,0.173,Noi Bai,September 2026,amount_rules_obs,mm_v9,1
+MAE,-0.022433518140696763,0.044621311221999825,0.337,Noi Bai,September 2026,amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,-0.2222222222222222,0.024969139558922764,0.061,Noi Bai,September 2026,amount_rules_obs,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,1
+day_16mm_CSI,-1.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,1
+RMSE,-0.01148277130633118,0.08174184710478438,0.22,Noi Bai,September 2026,amount_rules_obs,mm_v9,5
+MAE,-0.02618836779402943,0.05184016544053965,0.391,Noi Bai,September 2026,amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,-0.23529411764705882,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,5
+day_16mm_CSI,-1.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_v9,5
+RMSE,-0.1409354464024726,0.0607501029688216,0.833,Noi Bai,September 2026,amount_rules_obs,mm_persistence,1
+MAE,-0.020999264022318925,0.0783239947165747,0.106,Noi Bai,September 2026,amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,-0.5,-0.024731385091349978,0.003,Noi Bai,September 2026,amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_persistence,1
+day_16mm_CSI,-0.6666666666666666,0.6666666666666666,0.356,Noi Bai,September 2026,amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_persistence,1
+RMSE,-0.137988614654068,0.04958199391860418,0.791,Noi Bai,September 2026,amount_rules_obs,mm_persistence,5
+MAE,-0.04495160534751345,0.09123618433946294,0.16,Noi Bai,September 2026,amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,-0.5714285714285714,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_persistence,5
+day_16mm_CSI,-0.6666666666666666,0.5,0.309,Noi Bai,September 2026,amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September 2026,amount_rules_obs,mm_persistence,5
+F1_block_mean,0.1469703783654134,0.4160091320072333,1.0,Noi Bai,September 2026,detect_rules,flag_v7,1
+F1_pooled,0.1469703783654134,0.4160091320072333,1.0,Noi Bai,September 2026,detect_rules,flag_v7,1
+F1_block_mean,0.141484049659254,0.4929091320072332,0.997,Noi Bai,September 2026,detect_rules,flag_v7,5
+F1_pooled,0.141484049659254,0.4929091320072332,0.997,Noi Bai,September 2026,detect_rules,flag_v7,5
+F1_block_mean,0.04997823728344857,0.20009740259740258,1.0,Noi Bai,September 2026,detect_rules,flag_persistence,1
+F1_pooled,0.04997823728344857,0.20009740259740258,1.0,Noi Bai,September 2026,detect_rules,flag_persistence,1
+F1_block_mean,0.05673904329407552,0.3572598697598696,0.997,Noi Bai,September 2026,detect_rules,flag_persistence,5
+F1_pooled,0.05673904329407552,0.3572598697598696,0.997,Noi Bai,September 2026,detect_rules,flag_persistence,5
+F1_block_mean,0.03447882028858391,0.17242421641241967,1.0,Noi Bai,September 2026,detect_rules_obs,flag_persistence,1
+F1_pooled,0.03447882028858391,0.17242421641241967,1.0,Noi Bai,September 2026,detect_rules_obs,flag_persistence,1
+F1_block_mean,0.04967596213636796,0.35304621848739487,0.997,Noi Bai,September 2026,detect_rules_obs,flag_persistence,5
+F1_pooled,0.04967596213636796,0.35304621848739487,0.997,Noi Bai,September 2026,detect_rules_obs,flag_persistence,5
+F1_block_mean,0.138086924422311,0.4005642002924611,1.0,Noi Bai,September 2026,detect_rules_weather,flag_v7,1
+F1_pooled,0.138086924422311,0.4005642002924611,1.0,Noi Bai,September 2026,detect_rules_weather,flag_v7,1
+F1_block_mean,0.14026119171930493,0.4528603539562703,0.997,Noi Bai,September 2026,detect_rules_weather,flag_v7,5
+F1_pooled,0.14026119171930493,0.4528603539562703,0.997,Noi Bai,September 2026,detect_rules_weather,flag_v7,5
+F1_block_mean,0.01750569433620358,0.2121231108073213,0.99,Noi Bai,September 2026,detect_rules_weather,flag_persistence,1
+F1_pooled,0.01750569433620358,0.2121231108073213,0.99,Noi Bai,September 2026,detect_rules_weather,flag_persistence,1
+F1_block_mean,0.04953237538435619,0.3482142857142857,0.997,Noi Bai,September 2026,detect_rules_weather,flag_persistence,5
+F1_pooled,0.04953237538435619,0.3482142857142857,0.997,Noi Bai,September 2026,detect_rules_weather,flag_persistence,5
+RMSE,-0.04457103402862773,0.014024268389838754,0.841,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,1
+MAE,-0.022496484793014217,0.010837546144959407,0.837,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,1
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,1
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,1
+RMSE,-0.04123724662497813,0.013032577586073058,0.809,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,5
+MAE,-0.022168669109098073,0.008449637412006153,0.86,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,5
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,5
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_v9,5
+RMSE,-0.1274388819585429,-0.05163858933511311,1.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,1
+MAE,-0.01195444333146504,0.01974283826727975,0.307,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,1
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,1
+RMSE,-0.14016200207085688,-0.031527903681391585,1.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,5
+MAE,-0.015033189389486985,0.021681096367111716,0.315,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,5
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_persistence,5
+RMSE,-0.06357738446456966,-0.007959624012409846,0.993,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,1
+MAE,0.004693655342473684,0.03710460157580124,0.004,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,1
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,1
+RMSE,-0.06531945387839688,-0.005559098919039849,0.995,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,5
+MAE,0.004803717858262734,0.03571090440962177,0.002,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,5
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,mm_zero,5
+RMSE,-0.08969833643626837,-0.002468206516992453,0.995,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,1
+MAE,-0.03375858536476532,-0.0031928361692760915,0.999,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,1
+hour_2.5mm_CSI,-0.14285714285714285,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,1
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,1
+RMSE,-0.08855608221296413,-0.0012558912017570532,0.99,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,5
+MAE,-0.035861845378596366,-0.0020100857717682413,0.991,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,5
+hour_2.5mm_CSI,-0.15157342657342657,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,5
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules,forecast_only,5
+RMSE,-0.045636910946353235,0.030879123793782028,0.667,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+MAE,-0.019443875961053028,0.017303653035642536,0.692,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.049142951128913426,0.03722825498957995,0.61,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+MAE,-0.018198100922781967,0.014795919160811138,0.672,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.12776237470131271,-0.03579455335676192,1.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+MAE,-0.012606218683512041,0.022891308832337837,0.313,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+RMSE,-0.1447803566552306,-0.013967667232482496,0.995,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+MAE,-0.016153409680061154,0.02407601055366557,0.326,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+RMSE,-0.025411412848735035,0.002063648413211196,0.938,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,1
+MAE,-0.00632497832133055,0.008045902629770868,0.437,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,1
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,1
+RMSE,-0.026789666929694766,0.004360102722360386,0.86,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,5
+MAE,-0.005623479713279355,0.007222018324540778,0.4,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,5
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_v9,5
+RMSE,-0.1220780119840987,-0.04569633415748944,1.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+MAE,-0.005224507433619341,0.028629441787844764,0.06,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+RMSE,-0.12576311217789612,-0.03542492796508124,0.999,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+MAE,-0.008779801149631861,0.03351094363561946,0.129,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+day_16mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+F1_block_mean,0.2593040021335069,0.44309528545662974,1.0,Noi Bai,October to 16 December 2026,detect_rules,flag_v7,1
+F1_pooled,0.2593040021335069,0.44309528545662974,1.0,Noi Bai,October to 16 December 2026,detect_rules,flag_v7,1
+F1_block_mean,0.24653995371258286,0.4644126405723448,1.0,Noi Bai,October to 16 December 2026,detect_rules,flag_v7,5
+F1_pooled,0.24653995371258286,0.4644126405723448,1.0,Noi Bai,October to 16 December 2026,detect_rules,flag_v7,5
+F1_block_mean,0.01575269232076136,0.09479837247059873,0.996,Noi Bai,October to 16 December 2026,detect_rules,flag_persistence,1
+F1_pooled,0.01575269232076136,0.09479837247059873,0.996,Noi Bai,October to 16 December 2026,detect_rules,flag_persistence,1
+F1_block_mean,0.020244225446759037,0.09245096480450958,1.0,Noi Bai,October to 16 December 2026,detect_rules,flag_persistence,5
+F1_pooled,0.020244225446759037,0.09245096480450958,1.0,Noi Bai,October to 16 December 2026,detect_rules,flag_persistence,5
+F1_block_mean,0.016926483388419778,0.10798029436285358,0.993,Noi Bai,October to 16 December 2026,detect_rules_obs,flag_persistence,1
+F1_pooled,0.016926483388419778,0.10798029436285358,0.993,Noi Bai,October to 16 December 2026,detect_rules_obs,flag_persistence,1
+F1_block_mean,0.027518331917315775,0.1024401285242465,1.0,Noi Bai,October to 16 December 2026,detect_rules_obs,flag_persistence,5
+F1_pooled,0.027518331917315775,0.1024401285242465,1.0,Noi Bai,October to 16 December 2026,detect_rules_obs,flag_persistence,5
+F1_block_mean,0.2592575829636118,0.441642388795884,1.0,Noi Bai,October to 16 December 2026,detect_rules_weather,flag_v7,1
+F1_pooled,0.2592575829636118,0.441642388795884,1.0,Noi Bai,October to 16 December 2026,detect_rules_weather,flag_v7,1
+F1_block_mean,0.251362055085964,0.45222528755862085,1.0,Noi Bai,October to 16 December 2026,detect_rules_weather,flag_v7,5
+F1_pooled,0.251362055085964,0.45222528755862085,1.0,Noi Bai,October to 16 December 2026,detect_rules_weather,flag_v7,5
+F1_block_mean,0.0002052871156164713,0.11482354294670885,0.975,Noi Bai,October to 16 December 2026,detect_rules_weather,flag_persistence,1
+F1_pooled,0.0002052871156164713,0.11482354294670885,0.975,Noi Bai,October to 16 December 2026,detect_rules_weather,flag_persistence,1
+F1_block_mean,-0.006946371519854,0.11358052315132401,0.962,Noi Bai,October to 16 December 2026,detect_rules_weather,flag_persistence,5
+F1_pooled,-0.006946371519854,0.11358052315132401,0.962,Noi Bai,October to 16 December 2026,detect_rules_weather,flag_persistence,5
+RMSE,-0.13410632396884978,0.01847017032840514,0.87,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,1
+MAE,-0.03189617579393594,-0.0015978470995772736,0.981,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,1
+hour_2.5mm_CSI,-0.048737445969997455,0.2984284345922277,0.939,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,1
+day_16mm_CSI,-0.5,0.5,0.537,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,1
+day_over_50mm_CSI,0.0,1.0,0.856,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,1
+RMSE,-0.10898436648689358,0.0067717825325225404,0.957,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,5
+MAE,-0.036116271178318754,-0.0005201287812590485,0.977,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,5
+hour_2.5mm_CSI,-0.077,0.26067997134737775,0.877,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,5
+day_16mm_CSI,-0.5,1.0,0.573,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,5
+day_over_50mm_CSI,0.0,1.0,0.685,Noi Bai,September to 16 December 2026,amount_rules,mm_v9,5
+RMSE,-0.22156116319816524,-0.04734744993571682,1.0,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,1
+MAE,-0.022180122975431225,0.01906393474305835,0.522,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,1
+hour_2.5mm_CSI,-0.08830213903743314,0.2615461105505767,0.778,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,1
+day_16mm_CSI,-0.25,1.0,0.922,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.0,1.0,0.856,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,1
+RMSE,-0.2037279069075536,-0.03590603376052305,1.0,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,5
+MAE,-0.0330506359352964,0.02441590628504038,0.465,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,5
+hour_2.5mm_CSI,-0.08744147025223221,0.19545444951030055,0.662,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,5
+day_16mm_CSI,-0.09999999999999998,1.0,0.89,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.0,1.0,0.685,Noi Bai,September to 16 December 2026,amount_rules,mm_persistence,5
+RMSE,-0.2550754504013685,-0.05089512219095629,1.0,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,1
+MAE,-0.036946793065158086,0.026058547653474564,0.574,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.04751552795031056,0.4,0.979,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,1
+day_16mm_CSI,0.4444444444444444,1.0,0.99,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,1
+day_over_50mm_CSI,0.0,1.0,0.856,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,1
+RMSE,-0.28393805903499086,-0.02360694907557183,1.0,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,5
+MAE,-0.06509238571357466,0.031238273859781233,0.486,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.0,0.3333333333333333,0.916,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,5
+day_16mm_CSI,0.0,1.0,0.939,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,5
+day_over_50mm_CSI,0.0,1.0,0.685,Noi Bai,September to 16 December 2026,amount_rules,mm_zero,5
+RMSE,-0.052986543404654654,0.06871677053812625,0.53,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,1
+MAE,-0.0255976058868792,0.015142136180518278,0.741,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,1
+hour_2.5mm_CSI,-0.05638158538973759,0.07456250471947445,0.482,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,1
+day_16mm_CSI,0.0,0.6666666666666667,0.843,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,1
+RMSE,-0.0657282997133284,0.05748353669239207,0.52,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,5
+MAE,-0.028518853264745264,0.022190792127195443,0.745,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,5
+hour_2.5mm_CSI,-0.07692307692307693,0.0669440499546133,0.441,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,5
+day_16mm_CSI,0.0,0.6666666666666667,0.832,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules,forecast_only,5
+RMSE,-0.11947103188177487,0.06881065974172827,0.68,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+MAE,-0.023476802969461613,0.014024312678755336,0.743,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,-0.06421502256608638,0.3212171052631579,0.921,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,-0.6363636363636364,0.5,0.376,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,0.0,1.0,0.856,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.08385628598905927,0.039973018104752234,0.805,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+MAE,-0.02992876990156951,0.01748448985752277,0.729,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,-0.08008333333333333,0.2873514819166993,0.877,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,-0.625,0.6666666666666666,0.448,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,0.0,1.0,0.685,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.19833913819876783,-0.0065022883134992155,0.987,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+MAE,-0.01875562379878122,0.02489929092187869,0.334,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,-0.09551596823727192,0.2735401575052096,0.785,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+day_16mm_CSI,-0.5,0.8008333333333326,0.848,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.0,1.0,0.856,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+RMSE,-0.16144930585430553,-0.021460361684525114,1.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+MAE,-0.01822282401276424,0.023936315330496723,0.296,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,-0.09503179650238475,0.2107714714501796,0.664,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+day_16mm_CSI,-0.29302884615384606,0.8607142857142824,0.855,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.0,1.0,0.685,Noi Bai,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+RMSE,-0.01194904987342218,0.041485714720241415,0.307,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,1
+MAE,-0.007993907844076565,0.0142038923550338,0.329,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,-0.1754643962848297,0.024305555555555552,0.075,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,1
+day_16mm_CSI,-1.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,1
+RMSE,-0.014748808904362275,0.03442116930957841,0.35,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,5
+MAE,-0.008614888089765179,0.017054782796046736,0.367,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,-0.16,0.0,0.008,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,5
+day_16mm_CSI,-1.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_v9,5
+RMSE,-0.10060702931067544,-0.016746404581746338,0.99,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+MAE,-0.00026344854103926136,0.036357967277388686,0.026,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,-0.29238636363636367,0.0,0.019,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+day_16mm_CSI,-0.6016666666666667,0.6666666666666666,0.362,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+RMSE,-0.09846850050196596,-0.016421980730508556,0.993,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+MAE,-0.008760271448834601,0.04411404297371404,0.077,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,-0.25,0.0,0.001,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+day_16mm_CSI,-0.75,0.5,0.267,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Noi Bai,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+F1_block_mean,0.2541737752531582,0.40476074925929384,1.0,Noi Bai,September to 16 December 2026,detect_rules,flag_v7,1
+F1_pooled,0.2541737752531582,0.40476074925929384,1.0,Noi Bai,September to 16 December 2026,detect_rules,flag_v7,1
+F1_block_mean,0.2362864910625995,0.43696529926089184,1.0,Noi Bai,September to 16 December 2026,detect_rules,flag_v7,5
+F1_pooled,0.2362864910625995,0.43696529926089184,1.0,Noi Bai,September to 16 December 2026,detect_rules,flag_v7,5
+F1_block_mean,0.03969246369228306,0.09755240107030552,1.0,Noi Bai,September to 16 December 2026,detect_rules,flag_persistence,1
+F1_pooled,0.03969246369228306,0.09755240107030552,1.0,Noi Bai,September to 16 December 2026,detect_rules,flag_persistence,1
+F1_block_mean,0.04289064320096373,0.10652593562558077,1.0,Noi Bai,September to 16 December 2026,detect_rules,flag_persistence,5
+F1_pooled,0.04289064320096373,0.10652593562558077,1.0,Noi Bai,September to 16 December 2026,detect_rules,flag_persistence,5
+F1_block_mean,0.037574985740923134,0.10178729232233995,1.0,Noi Bai,September to 16 December 2026,detect_rules_obs,flag_persistence,1
+F1_pooled,0.037574985740923134,0.10178729232233995,1.0,Noi Bai,September to 16 December 2026,detect_rules_obs,flag_persistence,1
+F1_block_mean,0.04640698185286647,0.11167952577997128,1.0,Noi Bai,September to 16 December 2026,detect_rules_obs,flag_persistence,5
+F1_pooled,0.04640698185286647,0.11167952577997128,1.0,Noi Bai,September to 16 December 2026,detect_rules_obs,flag_persistence,5
+F1_block_mean,0.25552555327134546,0.4068179777877882,1.0,Noi Bai,September to 16 December 2026,detect_rules_weather,flag_v7,1
+F1_pooled,0.25552555327134546,0.4068179777877882,1.0,Noi Bai,September to 16 December 2026,detect_rules_weather,flag_v7,1
+F1_block_mean,0.23599900888399997,0.4263011917740852,1.0,Noi Bai,September to 16 December 2026,detect_rules_weather,flag_v7,5
+F1_pooled,0.23599900888399997,0.4263011917740852,1.0,Noi Bai,September to 16 December 2026,detect_rules_weather,flag_v7,5
+F1_block_mean,0.030022106165504426,0.10982377415016241,0.998,Noi Bai,September to 16 December 2026,detect_rules_weather,flag_persistence,1
+F1_pooled,0.030022106165504426,0.10982377415016241,0.998,Noi Bai,September to 16 December 2026,detect_rules_weather,flag_persistence,1
+F1_block_mean,0.032086003223616974,0.11592624052978524,0.998,Noi Bai,September to 16 December 2026,detect_rules_weather,flag_persistence,5
+F1_pooled,0.032086003223616974,0.11592624052978524,0.998,Noi Bai,September to 16 December 2026,detect_rules_weather,flag_persistence,5
+RMSE,-0.06497371198743877,-0.03579939453622172,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,1
+MAE,-0.04363740504128198,-0.03305239167858304,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,1
+hour_2.5mm_CSI,0.03398141690221771,0.07747657972793505,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,1
+hour_5mm_CSI,0.036621080139372826,0.18239605694271832,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,1
+day_16mm_CSI,0.054195839540813986,0.16589808962428262,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,1
+day_over_50mm_CSI,-0.017915769282541395,0.4205334553176109,0.964,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,1
+RMSE,-0.06516955242614375,-0.03576956552548662,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,5
+MAE,-0.04467448317387601,-0.03297973614299192,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,5
+hour_2.5mm_CSI,0.03446497480899844,0.07892300094434912,0.999,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,5
+hour_5mm_CSI,0.028140464408070043,0.18082573181196962,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,5
+day_16mm_CSI,0.05627133978165072,0.16728838490136466,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,5
+day_over_50mm_CSI,-0.01756926406926408,0.42507761437908487,0.955,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_v9,5
+RMSE,-0.16812121637115865,-0.12990760911581775,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,1
+MAE,-0.0114513738287416,0.0025537845928610935,0.885,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,1
+hour_2.5mm_CSI,0.08133878640617417,0.13776905464017472,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,1
+hour_5mm_CSI,0.036621080139372826,0.18239605694271832,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,1
+day_16mm_CSI,0.35758908132251604,0.4876870340362747,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.2916666666666667,0.7000925925925925,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,1
+RMSE,-0.17239059891746408,-0.12685449822625425,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,5
+MAE,-0.012613981036661266,0.0035321397257520384,0.847,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,5
+hour_2.5mm_CSI,0.07945936758014345,0.1385417611300621,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,5
+hour_5mm_CSI,0.028140464408070043,0.18082573181196962,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,5
+day_16mm_CSI,0.3651903911573424,0.48384958235955206,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.3,0.6666666666666666,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_persistence,5
+RMSE,-0.18536110087611385,-0.12194310032370187,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,1
+MAE,0.0013170220909597408,0.018265490203127222,0.008,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.15875706983204227,0.2367744023235816,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,1
+hour_5mm_CSI,0.036621080139372826,0.18239605694271832,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,1
+day_16mm_CSI,0.4254474335188621,0.5405574929768479,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,1
+day_over_50mm_CSI,0.2916666666666667,0.7000925925925925,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,1
+RMSE,-0.18799060444356563,-0.11410133901313554,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,5
+MAE,-0.0005629893266058615,0.01878172159213077,0.032,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.1501298030661031,0.2458416037469969,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,5
+hour_5mm_CSI,0.028140464408070043,0.18082573181196962,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,5
+day_16mm_CSI,0.4229360611965072,0.5461538461538461,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,5
+day_over_50mm_CSI,0.3,0.6666666666666666,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,mm_zero,5
+RMSE,-0.057016524402147925,-0.024680813308346688,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,1
+MAE,-0.03687682241659816,-0.026657658245847333,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,1
+hour_2.5mm_CSI,0.015753613013886284,0.04928962536551879,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,1
+hour_5mm_CSI,0.036621080139372826,0.18239605694271832,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,1
+day_16mm_CSI,-0.009698492629893958,0.0790901423968928,0.92,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,1
+day_over_50mm_CSI,0.012074592074592045,0.3111136536994661,0.98,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,1
+RMSE,-0.05745878802361692,-0.02491891580403101,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,5
+MAE,-0.03772665554838822,-0.02692757961474684,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,5
+hour_2.5mm_CSI,0.0162213692816469,0.050333292884657425,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,5
+hour_5mm_CSI,0.028140464408070043,0.18082573181196962,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,5
+day_16mm_CSI,-0.013472378256525683,0.08223253190434354,0.921,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,5
+day_over_50mm_CSI,0.014261904761904767,0.3095488721804512,0.989,Cat Bi,Sep 2020 to Aug 2026,amount_rules,forecast_only,5
+RMSE,-0.058835697388625326,0.006765424132582738,0.954,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,1
+MAE,-0.04433985328266279,-0.02991545003380035,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,0.03944059579931296,0.08033044190280506,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,0.02287823256145841,0.15746674830090251,0.993,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.01037234042553193,0.27612698701613886,0.975,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,0.04731001315859934,0.15752969579624768,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,-0.004376243250923561,0.38486268939393936,0.971,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.062039602918867946,-0.001238322234721255,0.975,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,5
+MAE,-0.04547459265488079,-0.03036992619468035,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,0.03835995053478847,0.0835554006606471,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,0.02246650684170678,0.16030890918191049,0.998,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.014695378151260504,0.28816904549509365,0.983,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,0.052209518731392804,0.1588079810253239,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,-0.025030172413793125,0.40011904761904754,0.946,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.16195629977752615,-0.08935487721461707,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,1
+MAE,-0.012480048457397258,0.004647875438679475,0.822,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,0.0849186545122464,0.14358670068494345,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.10536982625547611,0.24703820377405106,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.01037234042553193,0.27612698701613886,0.975,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,1
+day_16mm_CSI,0.35281273768999616,0.48313203246831143,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.3,0.6666666666666666,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,1
+RMSE,-0.16672258505526774,-0.09056254956160842,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,5
+MAE,-0.014000510184348993,0.005659861993599739,0.811,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,0.08145831563014697,0.14378504319989177,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.0847580512275948,0.2641699159971737,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.014695378151260504,0.28816904549509365,0.983,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,5
+day_16mm_CSI,0.35911786314329386,0.4765236514508406,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.30434782608695654,0.640025641025641,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_many_heavy,mm_persistence,5
+RMSE,-0.02915380018589149,-0.006618005119075706,0.998,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,1
+MAE,-0.018319377308836947,-0.010001717126894478,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,-0.007163669567772261,0.02513303439620532,0.868,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,1
+hour_5mm_CSI,0.007778388332788784,0.11854513349806477,0.994,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.16,0.624,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,1
+day_16mm_CSI,-0.01710822481102211,0.07010508323129365,0.882,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,-0.21549316696375523,0.08540486807878106,0.164,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,1
+RMSE,-0.028802543608127656,-0.0066095650538388374,0.998,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,5
+MAE,-0.019321179577924456,-0.009205041830057617,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,-0.00857015822653889,0.027929322072456294,0.856,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,5
+hour_5mm_CSI,0.004328075358118277,0.12056854736689918,0.991,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.17391304347826086,0.63,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,5
+day_16mm_CSI,-0.018022613504825365,0.07531201021002197,0.894,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,-0.22657508051529787,0.10956349206349203,0.21,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_v9,5
+RMSE,-0.13667594825860968,-0.0970058469327231,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,1
+MAE,0.013182682047491685,0.02638146975810932,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,0.03815389291622197,0.09045641837845766,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.007778388332788784,0.11854513349806477,0.994,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.16,0.624,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,1
+day_16mm_CSI,0.27729669271309476,0.40135396654870237,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.07692307692307693,0.4166666666666667,0.996,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,1
+RMSE,-0.13847306730444114,-0.09294234951640466,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,5
+MAE,0.011275911927940196,0.02824123209708801,0.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,0.03342805131113008,0.09209886670334326,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.004328075358118277,0.12056854736689918,0.991,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.17391304347826086,0.63,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,5
+day_16mm_CSI,0.2855876447135309,0.3972233858522188,1.0,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.0625,0.37935139573070603,0.992,Cat Bi,Sep 2020 to Aug 2026,amount_rules_obs,mm_persistence,5
+F1_block_mean,0.23693404086321637,0.26889795778219266,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules,flag_v7,1
+F1_pooled,0.23683672115386628,0.26875009254362875,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules,flag_v7,1
+F1_block_mean,0.23650093547582632,0.273863220104243,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules,flag_v7,5
+F1_pooled,0.23395203318836455,0.2754393534349228,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules,flag_v7,5
+F1_block_mean,0.08014653606992685,0.0962831604330728,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules,flag_persistence,1
+F1_pooled,0.07915269705215747,0.0949160783541119,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules,flag_persistence,1
+F1_block_mean,0.0788317989815798,0.09753654258800386,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules,flag_persistence,5
+F1_pooled,0.07827876051565301,0.09600519305471691,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules,flag_persistence,5
+F1_block_mean,0.07776878144891974,0.09462827427247905,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_obs,flag_persistence,1
+F1_pooled,0.07757347225095244,0.093863691732856,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_obs,flag_persistence,1
+F1_block_mean,0.07705703022074477,0.0954781233934097,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_obs,flag_persistence,5
+F1_pooled,0.07646855015038508,0.09451804802907618,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_obs,flag_persistence,5
+F1_block_mean,0.19146499728313185,0.22389753175952765,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_weather,flag_v7,1
+F1_pooled,0.1923183479773897,0.22599318884547517,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_weather,flag_v7,1
+F1_block_mean,0.19090300738079707,0.22847850830591648,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_weather,flag_v7,5
+F1_pooled,0.18951341894236579,0.23069570031314235,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_weather,flag_v7,5
+F1_block_mean,0.031004006758305794,0.05421592724746821,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_weather,flag_persistence,1
+F1_pooled,0.03151289558892409,0.05422932161143017,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_weather,flag_persistence,1
+F1_block_mean,0.030182807734915613,0.0549851891212856,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_weather,flag_persistence,5
+F1_pooled,0.031178014037831974,0.054807050393806185,1.0,Cat Bi,Sep 2020 to Aug 2026,detect_rules_weather,flag_persistence,5
+RMSE,-0.5710313193476052,-0.02067002853415644,0.993,Cat Bi,September 2026,amount_rules,mm_v9,1
+MAE,-0.22506406177202484,-0.009501987658229872,0.988,Cat Bi,September 2026,amount_rules,mm_v9,1
+hour_2.5mm_CSI,0.0,0.5267857142857143,0.851,Cat Bi,September 2026,amount_rules,mm_v9,1
+hour_5mm_CSI,0.0,0.3333333333333333,0.65,Cat Bi,September 2026,amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,mm_v9,1
+day_16mm_CSI,-0.5,0.0,0.0,Cat Bi,September 2026,amount_rules,mm_v9,1
+day_over_50mm_CSI,0.0,1.0,0.65,Cat Bi,September 2026,amount_rules,mm_v9,1
+RMSE,-0.5598533074301977,-0.018446767859582026,0.998,Cat Bi,September 2026,amount_rules,mm_v9,5
+MAE,-0.22188322633976582,0.0016113544075278792,0.972,Cat Bi,September 2026,amount_rules,mm_v9,5
+hour_2.5mm_CSI,0.0,0.41795231416549783,0.745,Cat Bi,September 2026,amount_rules,mm_v9,5
+hour_5mm_CSI,0.0,0.3333333333333333,0.674,Cat Bi,September 2026,amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,mm_v9,5
+day_16mm_CSI,-0.22499999999999998,0.0,0.0,Cat Bi,September 2026,amount_rules,mm_v9,5
+day_over_50mm_CSI,0.0,1.0,0.674,Cat Bi,September 2026,amount_rules,mm_v9,5
+RMSE,-0.6875978892881622,-0.04580270415658579,0.995,Cat Bi,September 2026,amount_rules,mm_persistence,1
+MAE,-0.25909126116623427,0.05288302133250332,0.796,Cat Bi,September 2026,amount_rules,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.48127414171379124,0.851,Cat Bi,September 2026,amount_rules,mm_persistence,1
+hour_5mm_CSI,0.0,0.3333333333333333,0.65,Cat Bi,September 2026,amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,mm_persistence,1
+day_16mm_CSI,0.0,1.0,0.851,Cat Bi,September 2026,amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.0,1.0,0.65,Cat Bi,September 2026,amount_rules,mm_persistence,1
+RMSE,-0.7178307447938882,-0.007001252951314934,0.987,Cat Bi,September 2026,amount_rules,mm_persistence,5
+MAE,-0.3238547567990606,0.06705878053794048,0.71,Cat Bi,September 2026,amount_rules,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.38821673105252086,0.745,Cat Bi,September 2026,amount_rules,mm_persistence,5
+hour_5mm_CSI,0.0,0.3333333333333333,0.674,Cat Bi,September 2026,amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,mm_persistence,5
+day_16mm_CSI,0.0,0.8,0.745,Cat Bi,September 2026,amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.0,1.0,0.674,Cat Bi,September 2026,amount_rules,mm_persistence,5
+RMSE,-0.8105269576028022,-0.03762039750137674,0.991,Cat Bi,September 2026,amount_rules,mm_zero,1
+MAE,-0.29753262758991694,0.058951982330162224,0.771,Cat Bi,September 2026,amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.0,0.7142857142857143,0.851,Cat Bi,September 2026,amount_rules,mm_zero,1
+hour_5mm_CSI,0.0,0.3333333333333333,0.65,Cat Bi,September 2026,amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,mm_zero,1
+day_16mm_CSI,0.0,1.0,0.851,Cat Bi,September 2026,amount_rules,mm_zero,1
+day_over_50mm_CSI,0.0,1.0,0.65,Cat Bi,September 2026,amount_rules,mm_zero,1
+RMSE,-0.8327930673552203,0.0036760007144445578,0.969,Cat Bi,September 2026,amount_rules,mm_zero,5
+MAE,-0.3533919358047068,0.06920711531061559,0.702,Cat Bi,September 2026,amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.0,0.5483870967741935,0.745,Cat Bi,September 2026,amount_rules,mm_zero,5
+hour_5mm_CSI,0.0,0.3333333333333333,0.674,Cat Bi,September 2026,amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,mm_zero,5
+day_16mm_CSI,0.0,0.8,0.745,Cat Bi,September 2026,amount_rules,mm_zero,5
+day_over_50mm_CSI,0.0,1.0,0.674,Cat Bi,September 2026,amount_rules,mm_zero,5
+RMSE,-0.1659948856239147,-0.016254603458410344,0.999,Cat Bi,September 2026,amount_rules,forecast_only,1
+MAE,-0.0786708565767976,-0.013874422210745327,1.0,Cat Bi,September 2026,amount_rules,forecast_only,1
+hour_2.5mm_CSI,0.0,0.2354441383837879,0.851,Cat Bi,September 2026,amount_rules,forecast_only,1
+hour_5mm_CSI,0.0,0.3333333333333333,0.65,Cat Bi,September 2026,amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,forecast_only,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,forecast_only,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,forecast_only,1
+RMSE,-0.16415165544098592,-0.0019390980625863497,0.987,Cat Bi,September 2026,amount_rules,forecast_only,5
+MAE,-0.08393114110347658,-0.007611811676568719,1.0,Cat Bi,September 2026,amount_rules,forecast_only,5
+hour_2.5mm_CSI,0.0,0.13628899835796393,0.745,Cat Bi,September 2026,amount_rules,forecast_only,5
+hour_5mm_CSI,0.0,0.3333333333333333,0.674,Cat Bi,September 2026,amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,forecast_only,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,forecast_only,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules,forecast_only,5
+RMSE,-0.6282524399301538,-0.022660172650216723,0.993,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,1
+MAE,-0.22198529945875792,-0.0053421882455874665,0.983,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,0.0,0.49431818181818177,0.851,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,0.0,0.625,0.65,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,-0.5,0.6666666666666666,0.567,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,0.0,1.0,0.65,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.6155361716397135,-0.015367427578330373,0.998,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,5
+MAE,-0.21710561410147655,0.0016436768860072222,0.971,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,0.0,0.3919532770927968,0.745,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,0.0,0.625,0.674,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,-0.08333333333333331,0.5,0.629,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,0.0,1.0,0.674,Cat Bi,September 2026,amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.751939962504241,-0.04496165756134827,0.997,Cat Bi,September 2026,amount_many_heavy,mm_persistence,1
+MAE,-0.2697346019390799,0.04657654629346555,0.805,Cat Bi,September 2026,amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.44663813647988826,0.851,Cat Bi,September 2026,amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.0,0.625,0.65,Cat Bi,September 2026,amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_many_heavy,mm_persistence,1
+day_16mm_CSI,0.0,1.0,0.958,Cat Bi,September 2026,amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.0,1.0,0.65,Cat Bi,September 2026,amount_many_heavy,mm_persistence,1
+RMSE,-0.7811920174042573,-0.007528485473348682,0.988,Cat Bi,September 2026,amount_many_heavy,mm_persistence,5
+MAE,-0.32446575877855266,0.057423040263094215,0.723,Cat Bi,September 2026,amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.35877261998426435,0.745,Cat Bi,September 2026,amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.0,0.625,0.674,Cat Bi,September 2026,amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_many_heavy,mm_persistence,5
+day_16mm_CSI,0.0,1.0,0.802,Cat Bi,September 2026,amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.0,1.0,0.674,Cat Bi,September 2026,amount_many_heavy,mm_persistence,5
+RMSE,-0.08261884314805477,0.009314227936435666,0.912,Cat Bi,September 2026,amount_rules_obs,mm_v9,1
+MAE,-0.042870297791316646,0.010148291467027353,0.863,Cat Bi,September 2026,amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,0.0,0.1875,0.851,Cat Bi,September 2026,amount_rules_obs,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_v9,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_v9,1
+RMSE,-0.0795425231577649,0.0023248002849747757,0.962,Cat Bi,September 2026,amount_rules_obs,mm_v9,5
+MAE,-0.0462423596641423,0.013725703148225792,0.85,Cat Bi,September 2026,amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,0.0,0.1658653846153846,0.745,Cat Bi,September 2026,amount_rules_obs,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_v9,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_v9,5
+RMSE,-0.21226102020555462,-0.030415157836785625,0.997,Cat Bi,September 2026,amount_rules_obs,mm_persistence,1
+MAE,-0.07912779473640102,0.07524598561726933,0.428,Cat Bi,September 2026,amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.1875,0.851,Cat Bi,September 2026,amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_persistence,1
+day_16mm_CSI,0.0,1.0,0.851,Cat Bi,September 2026,amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_persistence,1
+RMSE,-0.2364257112357162,0.025332958382560916,0.96,Cat Bi,September 2026,amount_rules_obs,mm_persistence,5
+MAE,-0.13656729677646232,0.09012342716294769,0.414,Cat Bi,September 2026,amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.15385746015155474,0.745,Cat Bi,September 2026,amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_persistence,5
+day_16mm_CSI,0.0,1.0,0.745,Cat Bi,September 2026,amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September 2026,amount_rules_obs,mm_persistence,5
+F1_block_mean,0.0658514889930331,0.3172813593203398,1.0,Cat Bi,September 2026,detect_rules,flag_v7,1
+F1_pooled,0.0658514889930331,0.3172813593203398,1.0,Cat Bi,September 2026,detect_rules,flag_v7,1
+F1_block_mean,0.05824344105788432,0.459942528735632,0.999,Cat Bi,September 2026,detect_rules,flag_v7,5
+F1_pooled,0.05824344105788432,0.459942528735632,0.999,Cat Bi,September 2026,detect_rules,flag_v7,5
+F1_block_mean,0.04378967663910861,0.27565196078431364,0.998,Cat Bi,September 2026,detect_rules,flag_persistence,1
+F1_pooled,0.04378967663910861,0.27565196078431364,0.998,Cat Bi,September 2026,detect_rules,flag_persistence,1
+F1_block_mean,0.07909976309555145,0.7060924369747897,0.999,Cat Bi,September 2026,detect_rules,flag_persistence,5
+F1_pooled,0.07909976309555145,0.7060924369747897,0.999,Cat Bi,September 2026,detect_rules,flag_persistence,5
+F1_block_mean,0.04212694404208043,0.19968110638382272,0.999,Cat Bi,September 2026,detect_rules_obs,flag_persistence,1
+F1_pooled,0.04212694404208043,0.19968110638382272,0.999,Cat Bi,September 2026,detect_rules_obs,flag_persistence,1
+F1_block_mean,0.04850013776002199,0.521853546910755,0.992,Cat Bi,September 2026,detect_rules_obs,flag_persistence,5
+F1_pooled,0.04850013776002199,0.521853546910755,0.992,Cat Bi,September 2026,detect_rules_obs,flag_persistence,5
+F1_block_mean,-0.04999999999999993,0.20381794769387554,0.917,Cat Bi,September 2026,detect_rules_weather,flag_v7,1
+F1_pooled,-0.04999999999999993,0.20381794769387554,0.917,Cat Bi,September 2026,detect_rules_weather,flag_v7,1
+F1_block_mean,-0.07991967727261841,0.27587940787620013,0.862,Cat Bi,September 2026,detect_rules_weather,flag_v7,5
+F1_pooled,-0.07991967727261841,0.27587940787620013,0.862,Cat Bi,September 2026,detect_rules_weather,flag_v7,5
+F1_block_mean,-0.1056608905648354,0.1720378677925848,0.808,Cat Bi,September 2026,detect_rules_weather,flag_persistence,1
+F1_pooled,-0.1056608905648354,0.1720378677925848,0.808,Cat Bi,September 2026,detect_rules_weather,flag_persistence,1
+F1_block_mean,-0.058465296495956776,0.4763546798029555,0.877,Cat Bi,September 2026,detect_rules_weather,flag_persistence,5
+F1_pooled,-0.058465296495956776,0.4763546798029555,0.877,Cat Bi,September 2026,detect_rules_weather,flag_persistence,5
+RMSE,-0.04992776713753159,0.007922835450913521,0.905,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,1
+MAE,-0.010130221294071514,0.01434278016009902,0.425,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,1
+hour_2.5mm_CSI,0.0,0.3333333333333333,0.878,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,1
+RMSE,-0.049986389839672456,0.007942480931586135,0.901,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,5
+MAE,-0.014238580013456167,0.018459186844372588,0.472,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,5
+hour_2.5mm_CSI,0.0,0.3333333333333333,0.897,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_v9,5
+RMSE,-0.13468832372313197,-0.053252149716719516,1.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,1
+MAE,-0.003407703331441224,0.025986410640576448,0.064,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.26190476190476186,0.878,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,1
+RMSE,-0.1338913706788432,-0.04941332064642766,0.999,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,5
+MAE,-0.0016308259397713083,0.024739856878218412,0.062,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.26666666666666666,0.897,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_persistence,5
+RMSE,-0.0776174894732539,-0.005343927626092924,0.989,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,1
+MAE,0.013902888214089602,0.03892385701914537,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.0,0.3333333333333333,0.878,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,1
+RMSE,-0.07492610401994901,-0.006317341813288139,0.99,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,5
+MAE,0.009518433285535815,0.040697436424672814,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.0,0.3333333333333333,0.897,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,mm_zero,5
+RMSE,-0.14535913626097266,-0.006205807101299506,0.996,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,1
+MAE,-0.05227112208810238,-0.010636107413440515,1.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,1
+hour_2.5mm_CSI,0.0,0.26190476190476186,0.878,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,1
+RMSE,-0.14218298524450942,-0.002712949939489564,0.984,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,5
+MAE,-0.052749670589220185,-0.009053824618565966,1.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,5
+hour_2.5mm_CSI,0.0,0.26190476190476186,0.897,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules,forecast_only,5
+RMSE,-0.03988367826878366,0.019144488994030817,0.768,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+MAE,-0.00600941739858176,0.01693469654941482,0.2,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,0.0,0.25,0.878,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,0.0,1.0,0.616,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.040348494953807025,0.02296278100479821,0.758,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+MAE,-0.00978796299113255,0.021121532107424755,0.274,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,0.0,0.25,0.897,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,0.0,1.0,0.637,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.12433579928374176,-0.047922153591985636,1.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+MAE,-0.0031209043793204556,0.025277562072398296,0.049,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.2,0.878,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+day_16mm_CSI,0.0,1.0,0.616,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,1
+RMSE,-0.1260042866278734,-0.0443028187086424,0.999,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+MAE,-0.002435881113040059,0.025322773139860096,0.047,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.2,0.897,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+day_16mm_CSI,0.0,1.0,0.637,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_many_heavy,mm_persistence,5
+RMSE,-0.01644118304713563,0.00835552197629916,0.776,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,1
+MAE,0.0008305503871666096,0.018958679122814542,0.013,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,0.0,0.5,0.661,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,1
+RMSE,-0.017010062044388197,0.007380288478146541,0.792,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,5
+MAE,-0.0003700491328302565,0.02014164907341937,0.029,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,0.0,0.5,0.681,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_v9,5
+RMSE,-0.12477810906329931,-0.03880153089980745,1.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+MAE,0.004475234722955921,0.03334900445368013,0.012,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.4285714285714286,0.661,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,1
+RMSE,-0.12218845679930707,-0.034173323963105774,0.999,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+MAE,0.006183633492834399,0.03147687891230819,0.002,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.43333333333333335,0.681,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,October to 16 December 2026,amount_rules_obs,mm_persistence,5
+F1_block_mean,0.274248660853328,0.5012586419780571,1.0,Cat Bi,October to 16 December 2026,detect_rules,flag_v7,1
+F1_pooled,0.274248660853328,0.5012586419780571,1.0,Cat Bi,October to 16 December 2026,detect_rules,flag_v7,1
+F1_block_mean,0.2519259726262678,0.5127053092597214,1.0,Cat Bi,October to 16 December 2026,detect_rules,flag_v7,5
+F1_pooled,0.2519259726262678,0.5127053092597214,1.0,Cat Bi,October to 16 December 2026,detect_rules,flag_v7,5
+F1_block_mean,0.08860254336818185,0.23064665544508695,1.0,Cat Bi,October to 16 December 2026,detect_rules,flag_persistence,1
+F1_pooled,0.08860254336818185,0.23064665544508695,1.0,Cat Bi,October to 16 December 2026,detect_rules,flag_persistence,1
+F1_block_mean,0.08121292661065387,0.24211398910473844,0.999,Cat Bi,October to 16 December 2026,detect_rules,flag_persistence,5
+F1_pooled,0.08121292661065387,0.24211398910473844,0.999,Cat Bi,October to 16 December 2026,detect_rules,flag_persistence,5
+F1_block_mean,0.03165642259551424,0.2091024495232845,0.995,Cat Bi,October to 16 December 2026,detect_rules_obs,flag_persistence,1
+F1_pooled,0.03165642259551424,0.2091024495232845,0.995,Cat Bi,October to 16 December 2026,detect_rules_obs,flag_persistence,1
+F1_block_mean,0.02573470131118621,0.20928918287887452,0.995,Cat Bi,October to 16 December 2026,detect_rules_obs,flag_persistence,5
+F1_pooled,0.02573470131118621,0.20928918287887452,0.995,Cat Bi,October to 16 December 2026,detect_rules_obs,flag_persistence,5
+F1_block_mean,0.11817531754564894,0.40436183785254987,1.0,Cat Bi,October to 16 December 2026,detect_rules_weather,flag_v7,1
+F1_pooled,0.11817531754564894,0.40436183785254987,1.0,Cat Bi,October to 16 December 2026,detect_rules_weather,flag_v7,1
+F1_block_mean,0.12501665660345782,0.39553806044389556,1.0,Cat Bi,October to 16 December 2026,detect_rules_weather,flag_v7,5
+F1_pooled,0.12501665660345782,0.39553806044389556,1.0,Cat Bi,October to 16 December 2026,detect_rules_weather,flag_v7,5
+F1_block_mean,-0.11593171468968044,0.17022625811688313,0.667,Cat Bi,October to 16 December 2026,detect_rules_weather,flag_persistence,1
+F1_pooled,-0.11593171468968044,0.17022625811688313,0.667,Cat Bi,October to 16 December 2026,detect_rules_weather,flag_persistence,1
+F1_block_mean,-0.1377908213540139,0.19163704038189158,0.646,Cat Bi,October to 16 December 2026,detect_rules_weather,flag_persistence,5
+F1_pooled,-0.1377908213540139,0.19163704038189158,0.646,Cat Bi,October to 16 December 2026,detect_rules_weather,flag_persistence,5
+RMSE,-0.33350537307283096,-0.0131825827535537,0.997,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,1
+MAE,-0.06734066948462997,0.00029729312467045366,0.973,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,1
+hour_2.5mm_CSI,0.05263157894736842,0.45597436442931594,0.984,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,1
+hour_5mm_CSI,0.0,0.3333333333333333,0.639,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,1
+day_16mm_CSI,-0.5,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,1
+day_over_50mm_CSI,0.0,1.0,0.639,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,1
+RMSE,-0.29820548120442614,-0.009233644709867886,0.999,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,5
+MAE,-0.0709888147858776,0.006451732564497092,0.938,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,5
+hour_2.5mm_CSI,0.0,0.3828385704152151,0.966,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,5
+hour_5mm_CSI,0.0,0.2857142857142857,0.623,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,5
+day_16mm_CSI,-0.2666666666666666,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,5
+day_over_50mm_CSI,0.0,1.0,0.623,Cat Bi,September to 16 December 2026,amount_rules,mm_v9,5
+RMSE,-0.40693357940103064,-0.06571756615396801,1.0,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,1
+MAE,-0.06749297086995504,0.025965413345558748,0.686,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,1
+hour_2.5mm_CSI,0.03343503737076487,0.44953813343519217,0.984,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,1
+hour_5mm_CSI,0.0,0.3333333333333333,0.639,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,1
+day_16mm_CSI,0.0,0.6666666666666666,0.856,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,1
+day_over_50mm_CSI,0.0,1.0,0.639,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,1
+RMSE,-0.3970250576097705,-0.049270301830108866,1.0,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,5
+MAE,-0.09021448576815075,0.030870130782692635,0.582,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.3758733946256423,0.966,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,5
+hour_5mm_CSI,0.0,0.2857142857142857,0.623,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,5
+day_16mm_CSI,0.0,0.5714285714285714,0.685,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,5
+day_over_50mm_CSI,0.0,1.0,0.623,Cat Bi,September to 16 December 2026,amount_rules,mm_persistence,5
+RMSE,-0.4694226684984449,-0.03335050320433426,0.999,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,1
+MAE,-0.07202649841076322,0.03746682993612188,0.549,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,1
+hour_2.5mm_CSI,0.05263157894736842,0.6081651456651456,0.984,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,1
+hour_5mm_CSI,0.0,0.3333333333333333,0.639,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,1
+day_16mm_CSI,0.0,0.6666666666666666,0.856,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,1
+day_over_50mm_CSI,0.0,1.0,0.639,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,1
+RMSE,-0.44794178348669705,-0.022507004334972273,1.0,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,5
+MAE,-0.08771972451362639,0.04383062370616967,0.517,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,5
+hour_2.5mm_CSI,0.0,0.4934999999999999,0.966,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,5
+hour_5mm_CSI,0.0,0.2857142857142857,0.623,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,5
+day_16mm_CSI,0.0,0.5714285714285714,0.685,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,5
+day_over_50mm_CSI,0.0,1.0,0.623,Cat Bi,September to 16 December 2026,amount_rules,mm_zero,5
+RMSE,-0.11331260380991194,-0.01766820311283929,1.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,1
+MAE,-0.05059022546669396,-0.015183027977503151,1.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,1
+hour_2.5mm_CSI,0.01904761904761905,0.23912325004430265,0.984,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,1
+hour_5mm_CSI,0.0,0.3333333333333333,0.639,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,1
+RMSE,-0.11260900804321243,-0.01130675945725989,1.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,5
+MAE,-0.05204497997410043,-0.012185555007864472,1.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,5
+hour_2.5mm_CSI,0.0,0.22272727272727272,0.966,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,5
+hour_5mm_CSI,0.0,0.2857142857142857,0.623,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules,forecast_only,5
+RMSE,-0.36370954024152363,-0.01142805212575667,0.994,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+MAE,-0.0647554311195288,0.004222384428815422,0.927,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_2.5mm_CSI,0.041666666666666664,0.4100241924255082,0.984,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_5mm_CSI,0.0,0.625,0.639,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+day_16mm_CSI,-0.5,0.6666666666666666,0.727,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+day_over_50mm_CSI,0.0,1.0,0.639,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,1
+RMSE,-0.32596370277526937,-0.002081065245780865,0.989,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+MAE,-0.06904642147625265,0.009186001676789343,0.887,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_2.5mm_CSI,0.0,0.3463607553392242,0.966,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_5mm_CSI,0.0,0.5555555555555556,0.623,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+day_16mm_CSI,-0.15583333333333332,0.7512499999999989,0.782,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+day_over_50mm_CSI,0.0,1.0,0.623,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_v9_heavy,5
+RMSE,-0.44077131864423796,-0.06287857453284737,1.0,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+MAE,-0.07300090956158801,0.024840243897243,0.692,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_2.5mm_CSI,0.014626009466125743,0.4103937636197264,0.984,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_5mm_CSI,0.0,0.625,0.639,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+day_16mm_CSI,0.16666666666666666,1.0,0.985,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+day_over_50mm_CSI,0.0,1.0,0.639,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,1
+RMSE,-0.4285812443404584,-0.04451438107557532,1.0,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+MAE,-0.08902154375557532,0.02895385498340661,0.592,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.33874735921905735,0.966,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_5mm_CSI,0.0,0.5555555555555556,0.623,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+day_16mm_CSI,0.0,1.0,0.906,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+day_over_50mm_CSI,0.0,1.0,0.623,Cat Bi,September to 16 December 2026,amount_many_heavy,mm_persistence,5
+RMSE,-0.0473201484536268,0.003310425920929417,0.939,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,1
+MAE,-0.007816438298798318,0.012229326350362047,0.328,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_2.5mm_CSI,0.0,0.19495936094926433,0.948,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,1
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,1
+RMSE,-0.04330787507239835,0.0010646950966476186,0.968,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,5
+MAE,-0.011355550526969203,0.01515724379132345,0.348,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_2.5mm_CSI,0.0,0.20299850074962508,0.889,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,5
+day_16mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_v9,5
+RMSE,-0.13002307401517943,-0.04704539279051009,1.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+MAE,-0.009291699942896766,0.03852698795220805,0.095,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_2.5mm_CSI,0.0,0.17553872484191105,0.948,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+day_16mm_CSI,0.0,1.0,0.856,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,1
+RMSE,-0.1410798386562506,-0.033329072915616514,1.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+MAE,-0.027631101337808432,0.044129782546201556,0.186,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_2.5mm_CSI,0.0,0.16866332497911443,0.889,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_5mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+hour_10mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+day_16mm_CSI,0.0,0.6666666666666666,0.685,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+day_over_50mm_CSI,0.0,0.0,0.0,Cat Bi,September to 16 December 2026,amount_rules_obs,mm_persistence,5
+F1_block_mean,0.22437706571313581,0.4122683966098811,1.0,Cat Bi,September to 16 December 2026,detect_rules,flag_v7,1
+F1_pooled,0.22437706571313581,0.4122683966098811,1.0,Cat Bi,September to 16 December 2026,detect_rules,flag_v7,1
+F1_block_mean,0.19071741297320732,0.4520720001635411,1.0,Cat Bi,September to 16 December 2026,detect_rules,flag_v7,5
+F1_pooled,0.19071741297320732,0.4520720001635411,1.0,Cat Bi,September to 16 December 2026,detect_rules,flag_v7,5
+F1_block_mean,0.09155256930974845,0.2084265189628482,1.0,Cat Bi,September to 16 December 2026,detect_rules,flag_persistence,1
+F1_pooled,0.09155256930974845,0.2084265189628482,1.0,Cat Bi,September to 16 December 2026,detect_rules,flag_persistence,1
+F1_block_mean,0.09228399825610441,0.23191042693185265,1.0,Cat Bi,September to 16 December 2026,detect_rules,flag_persistence,5
+F1_pooled,0.09228399825610441,0.23191042693185265,1.0,Cat Bi,September to 16 December 2026,detect_rules,flag_persistence,5
+F1_block_mean,0.05432542991209227,0.1788001837656579,1.0,Cat Bi,September to 16 December 2026,detect_rules_obs,flag_persistence,1
+F1_pooled,0.05432542991209227,0.1788001837656579,1.0,Cat Bi,September to 16 December 2026,detect_rules_obs,flag_persistence,1
+F1_block_mean,0.06001811699544981,0.1874082425398215,1.0,Cat Bi,September to 16 December 2026,detect_rules_obs,flag_persistence,5
+F1_pooled,0.06001811699544981,0.1874082425398215,1.0,Cat Bi,September to 16 December 2026,detect_rules_obs,flag_persistence,5
+F1_block_mean,0.10607662151615119,0.30956885694821773,1.0,Cat Bi,September to 16 December 2026,detect_rules_weather,flag_v7,1
+F1_pooled,0.10607662151615119,0.30956885694821773,1.0,Cat Bi,September to 16 December 2026,detect_rules_weather,flag_v7,1
+F1_block_mean,0.09593714526163062,0.319581565269424,1.0,Cat Bi,September to 16 December 2026,detect_rules_weather,flag_v7,5
+F1_pooled,0.09593714526163062,0.319581565269424,1.0,Cat Bi,September to 16 December 2026,detect_rules_weather,flag_v7,5
+F1_block_mean,-0.07823065854599633,0.132529057349881,0.744,Cat Bi,September to 16 December 2026,detect_rules_weather,flag_persistence,1
+F1_pooled,-0.07823065854599633,0.132529057349881,0.744,Cat Bi,September to 16 December 2026,detect_rules_weather,flag_persistence,1
+F1_block_mean,-0.0803499454761669,0.15602077555398314,0.735,Cat Bi,September to 16 December 2026,detect_rules_weather,flag_persistence,5
+F1_pooled,-0.0803499454761669,0.15602077555398314,0.735,Cat Bi,September to 16 December 2026,detect_rules_weather,flag_persistence,5

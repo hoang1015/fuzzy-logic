@@ -1,0 +1,45 @@
+{
+  "picked_on_the_confirmation_blocks": {
+    "detection / all": "detect_rules",
+    "detection / observations": "detect_rules_obs",
+    "detection / weather": "detect_rules_weather",
+    "main / all": "amount_rules",
+    "main / observations": "amount_rules_obs",
+    "heavy / all": "amount_many_heavy",
+    "heavy / observations": "amount_rules_obs"
+  },
+  "development_blocks_alone_would_pick": {
+    "detection / all": "detect_rules",
+    "detection / observations": "detect_rules_obs",
+    "detection / weather": "detect_rules_weather",
+    "main / all": "amount_many",
+    "main / observations": "amount_rules_obs",
+    "heavy / all": "amount_many_heavy",
+    "heavy / observations": "amount_rules_heavy_obs"
+  },
+  "main_event": "hour_2.5mm",
+  "bias_range": [
+    0.5,
+    2.0
+  ],
+  "rmse_limit": "mm_v9",
+  "frozen_at": "2026-09-01",
+  "files_the_comparison_was_made_from": {
+    "data/v5_noibai_VVNB_2016_2026_hourly.csv": "9a3d5126716f5cb0eb873113669fec257999d1a8fe76a5264b5f6291643530f6",
+    "results_v10/references.csv": "d9b51050638739ca560150bd45820ee26e5634fedc1f1f467a8e282cc1978373",
+    "forecast_search/harness.py": "39fd58c84217c5a908eb6b636de7957bd7baa7cec2e438af92d1b1b535c4d727",
+    "forecast_search/rules.py": "3e4e6bc00042930ce5aa2fa930746e22407410d15bdb0b052ac1344a4ffeed5e",
+    "heavy_search/harness.py": "5f2b43d0bdf2e2991b8dcd4328d6d4706ff46212133a7c722dee8ce6af4d23c6",
+    "forecast_search/strategies/amount_baseline.py": "90f5d884a52d824a09ae56105b64677dc5f6eda31eb9cee89176908324d56bb5",
+    "forecast_search/strategies/amount_many.py": "64181cd1c74623aad76106db32ced3cf76a545ee5aec07ff94747ca06cd9fbbb",
+    "forecast_search/strategies/amount_many_heavy.py": "fce5fdba55435601df301fee541459474b02d99ac9eac6506feb91eadddd6d89",
+    "forecast_search/strategies/amount_rules.py": "a7144f6f5accc22ad3b564118b2743f3982aa4d1d5aa29d0c8a72b192ed6f15a",
+    "forecast_search/strategies/amount_rules_heavy.py": "4efbdec00720961ba5d7c0e4096b5dbfb3577d1008c2af26580d1b56a93e00fa",
+    "forecast_search/strategies/amount_rules_heavy_obs.py": "1a7e44b927c48f3494f05d714b236507084246e115a5ba94604ac63ff684c92a",
+    "forecast_search/strategies/amount_rules_obs.py": "dc9b3a7431676979ba1d0f2559f9c262fac6c7c48ab01863d8e23e0f348dbe08",
+    "forecast_search/strategies/detect_baseline.py": "75b5baba7713fdb18d94b54f8094b3d8eb6873bbdb77abece9276da7f63dd8fc",
+    "forecast_search/strategies/detect_rules.py": "8b2399c5596274df02266bb7f8b27bf75b9e28d8771201399a54c9478175de57",
+    "forecast_search/strategies/detect_rules_obs.py": "33e072033c9cfafef7c6d6c2d33c153713add0a031146e105cbf2174c243e430",
+    "forecast_search/strategies/detect_rules_weather.py": "2ca8b6e10dc667a2b3371ea7a1bd819fae11bacd13225e282781aa2c48b9e304"
+  }
+}

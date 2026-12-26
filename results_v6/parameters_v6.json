@@ -1,0 +1,97 @@
+{
+  "detector": "zero-order Sugeno fuzzy classifier",
+  "and_operator": "min",
+  "rule_confidence": "rainy support / total support, with shrink",
+  "decision": "score >= cut-off",
+  "chosen_by": "F1 on the selection hours of each protocol",
+  "protocol_preferred_by_cross_validation": "A: short selection window",
+  "settings": {
+    "V1 data (MOSMIX labels)": {
+      "A: short selection window": {
+        "CDF thresholds + hard voting": {
+          "required_votes": 4,
+          "selection_f1": 0.4665127020785219
+        },
+        "Fuzzy, 5 inputs": {
+          "shrink": 50.0,
+          "cutoff": 0.1,
+          "selection_f1": 0.4407796101949025
+        },
+        "Fuzzy, 7 inputs": {
+          "shrink": 20.0,
+          "cutoff": 0.11,
+          "selection_f1": 0.502092050209205
+        },
+        "chosen_fuzzy": "Fuzzy, 7 inputs"
+      },
+      "rule base, Fuzzy, 5 inputs": {
+        "rules_possible": 1024,
+        "rules_seen_in_training": 703,
+        "training_hours": 2208,
+        "share_of_rainy_hours": 0.10552536231884058,
+        "rules_with_confidence_over_half": 0,
+        "hours_without_all_inputs": 0
+      },
+      "rule base, Fuzzy, 7 inputs": {
+        "rules_possible": 9216,
+        "rules_seen_in_training": 4730,
+        "training_hours": 2205,
+        "share_of_rainy_hours": 0.1056689342403628,
+        "rules_with_confidence_over_half": 0,
+        "hours_without_all_inputs": 3
+      }
+    },
+    "V3 data (observed rain)": {
+      "A: short selection window": {
+        "CDF thresholds + hard voting": {
+          "required_votes": 4,
+          "selection_f1": 0.5169491525423728
+        },
+        "Fuzzy, 5 inputs": {
+          "shrink": 0.0,
+          "cutoff": 0.26,
+          "selection_f1": 0.6590038314176245
+        },
+        "Fuzzy, 7 inputs": {
+          "shrink": 0.0,
+          "cutoff": 0.25,
+          "selection_f1": 0.676923076923077
+        },
+        "chosen_fuzzy": "Fuzzy, 7 inputs"
+      },
+      "B: 12-month selection window": {
+        "CDF thresholds + hard voting": {
+          "required_votes": 4,
+          "selection_f1": 0.3481512255920233
+        },
+        "Fuzzy, 5 inputs": {
+          "shrink": 20.0,
+          "cutoff": 0.21,
+          "selection_f1": 0.5034399028733306
+        },
+        "Fuzzy, 7 inputs": {
+          "shrink": 0.0,
+          "cutoff": 0.21,
+          "selection_f1": 0.5165896682066359
+        },
+        "chosen_fuzzy": "Fuzzy, 7 inputs"
+      },
+      "rule base, Fuzzy, 5 inputs": {
+        "rules_possible": 1024,
+        "rules_seen_in_training": 790,
+        "training_hours": 92295,
+        "share_of_rainy_hours": 0.12521805081532045,
+        "rules_with_confidence_over_half": 21,
+        "hours_without_all_inputs": 0
+      },
+      "rule base, Fuzzy, 7 inputs": {
+        "rules_possible": 9216,
+        "rules_seen_in_training": 6506,
+        "training_hours": 91316,
+        "share_of_rainy_hours": 0.12523544614306364,
+        "rules_with_confidence_over_half": 315,
+        "hours_without_all_inputs": 995
+      }
+    }
+  }
+}

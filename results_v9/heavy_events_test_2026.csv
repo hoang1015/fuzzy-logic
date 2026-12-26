@@ -1,0 +1,106 @@
+period,rule,event,events,predicted,hits,misses,false_alarms,POD,FAR,bias,CSI
+September 2026,Always 0 mm,hour_2.5mm,35,0,0,35,0,0.0,,0.0,0.0
+September 2026,Always 0 mm,hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September 2026,Always 0 mm,hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,Always 0 mm,day_16mm,5,0,0,5,0,0.0,,0.0,0.0
+September 2026,Always 0 mm,day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,Hard gate (run_v7 pipeline),hour_2.5mm,35,0,0,35,0,0.0,,0.0,0.0
+September 2026,Hard gate (run_v7 pipeline),hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September 2026,Hard gate (run_v7 pipeline),hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,Hard gate (run_v7 pipeline),day_16mm,5,0,0,5,0,0.0,,0.0,0.0
+September 2026,Hard gate (run_v7 pipeline),day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,Soft product minus a tolerance (run_v8),hour_2.5mm,35,0,0,35,0,0.0,,0.0,0.0
+September 2026,Soft product minus a tolerance (run_v8),hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September 2026,Soft product minus a tolerance (run_v8),hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,Soft product minus a tolerance (run_v8),day_16mm,5,0,0,5,0,0.0,,0.0,0.0
+September 2026,Soft product minus a tolerance (run_v8),day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,"Soft product, plain (run_v8)",hour_2.5mm,35,0,0,35,0,0.0,,0.0,0.0
+September 2026,"Soft product, plain (run_v8)",hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September 2026,"Soft product, plain (run_v8)",hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,"Soft product, plain (run_v8)",day_16mm,5,0,0,5,0,0.0,,0.0,0.0
+September 2026,"Soft product, plain (run_v8)",day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_2.5mm,35,31,12,23,19,0.34285714285714286,0.6129032258064516,0.8857142857142857,0.2222222222222222
+September 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,Persistence: 2.5 mm after a moderate or heavy rain report,day_16mm,5,2,2,3,0,0.4,0.0,0.4,0.4
+September 2026,Persistence: 2.5 mm after a moderate or heavy rain report,day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,distribution_map (picked by both rules),hour_2.5mm,35,23,6,29,17,0.17142857142857143,0.7391304347826086,0.6571428571428571,0.11538461538461539
+September 2026,distribution_map (picked by both rules),hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September 2026,distribution_map (picked by both rules),hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,distribution_map (picked by both rules),day_16mm,5,4,4,1,0,0.8,0.0,0.8,0.8
+September 2026,distribution_map (picked by both rules),day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_2.5mm,35,23,6,29,17,0.17142857142857143,0.7391304347826086,0.6571428571428571,0.11538461538461539
+September 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September 2026,"distribution_map_heavy (same event forecasts, longer tail)",day_16mm,5,4,4,1,0,0.8,0.0,0.8,0.8
+September 2026,"distribution_map_heavy (same event forecasts, longer tail)",day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+October to 16 December 2026,Always 0 mm,hour_2.5mm,8,0,0,8,0,0.0,,0.0,0.0
+October to 16 December 2026,Always 0 mm,hour_5mm,0,0,0,0,0,,,,
+October to 16 December 2026,Always 0 mm,hour_10mm,0,0,0,0,0,,,,
+October to 16 December 2026,Always 0 mm,day_16mm,0,0,0,0,0,,,,
+October to 16 December 2026,Always 0 mm,day_over_50mm,0,0,0,0,0,,,,
+October to 16 December 2026,Hard gate (run_v7 pipeline),hour_2.5mm,8,0,0,8,0,0.0,,0.0,0.0
+October to 16 December 2026,Hard gate (run_v7 pipeline),hour_5mm,0,0,0,0,0,,,,
+October to 16 December 2026,Hard gate (run_v7 pipeline),hour_10mm,0,0,0,0,0,,,,
+October to 16 December 2026,Hard gate (run_v7 pipeline),day_16mm,0,0,0,0,0,,,,
+October to 16 December 2026,Hard gate (run_v7 pipeline),day_over_50mm,0,0,0,0,0,,,,
+October to 16 December 2026,Soft product minus a tolerance (run_v8),hour_2.5mm,8,0,0,8,0,0.0,,0.0,0.0
+October to 16 December 2026,Soft product minus a tolerance (run_v8),hour_5mm,0,0,0,0,0,,,,
+October to 16 December 2026,Soft product minus a tolerance (run_v8),hour_10mm,0,0,0,0,0,,,,
+October to 16 December 2026,Soft product minus a tolerance (run_v8),day_16mm,0,0,0,0,0,,,,
+October to 16 December 2026,Soft product minus a tolerance (run_v8),day_over_50mm,0,0,0,0,0,,,,
+October to 16 December 2026,"Soft product, plain (run_v8)",hour_2.5mm,8,0,0,8,0,0.0,,0.0,0.0
+October to 16 December 2026,"Soft product, plain (run_v8)",hour_5mm,0,0,0,0,0,,,,
+October to 16 December 2026,"Soft product, plain (run_v8)",hour_10mm,0,0,0,0,0,,,,
+October to 16 December 2026,"Soft product, plain (run_v8)",day_16mm,0,0,0,0,0,,,,
+October to 16 December 2026,"Soft product, plain (run_v8)",day_over_50mm,0,0,0,0,0,,,,
+October to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_2.5mm,8,13,0,8,13,0.0,1.0,1.625,0.0
+October to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_5mm,0,0,0,0,0,,,,
+October to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_10mm,0,0,0,0,0,,,,
+October to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,day_16mm,0,0,0,0,0,,,,
+October to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,day_over_50mm,0,0,0,0,0,,,,
+October to 16 December 2026,distribution_map (picked by both rules),hour_2.5mm,8,1,0,8,1,0.0,1.0,0.125,0.0
+October to 16 December 2026,distribution_map (picked by both rules),hour_5mm,0,0,0,0,0,,,,
+October to 16 December 2026,distribution_map (picked by both rules),hour_10mm,0,0,0,0,0,,,,
+October to 16 December 2026,distribution_map (picked by both rules),day_16mm,0,0,0,0,0,,,,
+October to 16 December 2026,distribution_map (picked by both rules),day_over_50mm,0,0,0,0,0,,,,
+October to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_2.5mm,8,1,0,8,1,0.0,1.0,0.125,0.0
+October to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_5mm,0,0,0,0,0,,,,
+October to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_10mm,0,0,0,0,0,,,,
+October to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",day_16mm,0,0,0,0,0,,,,
+October to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",day_over_50mm,0,0,0,0,0,,,,
+September to 16 December 2026,Always 0 mm,hour_2.5mm,43,0,0,43,0,0.0,,0.0,0.0
+September to 16 December 2026,Always 0 mm,hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September to 16 December 2026,Always 0 mm,hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,Always 0 mm,day_16mm,5,0,0,5,0,0.0,,0.0,0.0
+September to 16 December 2026,Always 0 mm,day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,Hard gate (run_v7 pipeline),hour_2.5mm,43,0,0,43,0,0.0,,0.0,0.0
+September to 16 December 2026,Hard gate (run_v7 pipeline),hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September to 16 December 2026,Hard gate (run_v7 pipeline),hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,Hard gate (run_v7 pipeline),day_16mm,5,0,0,5,0,0.0,,0.0,0.0
+September to 16 December 2026,Hard gate (run_v7 pipeline),day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,Soft product minus a tolerance (run_v8),hour_2.5mm,43,0,0,43,0,0.0,,0.0,0.0
+September to 16 December 2026,Soft product minus a tolerance (run_v8),hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September to 16 December 2026,Soft product minus a tolerance (run_v8),hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,Soft product minus a tolerance (run_v8),day_16mm,5,0,0,5,0,0.0,,0.0,0.0
+September to 16 December 2026,Soft product minus a tolerance (run_v8),day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,"Soft product, plain (run_v8)",hour_2.5mm,43,0,0,43,0,0.0,,0.0,0.0
+September to 16 December 2026,"Soft product, plain (run_v8)",hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September to 16 December 2026,"Soft product, plain (run_v8)",hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,"Soft product, plain (run_v8)",day_16mm,5,0,0,5,0,0.0,,0.0,0.0
+September to 16 December 2026,"Soft product, plain (run_v8)",day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_2.5mm,43,44,12,31,32,0.27906976744186046,0.7272727272727273,1.0232558139534884,0.16
+September to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,day_16mm,5,2,2,3,0,0.4,0.0,0.4,0.4
+September to 16 December 2026,Persistence: 2.5 mm after a moderate or heavy rain report,day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,distribution_map (picked by both rules),hour_2.5mm,43,24,6,37,18,0.13953488372093023,0.75,0.5581395348837209,0.09836065573770492
+September to 16 December 2026,distribution_map (picked by both rules),hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September to 16 December 2026,distribution_map (picked by both rules),hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,distribution_map (picked by both rules),day_16mm,5,4,4,1,0,0.8,0.0,0.8,0.8
+September to 16 December 2026,distribution_map (picked by both rules),day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_2.5mm,43,24,6,37,18,0.13953488372093023,0.75,0.5581395348837209,0.09836065573770492
+September to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_5mm,10,0,0,10,0,0.0,,0.0,0.0
+September to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",hour_10mm,2,0,0,2,0,0.0,,0.0,0.0
+September to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",day_16mm,5,4,4,1,0,0.8,0.0,0.8,0.8
+September to 16 December 2026,"distribution_map_heavy (same event forecasts, longer tail)",day_over_50mm,2,0,0,2,0,0.0,,0.0,0.0

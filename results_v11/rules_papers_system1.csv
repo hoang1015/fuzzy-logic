@@ -1,0 +1,65 @@
+rule,training_hours,mean_of_these_hours
+IF sensor % dry is Very Low AND humidity is Dry AND temperature is Cool THEN Cloudy,53.8,36.478
+IF sensor % dry is Very Low AND humidity is Dry AND temperature is Medium THEN Cloudy,59.9,33.806
+IF sensor % dry is Very Low AND humidity is Dry AND temperature is Warm THEN Cloudy,54.4,31.25
+IF sensor % dry is Very Low AND humidity is Dry AND temperature is Hot THEN Cloudy,75.7,22.193
+IF sensor % dry is Very Low AND humidity is Comfort AND temperature is Cool THEN Drizzle,155.7,44.268
+IF sensor % dry is Very Low AND humidity is Comfort AND temperature is Medium THEN Drizzle,177.5,39.676
+IF sensor % dry is Very Low AND humidity is Comfort AND temperature is Warm THEN Drizzle,261.4,38.456
+IF sensor % dry is Very Low AND humidity is Comfort AND temperature is Hot THEN Cloudy,208.0,31.755
+IF sensor % dry is Very Low AND humidity is Humid AND temperature is Cool THEN Drizzle,589.4,51.926
+IF sensor % dry is Very Low AND humidity is Humid AND temperature is Medium THEN Drizzle,828.6,50.812
+IF sensor % dry is Very Low AND humidity is Humid AND temperature is Warm THEN Drizzle,1254.0,49.019
+IF sensor % dry is Very Low AND humidity is Humid AND temperature is Hot THEN Drizzle,387.0,40.168
+IF sensor % dry is Very Low AND humidity is Sticky AND temperature is Cool THEN Drizzle,697.0,53.425
+IF sensor % dry is Very Low AND humidity is Sticky AND temperature is Medium THEN Drizzle,1303.2,55.279
+IF sensor % dry is Very Low AND humidity is Sticky AND temperature is Warm THEN Drizzle,1803.2,54.864
+IF sensor % dry is Very Low AND humidity is Sticky AND temperature is Hot THEN Drizzle,363.6,46.796
+IF sensor % dry is Low AND humidity is Dry AND temperature is Cool THEN Cloudy,28.4,23.504
+IF sensor % dry is Low AND humidity is Dry AND temperature is Medium THEN Cloudy,37.0,20.811
+IF sensor % dry is Low AND humidity is Dry AND temperature is Warm THEN Cloudy,32.1,17.679
+IF sensor % dry is Low AND humidity is Dry AND temperature is Hot THEN Sunny,61.1,9.738
+IF sensor % dry is Low AND humidity is Comfort AND temperature is Cool THEN Cloudy,49.1,31.619
+IF sensor % dry is Low AND humidity is Comfort AND temperature is Medium THEN Cloudy,80.5,26.211
+IF sensor % dry is Low AND humidity is Comfort AND temperature is Warm THEN Cloudy,128.0,22.695
+IF sensor % dry is Low AND humidity is Comfort AND temperature is Hot THEN Cloudy,119.8,17.884
+IF sensor % dry is Low AND humidity is Humid AND temperature is Cool THEN Cloudy,123.1,36.718
+IF sensor % dry is Low AND humidity is Humid AND temperature is Medium THEN Cloudy,201.9,33.284
+IF sensor % dry is Low AND humidity is Humid AND temperature is Warm THEN Cloudy,368.6,27.74
+IF sensor % dry is Low AND humidity is Humid AND temperature is Hot THEN Cloudy,153.8,24.09
+IF sensor % dry is Low AND humidity is Sticky AND temperature is Cool THEN Drizzle,103.2,39.729
+IF sensor % dry is Low AND humidity is Sticky AND temperature is Medium THEN Cloudy,212.4,36.935
+IF sensor % dry is Low AND humidity is Sticky AND temperature is Warm THEN Cloudy,364.4,32.794
+IF sensor % dry is Low AND humidity is Sticky AND temperature is Hot THEN Cloudy,101.4,29.043
+IF sensor % dry is Medium AND humidity is Dry AND temperature is Cool THEN Cloudy,98.8,21.938
+IF sensor % dry is Medium AND humidity is Dry AND temperature is Medium THEN Cloudy,150.0,21.217
+IF sensor % dry is Medium AND humidity is Dry AND temperature is Warm THEN Cloudy,151.8,17.754
+IF sensor % dry is Medium AND humidity is Dry AND temperature is Hot THEN Sunny,258.2,10.205
+IF sensor % dry is Medium AND humidity is Comfort AND temperature is Cool THEN Cloudy,143.3,26.57
+IF sensor % dry is Medium AND humidity is Comfort AND temperature is Medium THEN Cloudy,249.8,24.339
+IF sensor % dry is Medium AND humidity is Comfort AND temperature is Warm THEN Cloudy,420.7,19.818
+IF sensor % dry is Medium AND humidity is Comfort AND temperature is Hot THEN Cloudy,393.1,14.646
+IF sensor % dry is Medium AND humidity is Humid AND temperature is Cool THEN Cloudy,229.0,31.725
+IF sensor % dry is Medium AND humidity is Humid AND temperature is Medium THEN Cloudy,449.6,28.809
+IF sensor % dry is Medium AND humidity is Humid AND temperature is Warm THEN Cloudy,876.5,22.196
+IF sensor % dry is Medium AND humidity is Humid AND temperature is Hot THEN Cloudy,429.2,17.993
+IF sensor % dry is Medium AND humidity is Sticky AND temperature is Cool THEN Cloudy,168.9,36.249
+IF sensor % dry is Medium AND humidity is Sticky AND temperature is Medium THEN Cloudy,401.7,33.788
+IF sensor % dry is Medium AND humidity is Sticky AND temperature is Warm THEN Cloudy,763.0,25.727
+IF sensor % dry is Medium AND humidity is Sticky AND temperature is Hot THEN Cloudy,264.7,20.948
+IF sensor % dry is High AND humidity is Dry AND temperature is Cool THEN Sunny,4157.5,11.342
+IF sensor % dry is High AND humidity is Dry AND temperature is Medium THEN Sunny,5363.0,9.376
+IF sensor % dry is High AND humidity is Dry AND temperature is Warm THEN Sunny,5985.6,8.476
+IF sensor % dry is High AND humidity is Dry AND temperature is Hot THEN Sunny,12887.7,4.236
+IF sensor % dry is High AND humidity is Comfort AND temperature is Cool THEN Cloudy,1846.9,15.311
+IF sensor % dry is High AND humidity is Comfort AND temperature is Medium THEN Cloudy,3442.0,15.503
+IF sensor % dry is High AND humidity is Comfort AND temperature is Warm THEN Cloudy,4709.1,13.36
+IF sensor % dry is High AND humidity is Comfort AND temperature is Hot THEN Sunny,5003.2,9.134
+IF sensor % dry is High AND humidity is Humid AND temperature is Cool THEN Cloudy,1553.4,16.482
+IF sensor % dry is High AND humidity is Humid AND temperature is Medium THEN Cloudy,3749.0,17.825
+IF sensor % dry is High AND humidity is Humid AND temperature is Warm THEN Cloudy,7036.7,14.873
+IF sensor % dry is High AND humidity is Humid AND temperature is Hot THEN Sunny,4421.6,10.331
+IF sensor % dry is High AND humidity is Sticky AND temperature is Cool THEN Cloudy,672.2,19.276
+IF sensor % dry is High AND humidity is Sticky AND temperature is Medium THEN Cloudy,2102.1,21.066
+IF sensor % dry is High AND humidity is Sticky AND temperature is Warm THEN Cloudy,4482.2,16.453
+IF sensor % dry is High AND humidity is Sticky AND temperature is Hot THEN Sunny,2056.1,11.087

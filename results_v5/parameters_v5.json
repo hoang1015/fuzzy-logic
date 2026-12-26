@@ -1,0 +1,66 @@
+{
+  "amount_stage": "zero-order Sugeno",
+  "rule_constant": "firing-weighted mean of training amounts",
+  "output": "weighted average of rule constants",
+  "and_operator": "min (as Baseline V1)",
+  "shrink_candidates": [
+    0.0,
+    5.0,
+    20.0
+  ],
+  "shrink_chosen_on": "validation month, August 2026",
+  "rule_bases": [
+    {
+      "data": "V1 data (MOSMIX)",
+      "model": "Sugeno, rain hours",
+      "shrink": 0.0,
+      "training_hours_used": 233,
+      "overall_mean_mm": 1.913304721030043,
+      "rules": 537,
+      "smallest_constant_mm": 0.3,
+      "median_constant_mm": 1.455,
+      "largest_constant_mm": 8.546477863471111,
+      "rules_with_constant_over_2_mm": 162,
+      "picked_by_validation": false
+    },
+    {
+      "data": "V1 data (MOSMIX)",
+      "model": "Sugeno, flagged hours",
+      "shrink": 0.0,
+      "training_hours_used": 891,
+      "overall_mean_mm": 0.3004489337822671,
+      "rules": 452,
+      "smallest_constant_mm": 0.0,
+      "median_constant_mm": 0.16461908164466132,
+      "largest_constant_mm": 3.3223920432670786,
+      "rules_with_constant_over_2_mm": 8,
+      "picked_by_validation": true
+    },
+    {
+      "data": "V3 data (ERA5)",
+      "model": "Sugeno, rain hours",
+      "shrink": 20.0,
+      "training_hours_used": 24258,
+      "overall_mean_mm": 0.8544274053920357,
+      "rules": 723,
+      "smallest_constant_mm": 0.3317833748722463,
+      "median_constant_mm": 0.7894853461256406,
+      "largest_constant_mm": 2.814806269214959,
+      "rules_with_constant_over_2_mm": 8,
+      "picked_by_validation": false
+    },
+    {
+      "data": "V3 data (ERA5)",
+      "model": "Sugeno, flagged hours",
+      "shrink": 0.0,
+      "training_hours_used": 39728,
+      "overall_mean_mm": 0.34749546919049534,
+      "rules": 571,
+      "smallest_constant_mm": 0.0,
+      "median_constant_mm": 0.16705882352941176,
+      "largest_constant_mm": 2.6248398911902666,
+      "rules_with_constant_over_2_mm": 4,
+      "picked_by_validation": true
+    }
+  ]
+}

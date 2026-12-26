@@ -1,0 +1,108 @@
+Log of the last round of the search for version 10. Development hours only
+(Noi Bai, walk-forward blocks September 2018 to September 2023), 25 December
+2026, before any file had been run on the confirmation blocks.
+
+PR    area under the precision-recall curve of "ERA5 2.5 mm or more"
+blk   its mean over the blocks          CSI1  CSI with as many calls as events
+band  mean CSI for 0.8 to 1.4 calls per event
+"better in x of the draws" compares with the first line of its group
+(bootstrap over days). The names of the sets are explained at the end.
+
+1. Event sets: without GEFS (C15), with GEFS
+C15                                PR 0.2637 blk 0.2564 CSI1 0.1722 band 0.1696 | since 9/2020 PR 0.3049 band 0.1950 | 5mm 0.114 10mm 0.114
+N1                                 PR 0.2866 blk 0.2797 CSI1 0.1736 band 0.1748 | since 9/2020 PR 0.3341 band 0.2041 | 5mm 0.129 10mm 0.099
+C15                                PR 0.2637 blk 0.2564 CSI1 0.1722 band 0.1696 | since 9/2020 PR 0.3049 band 0.1950 | 5mm 0.114 10mm 0.114
+A15                                PR 0.2851 blk 0.2770 CSI1 0.1736 band 0.1777 | since 9/2020 PR 0.3316 band 0.2066 | 5mm 0.129 10mm 0.114
+C15                                PR 0.2637 blk 0.2564 CSI1 0.1722 band 0.1696 | since 9/2020 PR 0.3049 band 0.1950 | 5mm 0.114 10mm 0.114
+R1                                 PR 0.2901 blk 0.2867 CSI1 0.1715 band 0.1754 | since 9/2020 PR 0.3478 band 0.2122 | 5mm 0.131 10mm 0.099
+
+2. Event sets, second round (compared with R1)
+R1                                 PR 0.2901 blk 0.2867 CSI1 0.1715 band 0.1754 | since 9/2020 PR 0.3478 band 0.2122 | 5mm 0.131 10mm 0.099
+U1                                 PR 0.2881 blk 0.2819 CSI1 0.1729 band 0.1739 | since 9/2020 PR 0.3421 band 0.2120 | 5mm 0.133 10mm 0.099
+R1                                 PR 0.2901 blk 0.2867 CSI1 0.1715 band 0.1754 | since 9/2020 PR 0.3478 band 0.2122 | 5mm 0.131 10mm 0.099
+U2                                 PR 0.2852 blk 0.2769 CSI1 0.1758 band 0.1768 | since 9/2020 PR 0.3432 band 0.2115 | 5mm 0.122 10mm 0.054
+R1                                 PR 0.2901 blk 0.2867 CSI1 0.1715 band 0.1754 | since 9/2020 PR 0.3478 band 0.2122 | 5mm 0.131 10mm 0.099
+U3                                 PR 0.2909 blk 0.2853 CSI1 0.1750 band 0.1778 | since 9/2020 PR 0.3521 band 0.2157 | 5mm 0.133 10mm 0.083
+R1                                 PR 0.2901 blk 0.2867 CSI1 0.1715 band 0.1754 | since 9/2020 PR 0.3478 band 0.2122 | 5mm 0.131 10mm 0.099
+R0                                 PR 0.2827 blk 0.2813 CSI1 0.1701 band 0.1720 | since 9/2020 PR 0.3327 band 0.2019 | 5mm 0.129 10mm 0.054
+R1                                 PR 0.2901 blk 0.2867 CSI1 0.1715 band 0.1754 | since 9/2020 PR 0.3478 band 0.2122 | 5mm 0.131 10mm 0.099
+U4                                 PR 0.2828 blk 0.2739 CSI1 0.1708 band 0.1728 | since 9/2020 PR 0.3361 band 0.2057 | 5mm 0.122 10mm 0.083
+   U3 taken: R1 with six more inputs beside the forecast.
+
+3. Expected mm
+N1     mean: RMSE 0.6250 MAE 0.2169 total ratio 0.94 max 7.2 [0.392 0.838 0.476 0.845 0.583 0.741 0.503 0.827 0.427 0.867 0.374]
+  as event score                   PR 0.2783 blk 0.2733 CSI1 0.1708 band 0.1731 | since 9/2020 PR 0.3181 band 0.1931 | 5mm 0.125 10mm 0.114
+U3     mean: RMSE 0.6249 MAE 0.2169 total ratio 0.94 max 7.1 [0.393 0.843 0.478 0.851 0.59  0.739 0.508 0.813 0.433 0.86  0.366]
+  as event score                   PR 0.2859 blk 0.2804 CSI1 0.1779 band 0.1760 | since 9/2020 PR 0.3408 band 0.2049 | 5mm 0.131 10mm 0.114
+R1     mean: RMSE 0.6262 MAE 0.2175 total ratio 0.94 max 6.2 [0.392 0.847 0.476 0.851 0.589 0.739 0.512 0.823 0.433 0.862 0.364]
+  as event score                   PR 0.2809 blk 0.2783 CSI1 0.1715 band 0.1740 | since 9/2020 PR 0.3326 band 0.2019 | 5mm 0.122 10mm 0.114
+A15    mean: RMSE 0.6238 MAE 0.2160 total ratio 0.94 max 8.0 [0.399 0.831 0.473 0.843 0.587 0.744 0.496 0.825 0.424 0.864 0.377]
+  as event score                   PR 0.2801 blk 0.2743 CSI1 0.1750 band 0.1754 | since 9/2020 PR 0.3179 band 0.1948 | 5mm 0.120 10mm 0.182
+
+4. Rehearsal: how should a source with a short archive be taken up? GEFS is
+   hidden before 1 February 2021. "mean": the forecast is the mean of the
+   sources that exist; "joint": the source gets rule bases of its own.
+none               first block PR 0.1661 RMSE 0.7540 | next five PR 0.3203 band 0.2083 RMSE 0.6111 | blocks [0.166 0.513 0.356 0.107 0.276 0.359]
+short, mean        first block PR 0.1686 RMSE 0.7498 | next five PR 0.3515 band 0.2207 RMSE 0.6056 | blocks [0.169 0.536 0.386 0.108 0.308 0.397]
+short, mean+own    first block PR 0.1610 RMSE 0.7605 | next five PR 0.3511 band 0.2207 RMSE 0.6067 | blocks [0.161 0.537 0.387 0.113 0.321 0.406]
+short, joint3      first block PR 0.1590 RMSE 0.7632 | next five PR 0.3340 band 0.2154 RMSE 0.6069 | blocks [0.159 0.518 0.365 0.116 0.31  0.39 ]
+short, joint6      first block PR 0.1607 RMSE 0.7633 | next five PR 0.3351 band 0.2267 RMSE 0.6093 | blocks [0.161 0.522 0.362 0.125 0.33  0.404]
+full, mean+own     first block PR 0.1775 RMSE 0.7399 | next five PR 0.3679 band 0.2248 RMSE 0.5974 | blocks [0.178 0.561 0.399 0.114 0.345 0.396]
+full, joint6       first block PR 0.1821 RMSE 0.7390 | next five PR 0.3660 band 0.2287 RMSE 0.5971 | blocks [0.182 0.557 0.392 0.121 0.337 0.394]
+   "short, mean" taken for the models archived since 2024 (amount_many*).
+
+5. Observations only
+P14                                PR 0.2083 blk 0.2142 CSI1 0.1459 band 0.1440 | since 9/2020 PR 0.2312 band 0.1511 | 5mm 0.100 10mm 0.114
+P14 mean only                  MAE 0.2378 RMSE 0.6564 | 2.5: 0.0688 (0.14) 5: 0.046 (0.07) 10: 0.000 (0.00) d16: 0.337 (0.48) d50: 0.174 (0.23) | five 0.1251
+P14 lift 2.5 k 1               MAE 0.2459 RMSE 0.6673 | 2.5: 0.1426 (0.96) 5: 0.046 (0.07) 10: 0.000 (0.00) d16: 0.358 (0.67) d50: 0.269 (0.50) | five 0.1631
+P14 lift 2.5 k 1.2             MAE 0.2488 RMSE 0.6710 | 2.5: 0.1429 (1.12) 5: 0.046 (0.07) 10: 0.000 (0.00) d16: 0.393 (0.76) d50: 0.269 (0.50) | five 0.1702
+P14 lift 2.5 k 1.4             MAE 0.2514 RMSE 0.6738 | 2.5: 0.1463 (1.28) 5: 0.046 (0.07) 10: 0.000 (0.00) d16: 0.390 (0.81) d50: 0.296 (0.59) | five 0.1756
+P14 lifts (1.2, 0.7, 0.5)      MAE 0.2556 RMSE 0.6969 | 2.5: 0.1429 (1.12) 5: 0.102 (0.74) 10: 0.117 (1.21) d16: 0.393 (0.76) d50: 0.270 (1.14) | five 0.2050
+P14 lifts (1.2, 0.5, 0.5)      MAE 0.2537 RMSE 0.6903 | 2.5: 0.1429 (1.12) 5: 0.107 (0.56) 10: 0.117 (1.21) d16: 0.393 (0.76) d50: 0.281 (0.86) | five 0.2082
+P16                                PR 0.2057 blk 0.2156 CSI1 0.1459 band 0.1462 | since 9/2020 PR 0.2390 band 0.1552 | 5mm 0.102 10mm 0.083
+P16 mean only                  MAE 0.2352 RMSE 0.6580 | 2.5: 0.0756 (0.14) 5: 0.020 (0.03) 10: 0.000 (0.00) d16: 0.352 (0.52) d50: 0.217 (0.27) | five 0.1329
+P16 lift 2.5 k 1               MAE 0.2428 RMSE 0.6674 | 2.5: 0.1446 (0.94) 5: 0.020 (0.03) 10: 0.000 (0.00) d16: 0.385 (0.67) d50: 0.292 (0.41) | five 0.1682
+P16 lift 2.5 k 1.2             MAE 0.2458 RMSE 0.6719 | 2.5: 0.1460 (1.12) 5: 0.020 (0.03) 10: 0.000 (0.00) d16: 0.378 (0.73) d50: 0.308 (0.55) | five 0.1704
+P16 lift 2.5 k 1.4             MAE 0.2485 RMSE 0.6760 | 2.5: 0.1452 (1.27) 5: 0.020 (0.03) 10: 0.000 (0.00) d16: 0.381 (0.76) d50: 0.385 (0.64) | five 0.1860
+P16 lifts (1.2, 0.7, 0.5)      MAE 0.2526 RMSE 0.6995 | 2.5: 0.1460 (1.12) 5: 0.105 (0.72) 10: 0.094 (1.38) d16: 0.378 (0.73) d50: 0.286 (1.05) | five 0.2019
+P16 lifts (1.2, 0.5, 0.5)      MAE 0.2507 RMSE 0.6938 | 2.5: 0.1460 (1.12) 5: 0.104 (0.54) 10: 0.094 (1.38) d16: 0.378 (0.73) d50: 0.323 (0.86) | five 0.2089
+
+6. Rain detection (set:ridge:smooth:focus)
+X16                      PR 0.8502 blockF1 learned 0.7693 fixed .37 0.7718 min 0.709 | since 9/2020 0.7899
+X16G                     PR 0.8510 blockF1 learned 0.7694 fixed .37 0.7714 min 0.708 | since 9/2020 0.7894
+X18                      PR 0.8520 blockF1 learned 0.7702 fixed .37 0.7708 min 0.710 | since 9/2020 0.7902
+X20                      PR 0.8520 blockF1 learned 0.7676 fixed .37 0.7704 min 0.702 | since 9/2020 0.7881
+XW                       PR 0.7936 blockF1 learned 0.7148 fixed .37 0.7140 min 0.658 | since 9/2020 0.7344
+XW:3:5:.3                PR 0.7935 blockF1 learned 0.7156 fixed .37 0.7117 min 0.654 | since 9/2020 0.7342
+   X18, XO and XW:3:5:.3 taken.
+
+The sets (Python; swap() and the lists in capitals are defined on the way)
+
+B8 = [("gsm_area_12", "gsm_rain_12"), ("gsm_mix_12", "hour"), ("day", "temp"), ("rain_hours_6", "intensity_lag1"), ("area_gauge_24", "area_level"), ("sonde_pwat", "sonde_k"), ("vis", "wspd"), ("pres", "pres_minus_gsm")]
+C15 = [b for b in B8 if b != ("sonde_pwat", "sonde_k")] + [("gsm_prev6", "gsm_next6"), ("gsm_area_12", "gsm2_area_12"), ("gsm_area_12", "rain_hours_6"), ("gsm_area_12", "area_level"), ("near_level", "area_thunder"), ("gsm_area", "gsm_area_max"), ("hour", "temp"), ("other_rain_hours_6", "other_intensity")]
+def swap(bases, m): return [tuple(m.get(n, n) for n in b) for b in bases]
+# GEFS stands next to GSM: the mean of both leads, one base holds each against the other
+N1 = [("nwp_area", "nwp_rain"), ("nwp_area", "hour"), ("day", "temp"), ("rain_hours_6", "intensity_lag1"), ("area_gauge_24", "area_level"), ("vis", "wspd"), ("pres", "pres_minus_gsm"),
+      ("gefs_past", "gefs_next"), ("gsm_area_12", "gefs_area"), ("nwp_area", "rain_hours_6"), ("nwp_area", "area_level"), ("near_level", "area_thunder"), ("gsm_prev6", "gsm_next6"), ("hour", "temp"), ("other_rain_hours_6", "other_intensity")]
+A15 = C15 + [("gefs_area", "gefs_rain"), ("gefs_past", "gefs_next"), ("gsm_area_12", "gefs_area")]          # added only
+FAST = ["hour", "rain_hours_6", "intensity_lag1", "area_level", "rhum", "cloud_low", "wspd", "area_gauge_24"]
+R1 = [("nwp_area", "nwp_rain"), ("gsm_area_12", "gefs_area"), ("gefs_past", "gefs_next"), ("day", "temp"), ("pres", "pres_minus_gsm"), ("temp", "hour")] + [("nwp_area", x) for x in FAST]
+# --- second round (all judged on development hours only)
+WINDS = [("sonde_u850", "sonde_v850"), ("sonde_u700", "sonde_v700")]
+U1 = R1 + [b for b in N1 if b not in R1 and set(b) != {"hour", "temp"}]          # regimes and pairs together
+U2 = R1 + WINDS
+U3 = R1 + [("nwp_area", "vis"), ("nwp_area", "near_level"), ("nwp_area", "other_intensity"), ("nwp_area", "temp"), ("nwp_area", "day"), ("nwp_area", "sonde_pwat")]
+R0 = [b for b in R1 if b not in [("nwp_area", x) for x in ("cloud_low", "wspd", "rhum")]]          # smaller
+U4 = U1 + WINDS
+# --- rain detection (station label)
+X16 = [('intensity_lag1','area_wet'),('vis_d1','cloud_cover'),('intensity_sum_3','cb'),('vis','temp_d24'),('tcu','rhum_d1'),('temp_d1','sat_1'),('vis_d3','pres_minus_gsm'),('gsm_rain','rhum_minus_gsm'),('ceiling','intensity_lag1'),('gsm_cloud','gsm_wind_north'),('wspd_d1','hour'),('temp_d3','temp_minus_gsm'),('cloud_base','area_level'),('vis','day'),('cloud_low','sonde_rh_mid'),('temp','temp_d3')]
+X16G = [('nwp_rain','rhum_minus_gsm') if b == ('gsm_rain','rhum_minus_gsm') else b for b in X16]
+X18 = X16 + [('gefs_rain','gefs_area'),('nwp_area','intensity_lag1')]
+X20 = X16 + [('gefs_rain','gefs_area'),('nwp_area','intensity_lag1'),('gefs_rain','vis'),('gefs_past','rhum')]
+# --- observations only
+P14 = [("day", "temp"), ("hour", "temp"), ("day", "pres"), ("hour", "area_level", "warm"), ("rain_hours_6", "intensity_lag1"), ("vis", "wspd"), ("cloud_low", "cloud_base"),
+       ("near_level", "area_thunder"), ("area_gauge_24", "area_level"), ("other_rain_hours_6", "other_intensity"), ("pres_d24", "area_slp_gradient"), ("temp", "area_level"), ("area_level", "rain_hours_6"), ("temp_d24", "pres_d24")]
+P16 = P14 + [("sonde_rh_mid", "area_level"), ("sonde_pwat", "sonde_rh_mid")]
+XO = [b for b in X16 if not any("gsm" in n for n in b)] + [("vis_d3", "rhum"), ("rhum_d1", "temp_d1"), ("wind_east", "wind_north"), ("temp_d3", "hour")]
+XW = [("area_wet","rhum"),("temp_d3","hour"),("ceiling","cb"),("vis","vis_d1"),("cloud_base","temp_d24"),("cloud_base","vis"),("area_level","near_level"),("temp","day"),("sat_1","cloud_cover"),("tcu","rhum_d1"),("temp_d1","ceiling"),("sonde_v850","cb"),("cloud_base","cloud_cover"),
+      ("vis_d1","area_wet"),("vis_d3","rhum_d3"),("other_intensity","area_wet"),("wind_east","wind_north"),("cloud_low","sonde_rh_mid")]

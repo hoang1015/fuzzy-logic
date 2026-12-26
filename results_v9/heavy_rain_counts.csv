@@ -1,0 +1,5 @@
+period,hours,hours_hour_2.5mm,hours_hour_5mm,hours_hour_10mm,share_of_hour_2.5mm_with_station_rain,days,days_16mm,days_over_50mm,largest_hour_mm,largest_day_mm
+development (Sep 2018 to Feb 2024),47496,970,298,39,0.42577319587628865,1987,177,22,18.4,132.6
+confirmation (Mar 2024 to Aug 2026),21635,633,241,35,0.47709320695102686,899,123,19,21.4,186.3
+September 2026,719,35,10,2,0.8285714285714286,30,5,2,12.9,71.6
+October to 16 December 2026,1730,8,0,0,0.25,71,0,0,4.8,15.299999999999997
